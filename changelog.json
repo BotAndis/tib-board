@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-28T19:59:10+01:00",
+   "time": "2026-11-28T19:59:10+01:00",
+   "who": "andis",
+   "msg": "Andis-Rechner eingerichtet",
+   "files": []
+  },
+  {
    "id": "luca:2026-11-28T19:58:07+01:00",
    "time": "2026-11-28T19:58:07+01:00",
    "who": "luca",
