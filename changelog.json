@@ -1,6 +1,25 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-28T19:23:11+01:00",
+   "time": "2026-11-28T19:23:11+01:00",
+   "who": "andis",
+   "msg": "TEST 3/3: neue Version v2 (Andis), wird wieder entfernt",
+   "files": [
+    {
+     "name": "TEST_Grundriss-EG_v2.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-11-28_1923/TEST_Grundriss-EG_v2.pdf",
+     "size": 1282,
+     "kind": "pdf",
+     "key": "test_grundriss-eg.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f1a7a073dad642ba97ca/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/f1a7a073dad642ba97ca/?dl=1",
+     "thumb": "thumbs/up/568a7b152b93ccfc.webp",
+     "ar": 1.4139
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-28T19:23:16+01:00",
    "time": "2026-11-28T19:23:16+01:00",
    "who": "luca",
