@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-28T19:23:16+01:00",
+   "time": "2026-11-28T19:23:16+01:00",
+   "who": "luca",
+   "msg": "TEST 2/3: gleichzeitiger Eintrag aus zweitem Klon, wird wieder entfernt",
+   "files": []
+  },
+  {
    "id": "luca:2026-11-28T19:22:48+01:00",
    "time": "2026-11-28T19:22:48+01:00",
    "who": "luca",
