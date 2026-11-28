@@ -99,11 +99,15 @@ def publish(change, message, blobs=None, push=True):
         for rel, data in (blobs or {}).items():
             (SYNC / rel).parent.mkdir(parents=True, exist_ok=True)
             (SYNC / rel).write_bytes(data)
+        used = {f.get("thumb") for e in log["entries"] for f in e.get("files", [])}
+        for t in (SYNC / "thumbs/up").glob("*.webp"):  # previews of removed entries
+            if f"thumbs/up/{t.name}" not in used:
+                t.unlink()
         bp = SYNC / "board.json"
         board = json.loads(bp.read_text(encoding="utf-8"))
         band(board, log["entries"])
         bp.write_text(json.dumps(board, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
-        git("add", "changelog.json", "board.json", *(blobs or {}))
+        git("add", "-A", "changelog.json", "board.json", "thumbs/up", *(blobs or {}))
         if not git("diff", "--cached", "--quiet", check=False).returncode:
             print("nichts zu ändern")
             return
