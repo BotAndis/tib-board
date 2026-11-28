@@ -11,6 +11,8 @@ Stapel "Ältere Versionen". changelog.json ist die Quelle: die Kacheln werden be
   upload.py latest [luca|andis] [-n 5]              neueste Einträge zeigen
   upload.py get [luca|andis] [FILTER] [--alle] [--to ORDNER]
                                                     neueste Datei(en) herunterladen (ohne Seafile-Login)
+  upload.py remove ID...                            Eintrag wieder vom Board + Changelog nehmen (ids aus latest;
+                                                    die Dateien bleiben auf Seafile)
   upload.py refresh                                 nur die Upload-Sektionen neu legen
 
 Wer: --wer, sonst ~/.tib-board.json {"wer": "luca"}.
@@ -37,7 +39,7 @@ import httpx
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = next((Path(r) for r in ("C:/", "D:/") if (Path(r) / "Claude_Workspaces/CX-NEA/Seafile-MCP").exists()), Path("C:/"))
 WS = ROOT / "Claude_Workspaces"
-SYNC = WS / "TIB-Board-Sync"
+SYNC = Path(os.environ.get("TIB_SYNC") or WS / "TIB-Board-Sync")  # TIB_SYNC: a second clone (tests)
 GIT_URL = "https://github.com/BotAndis/tib-board.git"
 LIB = "Neuer Start"
 BASE = os.environ.get("TIB_UPLOAD_BASE", "/Bachelor Kempe/TIB-Board Uploads")  # tests: a folder under Transfer
@@ -276,6 +278,20 @@ def cmd_note(a):
     publish(add, f"Changelog {WHO[who]}: {a.text[:60]}", push=not a.no_push)
 
 
+def cmd_remove(a):
+    """Take entries off the changelog + board (a wrong upload). The Seafile files stay; nothing is deleted there."""
+    gone = []
+
+    def drop(log):
+        gone[:] = [e for e in log["entries"] if e["id"] in a.ids]
+        log["entries"] = [e for e in log["entries"] if e["id"] not in a.ids]
+    publish(drop, f"Changelog: {len(a.ids)} Eintrag/Einträge entfernt", push=not a.no_push)
+    for e in gone:
+        print("entfernt:", e["id"], e["msg"], *[f["path"] for f in e["files"]], sep="\n  ")
+    if len(gone) < len(a.ids):
+        print("nicht gefunden:", *sorted(set(a.ids) - {e["id"] for e in gone}))
+
+
 def entries_of(a):
     fresh()
     return [e for e in load_log()["entries"] if not a.wer or e["who"] == a.wer]
@@ -284,7 +300,7 @@ def entries_of(a):
 def cmd_latest(a):
     for e in entries_of(a)[:a.n]:
         t = datetime.fromisoformat(e["time"]).strftime("%d.%m.%Y %H:%M")
-        print(f"{t}  {WHO[e['who']]}: {e['msg'] or '(ohne Text)'}")
+        print(f"{t}  {WHO[e['who']]}: {e['msg'] or '(ohne Text)'}   [{e['id']}]")
         for f in e["files"]:
             print(f"    {f['name']}  {f['size'] / 1e6:.1f} MB  {f['dl']}")
 
@@ -345,6 +361,10 @@ def main():
     p.add_argument("--alle", action="store_true", help="neueste Version jeder Datei statt nur des letzten Uploads")
     p.add_argument("--to")
     p.set_defaults(f=cmd_get)
+    p = sub.add_parser("remove")
+    p.add_argument("ids", nargs="+", help="Eintrags-ids aus `latest` (z.B. luca:2026-11-28T19:10:38+01:00)")
+    p.add_argument("--no-push", action="store_true")
+    p.set_defaults(f=cmd_remove)
     p = sub.add_parser("refresh")
     p.add_argument("--no-push", action="store_true")
     p.set_defaults(f=lambda a: publish(lambda log: None, "Upload-Sektionen neu gelegt", push=not a.no_push))
