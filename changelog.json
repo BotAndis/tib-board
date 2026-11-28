@@ -1,6 +1,32 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-28T19:58:33+01:00",
+   "time": "2026-11-28T19:58:33+01:00",
+   "who": "luca",
+   "msg": "3D v91 (Rhino 8, aus v90 konvertiert): Master v84-v87 eingebaut (2.OG Arbeitsräume als Regalwände mit Tür 2,76, Lesetreppe-Seitentüren 2.OG, Café-Tür, Galerie-/Atriumkanten mit Geländern) + alle Möbel neu aus overrides.py. Ersetztes ausgeblendet unter 06_Ersetzt",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v91.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1958-2/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v91.3dm",
+     "size": 1618440560,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3654c30993f448c0ae19/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3654c30993f448c0ae19/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v91.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1958-2/Aenderungen_v91.md",
+     "size": 2247,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f1a1d24994614448aa0c/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/f1a1d24994614448aa0c/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-11-28T19:59:10+01:00",
    "time": "2026-11-28T19:59:10+01:00",
    "who": "andis",

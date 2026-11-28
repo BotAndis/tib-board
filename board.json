@@ -39488,6 +39488,40 @@
    "y": 4536
   },
   {
+   "id": "up:Luca/2026-11-28_1958-2/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v91.3dm",
+   "kind": "file",
+   "title": "TIB Entwurf Detailmodell Anbau-Aufstockung-Fassade-v40 v91",
+   "ext": "3dm",
+   "size": 1618440560,
+   "date": "28.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/3654c30993f448c0ae19/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3654c30993f448c0ae19/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3654c30993f448c0ae19/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "msg": "3D v91 (Rhino 8, aus v90 konvertiert): Master v84-v87 eingebaut (2.OG Arbeitsräume als Regalwände mit Tür 2,76, Lesetreppe-Seitentüren 2.OG, Café-Tür, Galerie-/Atriumkanten mit Geländern) + alle Möbel neu aus overrides.py. Ersetztes ausgeblendet unter 06_Ersetzt",
+   "x": 0,
+   "y": -4320,
+   "w": 1200
+  },
+  {
+   "id": "up:Luca/2026-11-28_1958-2/Aenderungen_v91.md",
+   "kind": "file",
+   "title": "Aenderungen v91",
+   "ext": "md",
+   "size": 2247,
+   "date": "28.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/f1a1d24994614448aa0c/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f1a1d24994614448aa0c/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f1a1d24994614448aa0c/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "msg": "3D v91 (Rhino 8, aus v90 konvertiert): Master v84-v87 eingebaut (2.OG Arbeitsräume als Regalwände mit Tür 2,76, Lesetreppe-Seitentüren 2.OG, Café-Tür, Galerie-/Atriumkanten mit Geländern) + alle Möbel neu aus overrides.py. Ersetztes ausgeblendet unter 06_Ersetzt",
+   "x": 1260,
+   "y": -4320,
+   "w": 1200
+  },
+  {
    "id": "up:Luca/2026-11-28_1958/TIB_Entwurf-2UG_Grundriss_M1-200_v87.pdf",
    "kind": "pdf",
    "title": "TIB Entwurf-2UG Grundriss M1-200 v87",
@@ -39502,7 +39536,7 @@
    "thumb": "thumbs/up/b9543c041d66b83e.webp",
    "ar": 0.7064,
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
-   "x": 0,
+   "x": 2520,
    "y": -4320,
    "w": 848
   },
@@ -39521,7 +39555,7 @@
    "thumb": "thumbs/up/73325b5545adef26.webp",
    "ar": 0.7064,
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
-   "x": 908,
+   "x": 3428,
    "y": -4320,
    "w": 848
   },
@@ -39540,7 +39574,7 @@
    "thumb": "thumbs/up/75d89b0f5fbe5b54.webp",
    "ar": 0.7064,
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
-   "x": 1816,
+   "x": 4336,
    "y": -4320,
    "w": 848
   },
@@ -39559,8 +39593,8 @@
    "thumb": "thumbs/up/ce466407b7f86a79.webp",
    "ar": 0.7064,
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
-   "x": 2724,
-   "y": -4320,
+   "x": 0,
+   "y": -3010,
    "w": 848
   },
   {
@@ -39578,8 +39612,8 @@
    "thumb": "thumbs/up/ea9874ac5aa0c2bc.webp",
    "ar": 0.7064,
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
-   "x": 3632,
-   "y": -4320,
+   "x": 908,
+   "y": -3010,
    "w": 848
   },
   {
@@ -39597,7 +39631,7 @@
    "thumb": "thumbs/up/b631d16b813ac3dc.webp",
    "ar": 0.7064,
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
-   "x": 0,
+   "x": 1816,
    "y": -3010,
    "w": 848
   },
@@ -39616,7 +39650,7 @@
    "thumb": "thumbs/up/6de4a4d9e2985bae.webp",
    "ar": 0.7064,
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
-   "x": 908,
+   "x": 2724,
    "y": -3010,
    "w": 848
   },
@@ -39633,7 +39667,7 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
-   "x": 1816,
+   "x": 3632,
    "y": -3010,
    "w": 1200
   },
@@ -39650,8 +39684,8 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
-   "x": 3076,
-   "y": -3010,
+   "x": 0,
+   "y": -1700,
    "w": 1200
   },
   {
@@ -39669,7 +39703,7 @@
    "thumb": "thumbs/up/26d39c67762e9a81.webp",
    "ar": 0.7782,
    "msg": "Staffage auf Master v87: EG Café ohne Küchen-/Lagerwände, Lesetreppe ohne alte Möbel, 2.OG Arbeitsräume mit Regalwänden + Durchgang (Raum 9,27 m² zwei Plätze), Galerie-Regal an neuer Luftraumkante",
-   "x": 0,
+   "x": 1260,
    "y": -1700,
    "w": 934
   },
@@ -39688,7 +39722,7 @@
    "thumb": "thumbs/up/4d026f33ebf302f7.webp",
    "ar": 0.7782,
    "msg": "Staffage auf Master v87: EG Café ohne Küchen-/Lagerwände, Lesetreppe ohne alte Möbel, 2.OG Arbeitsräume mit Regalwänden + Durchgang (Raum 9,27 m² zwei Plätze), Galerie-Regal an neuer Luftraumkante",
-   "x": 994,
+   "x": 2254,
    "y": -1700,
    "w": 934
   },
@@ -39707,7 +39741,7 @@
    "thumb": "thumbs/up/464b4f7ffa6d7170.webp",
    "ar": 0.7782,
    "msg": "Staffage auf Master v87: EG Café ohne Küchen-/Lagerwände, Lesetreppe ohne alte Möbel, 2.OG Arbeitsräume mit Regalwänden + Durchgang (Raum 9,27 m² zwei Plätze), Galerie-Regal an neuer Luftraumkante",
-   "x": 1988,
+   "x": 3248,
    "y": -1700,
    "w": 934
   },
@@ -39726,7 +39760,7 @@
    "thumb": "thumbs/up/9c65b25a2a584c06.webp",
    "ar": 0.7782,
    "msg": "Staffage auf Master v87: EG Café ohne Küchen-/Lagerwände, Lesetreppe ohne alte Möbel, 2.OG Arbeitsräume mit Regalwänden + Durchgang (Raum 9,27 m² zwei Plätze), Galerie-Regal an neuer Luftraumkante",
-   "x": 2982,
+   "x": 4242,
    "y": -1700,
    "w": 934
   },
@@ -39738,7 +39772,7 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=4",
+   "url": "html/changelog.html?n=5",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
