@@ -1,6 +1,58 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-28T19:57:43+01:00",
+   "time": "2026-11-28T19:57:43+01:00",
+   "who": "luca",
+   "msg": "Staffage auf Master v87: EG Café ohne Küchen-/Lagerwände, Lesetreppe ohne alte Möbel, 2.OG Arbeitsräume mit Regalwänden + Durchgang (Raum 9,27 m² zwei Plätze), Galerie-Regal an neuer Luftraumkante",
+   "files": [
+    {
+     "name": "TIB_EG_Staffage_M1-200_v15.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1957/TIB_EG_Staffage_M1-200_v15.pdf",
+     "size": 3643174,
+     "kind": "pdf",
+     "key": "tib_eg_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d374addbf79946ab940a/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/d374addbf79946ab940a/?dl=1",
+     "thumb": "thumbs/up/26d39c67762e9a81.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_1OG_Staffage_M1-200_v23.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1957/TIB_1OG_Staffage_M1-200_v23.pdf",
+     "size": 6210351,
+     "kind": "pdf",
+     "key": "tib_1og_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/34778fd1f4854a6399a9/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/34778fd1f4854a6399a9/?dl=1",
+     "thumb": "thumbs/up/4d026f33ebf302f7.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_2OG_Staffage_M1-200_v11.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1957/TIB_2OG_Staffage_M1-200_v11.pdf",
+     "size": 4562342,
+     "kind": "pdf",
+     "key": "tib_2og_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/701fd97ae4ea420ba87f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/701fd97ae4ea420ba87f/?dl=1",
+     "thumb": "thumbs/up/464b4f7ffa6d7170.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_3OG_Staffage_M1-200_v8.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1957/TIB_3OG_Staffage_M1-200_v8.pdf",
+     "size": 1443219,
+     "kind": "pdf",
+     "key": "tib_3og_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/43b81cd209704d97a6fe/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/43b81cd209704d97a6fe/?dl=1",
+     "thumb": "thumbs/up/9c65b25a2a584c06.webp",
+     "ar": 0.7782
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-28T19:10:38+01:00",
    "time": "2026-11-28T19:10:38+01:00",
    "who": "luca",
