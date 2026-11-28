@@ -1,54 +1,6 @@
 {
  "entries": [
   {
-   "id": "luca:2026-11-28T19:22:48+01:00",
-   "time": "2026-11-28T19:22:48+01:00",
-   "who": "luca",
-   "msg": "TEST 1/3: Funktionstest Upload, wird wieder entfernt",
-   "files": [
-    {
-     "name": "TEST_Grundriss-EG_v1.pdf",
-     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1922/TEST_Grundriss-EG_v1.pdf",
-     "size": 1264,
-     "kind": "pdf",
-     "key": "test_grundriss-eg.pdf",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e38e64b2966841dbaa63/",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/e38e64b2966841dbaa63/?dl=1",
-     "thumb": "thumbs/up/d3d418d7009024e5.webp",
-     "ar": 1.4139
-    },
-    {
-     "name": "TEST_Axo.png",
-     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1922/TEST_Axo.png",
-     "size": 10768,
-     "kind": "image",
-     "key": "test_axo.png",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4a20422b9b4849b18090/",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/4a20422b9b4849b18090/?dl=1",
-     "thumb": "thumbs/up/384df3e0069ccffa.webp",
-     "ar": 1.5986
-    },
-    {
-     "name": "TEST_Volumen.stl",
-     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1922/TEST_Volumen.stl",
-     "size": 1191,
-     "kind": "model",
-     "key": "test_volumen.stl",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c73d963eb43c49099ff6/",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/c73d963eb43c49099ff6/?dl=1"
-    },
-    {
-     "name": "TEST_Volumen.glb",
-     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1922/TEST_Volumen.glb",
-     "size": 868,
-     "kind": "model",
-     "key": "test_volumen.glb",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bcca3818ad2c44c49e78/",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/bcca3818ad2c44c49e78/?dl=1"
-    }
-   ]
-  },
-  {
    "id": "luca:2026-11-28T19:10:38+01:00",
    "time": "2026-11-28T19:10:38+01:00",
    "who": "luca",
