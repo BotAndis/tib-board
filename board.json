@@ -191,6 +191,27 @@
    "text": "Studio Kempe Thill",
    "x": -6066,
    "y": 0
+  },
+  {
+   "id": "label:Upload · Luca",
+   "text": "Upload · Luca",
+   "x": 0,
+   "y": -3150,
+   "inbox": true
+  },
+  {
+   "id": "label:Upload · Andis",
+   "text": "Upload · Andis",
+   "x": 9200,
+   "y": -3150,
+   "inbox": true
+  },
+  {
+   "id": "label:Changelog",
+   "text": "Changelog",
+   "x": 5600,
+   "y": -3150,
+   "inbox": true
   }
  ],
  "items": [
@@ -39465,6 +39486,23 @@
    "thumb": "uploads/thumbs/ZK_12_Perspektiven-innen_A2.pdf.webp",
    "x": 21368,
    "y": 4536
+  },
+  {
+   "id": "html/changelog.html",
+   "kind": "html",
+   "title": "Changelog · Luca + Andis",
+   "ext": "html",
+   "size": 0,
+   "dl": "html/changelog.html",
+   "raw": "html/changelog.html",
+   "url": "html/changelog.html?n=1",
+   "live": true,
+   "ar": 1.3333,
+   "x": 5600,
+   "y": -2900,
+   "w": 3200,
+   "inbox": "log",
+   "section": "Changelog"
   }
  ]
 }
