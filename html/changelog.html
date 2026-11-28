@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Changelog · TIB-Board</title>
+<style>
+:root{--ink:#1a1a1a;--mute:#8a8a8a;--line:#e2e2e0;--bg:#fff;--luca:#2a6cff;--andis:#1a9e4b}
+*{box-sizing:border-box}
+/* sized from the width: the board shows this page in a card of any size (like zeitplan.html) */
+html{font-size:max(11px,1.25vw)}
+body{margin:0;padding:2.5rem 2rem 2rem;background:var(--bg);color:var(--ink);overflow-wrap:anywhere;
+  font:1rem/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+h1{margin:0;font-size:4.4rem;line-height:1;font-weight:600;letter-spacing:-.025em}
+.sub{margin:.7rem 0 2rem;color:var(--mute);font-size:1.15rem}
+.sub b{font-weight:600}
+.day{margin:1.6rem 0 .5rem;padding-bottom:.35rem;border-bottom:.1rem solid var(--line);color:var(--mute);font-size:1.1rem}
+.e{display:grid;grid-template-columns:4.2rem 5.2rem 1fr;gap:.2rem 1rem;padding:.55rem 0;font-size:1.35rem}
+.t{color:var(--mute);font-variant-numeric:tabular-nums}
+.w{font-weight:600}
+.w.luca{color:var(--luca)} .w.andis{color:var(--andis)}
+.m{min-width:0}
+.f{grid-column:3;display:flex;flex-wrap:wrap;gap:.2rem 1.4rem;font-size:1.05rem}
+.f a{color:var(--ink);text-decoration:none;border-bottom:.08rem solid var(--line)}
+.f a:hover{border-color:var(--ink)}
+.f small{color:var(--mute);margin-left:.4rem}
+.none{color:var(--mute);font-size:1.3rem}
+</style>
+</head>
+<body>
+<h1>Changelog</h1>
+<p class="sub"><b style="color:var(--luca)">Luca</b> und <b style="color:var(--andis)">Andis</b> · neueste oben · jede Version bleibt auf Seafile</p>
+<main id="log"><p class="none">Lädt …</p></main>
+<script>
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const mb = n => n > 1e6 ? (n / 1e6).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1e3)) + " KB";
+const NAME = { luca: "Luca", andis: "Andis" };
+const day = d => d.toLocaleDateString("de-DE", { weekday: "long", day: "2-digit", month: "2-digit", year: "numeric" });
+(async () => {
+  const box = document.getElementById("log");
+  let log;
+  try { log = await (await fetch("../changelog.json", { cache: "no-cache" })).json(); }
+  catch { box.innerHTML = `<p class="none">Noch keine Einträge.</p>`; return; }
+  const es = log.entries || [];
+  if (!es.length) { box.innerHTML = `<p class="none">Noch keine Einträge.</p>`; return; }
+  let last = "", html = "";
+  for (const e of es) {
+    const d = new Date(e.time), k = day(d);
+    if (k !== last) { html += `<div class="day">${esc(k)}</div>`; last = k; }
+    const files = (e.files || []).map(f => `<a href="${esc(f.dl)}" target="_top">${esc(f.name)}</a><small>${mb(f.size)}</small>`).join("");
+    const msg = e.msg || (e.files?.length ? `${e.files.length} Datei${e.files.length > 1 ? "en" : ""} hochgeladen` : "");
+    html += `<div class="e"><span class="t">${d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}</span>`
+      + `<span class="w ${esc(e.who)}">${esc(NAME[e.who] || e.who)}</span><span class="m">${esc(msg)}</span>`
+      + (files ? `<span class="f">${files}</span>` : "") + `</div>`;
+  }
+  box.innerHTML = html;
+})();
+</script>
+</body>
+</html>

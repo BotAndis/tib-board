@@ -15,10 +15,11 @@ from urllib.parse import quote
 import fitz
 from PIL import Image
 
-sys.path.insert(0, "D:/Claude_Workspaces/CX-NEA/Seafile-MCP")
+ROOT = next((Path(r) for r in ("D:/", "C:/") if (Path(r) / "Claude_Workspaces/CX-NEA/Seafile-MCP").exists()), Path("D:/"))
+sys.path.insert(0, str(ROOT / "Claude_Workspaces/CX-NEA/Seafile-MCP"))
 import server as sf  # noqa: E402
 
-LOCAL = Path("D:/UNI/Bachelor/Übersicht Main Datein")
+LOCAL = ROOT / "UNI/Bachelor/Übersicht Main Datein"
 LIB, REMOTE = "Neuer Start", "/Bachelor Kempe/Übersicht Main Datein"
 FOLDER_LINK = "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/"
 REPO = Path(__file__).resolve().parent.parent
@@ -480,19 +481,21 @@ def layout(sections):
         k = by.get(KT_SEC)
         if k:  # the office page sits left of the Zeitplan
             flow(k, x0 - round(ROW_H * 4 * k["items"][0]["ar"]) - 1000, 0)
-    # files dropped onto the board online (uploads/) and sheets hung on the Hängeplan wall (hp) stay where they lie
+    # files dropped onto the board online (uploads/), sheets hung on the Hängeplan wall (hp) and the Upload Luca /
+    # Upload Andis / Changelog band above the board (inbox, laid out by tools/upload.py) stay where they lie
     ids = {i["id"] for i in items}
-    items += [i for i in old.get("items", []) if (i.get("upload") or i.get("hp")) and i["id"] not in ids]
+    items += [i for i in old.get("items", []) if (i.get("upload") or i.get("hp") or i.get("inbox")) and i["id"] not in ids]
+    labels += [l for l in old.get("labels", []) if l.get("inbox")]
     board.write_text(json.dumps({"walls": old.get("walls", []), "labels": labels, "items": items}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def relayout():
     """Re-sort the existing board.json into SECTIONS order; touches no files and no Seafile."""
     old = json.loads((REPO / "board.json").read_text(encoding="utf-8"))
-    labs = sorted(old["labels"], key=lambda l: l["y"])
+    labs = sorted((l for l in old["labels"] if not l.get("inbox")), key=lambda l: l["y"])
     groups = {l["text"]: [] for l in labs}
     names = {l["text"]: l["id"][len("label:"):] for l in labs}
-    for it in sorted((i for i in old["items"] if not (i.get("upload") or i.get("hp"))), key=lambda i: (i["y"], i["x"])):  # layout() keeps uploads + wall sheets
+    for it in sorted((i for i in old["items"] if not (i.get("upload") or i.get("hp") or i.get("inbox"))), key=lambda i: (i["y"], i["x"])):  # layout() keeps uploads + wall sheets
         # boards written before the "section" field: plain vertical bands under each label
         sec = it.get("section") or names[[l for l in labs if l["y"] <= it["y"]][-1]["text"]]
         groups.setdefault(sec, []).append(it)

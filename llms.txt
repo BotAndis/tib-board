@@ -10,6 +10,7 @@
 ## Entwurf
 
 - [Stand des Entwurfs](https://botandis.github.io/tib-board/konzept/stand.md): Konzept und aktuelle Pläne mit Datum und PDF-Links
+- [Changelog](https://botandis.github.io/tib-board/html/changelog.html): wer (Luca, Andis) wann was hochgeladen oder geändert hat, neueste oben. Daten: [changelog.json](https://botandis.github.io/tib-board/changelog.json), jeder Eintrag mit who, time, msg und files (name, Seafile-Link url/dl, key = Dateiname ohne _vNN). Die neueste Datei einer Person ist die erste Datei mit diesem key in ihren Einträgen. Auf dem Board oben: Sektionen „Upload · Luca“ und „Upload · Andis“ (neueste Version offen, ältere im Stapel). Hochladen und Holen: `tools/upload.py up|note|latest|get`.
 
 ## Grundlagen
 
