@@ -1,6 +1,109 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-28T19:58:07+01:00",
+   "time": "2026-11-28T19:58:07+01:00",
+   "who": "luca",
+   "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
+   "files": [
+    {
+     "name": "TIB_Entwurf-2UG_Grundriss_M1-200_v87.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1958/TIB_Entwurf-2UG_Grundriss_M1-200_v87.pdf",
+     "size": 684147,
+     "kind": "pdf",
+     "key": "tib_entwurf-2ug_grundriss_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8b0927d2dc004b24ba5f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/8b0927d2dc004b24ba5f/?dl=1",
+     "thumb": "thumbs/up/b9543c041d66b83e.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf-1UG_Grundriss_M1-200_v87.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1958/TIB_Entwurf-1UG_Grundriss_M1-200_v87.pdf",
+     "size": 857574,
+     "kind": "pdf",
+     "key": "tib_entwurf-1ug_grundriss_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8bd3a65cb902489d9afe/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/8bd3a65cb902489d9afe/?dl=1",
+     "thumb": "thumbs/up/73325b5545adef26.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf-EG_Grundriss_M1-200_v87.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1958/TIB_Entwurf-EG_Grundriss_M1-200_v87.pdf",
+     "size": 966022,
+     "kind": "pdf",
+     "key": "tib_entwurf-eg_grundriss_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/25d06a55e94644af99b1/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/25d06a55e94644af99b1/?dl=1",
+     "thumb": "thumbs/up/75d89b0f5fbe5b54.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf-1OG_Grundriss_M1-200_v87.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1958/TIB_Entwurf-1OG_Grundriss_M1-200_v87.pdf",
+     "size": 933606,
+     "kind": "pdf",
+     "key": "tib_entwurf-1og_grundriss_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/17b33cc167434fb1a2dc/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/17b33cc167434fb1a2dc/?dl=1",
+     "thumb": "thumbs/up/ce466407b7f86a79.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf-2OG_Grundriss_M1-200_v87.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1958/TIB_Entwurf-2OG_Grundriss_M1-200_v87.pdf",
+     "size": 1047250,
+     "kind": "pdf",
+     "key": "tib_entwurf-2og_grundriss_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/654a3e4940734976a5c3/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/654a3e4940734976a5c3/?dl=1",
+     "thumb": "thumbs/up/ea9874ac5aa0c2bc.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf-3OG_Grundriss_M1-200_v87.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1958/TIB_Entwurf-3OG_Grundriss_M1-200_v87.pdf",
+     "size": 699650,
+     "kind": "pdf",
+     "key": "tib_entwurf-3og_grundriss_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0fad06ad016740f49b02/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0fad06ad016740f49b02/?dl=1",
+     "thumb": "thumbs/up/b631d16b813ac3dc.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf-Flaechenbilanz_v87.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1958/TIB_Entwurf-Flaechenbilanz_v87.pdf",
+     "size": 1168940,
+     "kind": "pdf",
+     "key": "tib_entwurf-flaechenbilanz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/69533d3ab8084cccb297/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/69533d3ab8084cccb297/?dl=1",
+     "thumb": "thumbs/up/6de4a4d9e2985bae.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf_Master-2D_M1-1_v87.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1958/TIB_Entwurf_Master-2D_M1-1_v87.dxf",
+     "size": 10638704,
+     "kind": "file",
+     "key": "tib_entwurf_master-2d_m1-1.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d4c897e9d5af468081ea/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/d4c897e9d5af468081ea/?dl=1"
+    },
+    {
+     "name": "CHANGELOG.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-28_1958/CHANGELOG.md",
+     "size": 36571,
+     "kind": "file",
+     "key": "changelog.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/690712f148f8448fb248/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/690712f148f8448fb248/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-28T19:57:43+01:00",
    "time": "2026-11-28T19:57:43+01:00",
    "who": "luca",
