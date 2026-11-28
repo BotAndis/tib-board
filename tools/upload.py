@@ -107,7 +107,7 @@ def publish(change, message, blobs=None, push=True):
         board = json.loads(bp.read_text(encoding="utf-8"))
         band(board, log["entries"])
         bp.write_text(json.dumps(board, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
-        git("add", "-A", "changelog.json", "board.json", "thumbs/up", *(blobs or {}))
+        git("add", "-A", "changelog.json", "board.json", "thumbs", *(blobs or {}))  # thumbs/up may not exist (no previews left)
         if not git("diff", "--cached", "--quiet", check=False).returncode:
             print("nichts zu ändern")
             return
