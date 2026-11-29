@@ -39566,14 +39566,15 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_07_Lageplan_M1-500_A3_v5.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_07_Lageplan_M1-500_A3_v5.pdf&raw=1",
    "thumb": "thumbs/da51940a36ee3bca.webp",
-   "ar": 1.4139,
+   "ar": 1.4143,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f6f555825a774520a9c0/",
-   "w": 420,
+   "w": 594,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18249,
-   "y": 201
+   "x": 18077,
+   "y": 201,
+   "fmt": "A2"
   },
   {
    "id": "hp:1a20e028fcb:4_Entwurf/Layout/TIB_09_Referenzen-1_A3_v4.pdf",
@@ -39591,8 +39592,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17573.374079130546,
-   "y": 601.3195545543931,
+   "x": 23684,
+   "y": 288,
    "fmt": "A2"
   },
   {
@@ -39611,8 +39612,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17573.374079130546,
-   "y": 1041.319554554393,
+   "x": 23684,
+   "y": 728,
    "fmt": "A2"
   },
   {
@@ -39796,8 +39797,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17573.374079130546,
-   "y": 1481.319554554393,
+   "x": 23684,
+   "y": 1168,
    "fmt": "A2"
   },
   {
