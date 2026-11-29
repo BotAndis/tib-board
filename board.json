@@ -40824,6 +40824,18 @@
    "section": "Hängeplan",
    "upload": true,
    "fmt": "A2"
+  },
+  {
+   "id": "ph:mx23f0m9",
+   "kind": "ph",
+   "title": "Perspektivische Schnitt",
+   "x": 21210,
+   "y": 201,
+   "w": 1305,
+   "ar": 1.4184,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
