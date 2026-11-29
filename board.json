@@ -39572,8 +39572,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17924,
-   "y": 206
+   "x": 18130,
+   "y": 204
   },
   {
    "id": "hp:1a20e028fcb:4_Entwurf/Layout/TIB_09_Referenzen-1_A3_v4.pdf",
@@ -39629,8 +39629,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18364,
-   "y": 206
+   "x": 18570,
+   "y": 204
   },
   {
    "id": "hp:1a20e028fce:4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz_M1-200_A0_v6.pdf",
@@ -39648,8 +39648,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18364,
-   "y": 1068
+   "x": 18570,
+   "y": 1066
   },
   {
    "id": "hp:1a20e028fcf:4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v3.pdf",
@@ -39667,8 +39667,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 19573,
-   "y": 206
+   "x": 19779,
+   "y": 204
   },
   {
    "id": "hp:1a20e028fd0:4_Entwurf/Layout/TIB_13_Schnitt-West_RotSchwarz_M1-200_Sondermass-841x285_v1.pdf",
@@ -39686,8 +39686,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 19573,
-   "y": 820
+   "x": 19779,
+   "y": 818
   },
   {
    "id": "hp:1a20e028fd1:4_Entwurf/Layout/TIB_13_Schnitt-Mitte_RotSchwarz_M1-200_Sondermass-841x285_v1.pdf",
@@ -39705,8 +39705,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 19573,
-   "y": 1125
+   "x": 19779,
+   "y": 1123
   },
   {
    "id": "hp:1a20e028fd2:4_Entwurf/Layout/TIB_15_Schnitt-Ost_M1-200_Sondermass-841x478_v3.pdf",
@@ -39724,8 +39724,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 19573,
-   "y": 1430
+   "x": 19779,
+   "y": 1428
   },
   {
    "id": "hp:1a20e028fd3:4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz+Schnitte_M1-200_Uebergroesse-420x771_v6.pdf",
@@ -39768,8 +39768,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17924,
-   "y": 1418,
+   "x": 18130,
+   "y": 1416,
    "crop": {
     "x": 40,
     "y": 12,
@@ -39789,13 +39789,12 @@
    "thumb": "thumbs/c8bcfe26332bad37.webp",
    "ar": 1.4143,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6e65f2b3cd7746cfa4f4/",
-   "w": 594,
+   "w": 711.8579095112487,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17310,
-   "y": 1459.3032821285508,
-   "fmt": "A2"
+   "x": 17457.071045244367,
+   "y": 1404.666966335821
   },
   {
    "id": "hp:1a20e028fd6:4_Entwurf/Layout/TIB_10_Perspektive-1_A3_v1.pdf",
@@ -39927,8 +39926,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17924,
-   "y": 524,
+   "x": 18130,
+   "y": 522,
    "crop": {
     "x": 6,
     "y": 0,
@@ -40270,8 +40269,8 @@
    "kind": "ph",
    "title": "Ansicht Pikto",
    "fmt": "A2",
-   "x": 20434,
-   "y": 206,
+   "x": 20640,
+   "y": 204,
    "w": 420,
    "ar": 0.7071,
    "moved": true,
