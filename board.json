@@ -39677,7 +39677,8 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 20338,
-   "y": 201
+   "y": 201,
+   "req": "p4"
   },
   {
    "id": "hp:1a20e028fd0:4_Entwurf/Layout/TIB_13_Schnitt-West_RotSchwarz_M1-200_Sondermass-841x285_v1.pdf",
@@ -40260,7 +40261,8 @@
    "ar": 1.4184,
    "moved": true,
    "hp": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "req": "p5"
   },
   {
    "id": "kopie-mx2070pi0/kopie-mx20wepy0/kopie-mx23goxk0/ph:mx205pc2",
