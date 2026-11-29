@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-29T18:44:15+01:00",
+   "time": "2026-11-29T18:44:15+01:00",
+   "who": "luca",
+   "msg": "Entwurf · Grundrisse auf Master v89 gebracht: A3-Satz M 1:300 (2.UG–3.OG je Grundriss, Nutzung, Rot-Gelb, Rot-Gelb-Nutzung, Rot-Schwarz, mit DXF für Archicad) + Flächenbilanz v89; Staffage EG v17, 1.OG v24, 2.OG v12, 3.OG v9 (+ Rot-Schwarz, DXF); v87 und Staffage vom 28.11. liegen unter Ältere Versionen; Stand des Entwurfs (stand.md) auf 2026-11-29",
+   "files": []
+  },
+  {
    "id": "andis:2026-11-29T18:37:53+01:00",
    "time": "2026-11-29T18:37:53+01:00",
    "who": "andis",
