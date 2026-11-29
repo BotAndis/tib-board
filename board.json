@@ -40116,7 +40116,8 @@
    "ar": 1.4141,
    "moved": true,
    "hp": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "req": "v4"
   },
   {
    "id": "kopie-mx20matv1/ph:mx20lytx",
@@ -40129,21 +40130,23 @@
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
-   "upload": true
+   "upload": true,
+   "req": "v4"
   },
   {
    "id": "kopie-mx20matv1/kopie-mx20melb0/ph:mx20lytx",
    "kind": "ph",
    "title": "Pikto",
    "fmt": "A3",
-   "x": 24368.462101581747,
+   "x": 24354,
    "y": 1291,
    "w": 420,
    "ar": 1.4141,
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
-   "upload": true
+   "upload": true,
+   "req": "v4"
   },
   {
    "id": "kopie-mx20m61z0/kopie-mx20matv0/kopie-mx20melb1/kopie-mx20mhc70/ph:mx20lytx",
@@ -40244,7 +40247,8 @@
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
-   "upload": true
+   "upload": true,
+   "req": "v4"
   },
   {
    "id": "kopie-mx2070pi0/kopie-mx20c2m30/kopie-mx23cx5q0/ph:mx205pc2",
