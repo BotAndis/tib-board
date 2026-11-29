@@ -40284,7 +40284,8 @@
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
-   "upload": true
+   "upload": true,
+   "req": "p5"
   },
   {
    "id": "up:Luca/2026-11-29_1813/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v95.3dm",
