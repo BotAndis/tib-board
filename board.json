@@ -39636,7 +39636,8 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 19129,
-   "y": 201
+   "y": 201,
+   "req": "p2"
   },
   {
    "id": "hp:1a20e028fce:4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz_M1-200_A0_v6.pdf",
@@ -39655,7 +39656,8 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 19129,
-   "y": 1063
+   "y": 1063,
+   "req": "p2"
   },
   {
    "id": "hp:1a20e028fcf:4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v3.pdf",
