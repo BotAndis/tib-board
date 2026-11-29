@@ -1095,6 +1095,45 @@ function cut(it, s, dx, dy) {
   it.ar = it.w / h; it.fmt = undefined;
   if (it.kind !== "ph") it.crop = k;
 }
+// scale sheet + content by f; sx / sy: the dragged side (-1 left/top, 1 right/bottom, 0 none: that axis stays centred)
+function scaleAt(it, f, sx, sy) {
+  const h = it.w / (it.ar || 1), ax = sx ? (1 - sx) / 2 : .5, ay = sy ? (1 - sy) / 2 : .5;
+  it.x += it.w * (1 - f) * ax; it.y += h * (1 - f) * ay; it.w *= f; it.fmt = undefined;
+  if (it.crop) it.crop = { ...it.crop, x: it.crop.x * f, y: it.crop.y * f, w: it.crop.w * f };
+}
+// resize snapping: the dragged edge goes to another sheet's edge, the fixed gap next to it or the wall margin (12 screen px)
+// never into a neighbour (1 mm slack); with a fixed gap (wall tools) never flush against one either
+function snapSize(it, w, sx, sy, scale, base) {  // base: the sheet when the drag began
+  const t = 12 / view.s, fixed = w.gap != null, G = fixed ? w.gap : GAP, h = it.w / (it.ar || 1);
+  const os = board.items.filter(o => o !== it && o.kind !== "stack" && wallOf(o) === w).map(o => ({ x: o.x, y: o.y, w: o.w, h: o.w / (o.ar || 1) }));
+  const cand = [];  // [axis, line]
+  if (sx) cand.push(["x", w.x + G], ["x", w.x + w.w - G]);
+  if (sy) cand.push(["y", w.y + G], ["y", w.y + w.h - G]);
+  for (const o of os) {
+    if (sx) cand.push(["x", o.x], ["x", o.x + o.w], ["x", o.x - G], ["x", o.x + o.w + G]);
+    if (sy) cand.push(["y", o.y], ["y", o.y + o.h], ["y", o.y - G], ["y", o.y + o.h + G]);
+  }
+  const ex = sx > 0 ? it.x + it.w : it.x, ey = sy > 0 ? it.y + h : it.y;
+  const put = (a, v) => {  // the sheet with its dragged edge on line v
+    const n = { x: it.x, y: it.y, w: it.w, ar: it.ar, crop: it.crop };
+    if (scale) scaleAt(n, a === "x" ? Math.abs(v - (sx > 0 ? it.x : it.x + it.w)) / it.w : Math.abs(v - (sy > 0 ? it.y : it.y + h)) / h, sx, sy);
+    else {
+      let H = h; const d = v - (a === "x" ? ex : ey);
+      if (a === "x") { if (sx > 0) n.w += d; else { n.x += d; n.w -= d; if (n.crop) n.crop = { ...n.crop, x: n.crop.x - d }; } }
+      else { if (sy > 0) H += d; else { n.y += d; H -= d; if (n.crop) n.crop = { ...n.crop, y: n.crop.y - d }; } }
+      n.ar = n.w / H;
+    }
+    return n;
+  };
+  const m = fixed ? G - 1 : -1, near = (n, o) => { const nh = n.w / (n.ar || 1); return n.x < o.x + o.w + m && o.x < n.x + n.w + m && n.y < o.y + o.h + m && o.y < n.y + nh + m; };
+  const bad = n => n.w < 20 || n.w / (n.ar || 1) < 20 || os.some(o => near(n, o) && !near(base, o));  // only conflicts the drag would create
+  const ok = cand.map(([a, v]) => [a, v, Math.abs(v - (a === "x" ? ex : ey))]).filter(c => c[2] < t).sort((p, q) => p[2] - q[2]);
+  for (const [a, v] of ok) {
+    const n = put(a, v); if (bad(n)) continue;
+    Object.assign(it, n); return guides(w, a === "x" ? v : undefined, a === "y" ? v : undefined);
+  }
+  guides();
+}
 // DIN format: the sheet becomes exactly that paper size (same centre), the content fits inside it
 const DIN = { A0: [841, 1189], A1: [594, 841], A2: [420, 594], A3: [297, 420], A4: [210, 297] };
 function setFmt(it, f, flip) {
@@ -1181,18 +1220,21 @@ function editDrag(e) {
     } };
   }
   if (c) {
-    let it = c.item, rx = it.x, ry = it.y, hung = false;  // rx/ry: where the pointer put it, before snapping
+    let it = c.item, rx = it.x, ry = it.y, hung = false, g;  // rx/ry, g: where the pointer put it, before snapping
     return { move(dx, dy, ev) {
       before ??= keep(it); touch(it.id);
       if (rz) {
-        if (rz.length === 1 && !ev?.shiftKey) cut(it, rz, dx, dy);  // side: cut / extend
-        else {  // corner, or Shift+side: sheet and content scale 1:1, the opposite corner / side stays put
-          const ar = it.ar || 1, sx = rz.includes("l") ? -1 : rz.includes("r") ? 1 : 0, sy = rz.includes("t") ? -1 : rz.includes("b") ? 1 : 0;
-          const dw = !sy ? sx * dx : !sx ? sy * dy * ar : Math.abs(dx) > Math.abs(dy * ar) ? sx * dx : sy * dy * ar;
-          const f = Math.max(60, it.w + dw) / it.w, h = it.w / ar, ax = sx ? (1 - sx) / 2 : .5, ay = sy ? (1 - sy) / 2 : .5;
-          it.x += it.w * (1 - f) * ax; it.y += h * (1 - f) * ay; it.w *= f; it.fmt = undefined;
-          if (it.crop) it.crop = { ...it.crop, x: it.crop.x * f, y: it.crop.y * f, w: it.crop.w * f };
+        g ??= { ...keep(it), kind: it.kind };
+        const sx = rz.includes("l") ? -1 : rz.includes("r") ? 1 : 0, sy = rz.includes("t") ? -1 : rz.includes("b") ? 1 : 0;
+        const scale = rz.length === 2 || ev?.shiftKey;  // corner, or Shift+side: 1:1, the opposite corner / side stays put; side: cut / extend
+        if (!scale) cut(g, rz, dx, dy);
+        else {
+          const ar = g.ar || 1, dw = !sy ? sx * dx : !sx ? sy * dy * ar : Math.abs(dx) > Math.abs(dy * ar) ? sx * dx : sy * dy * ar;
+          scaleAt(g, Math.max(60, g.w + dw) / g.w, sx, sy);
         }
+        Object.assign(it, { x: g.x, y: g.y, w: g.w, ar: g.ar, crop: g.crop, fmt: undefined });
+        const w = it.hp && wallOf(it);
+        if (w && !ev?.altKey) snapSize(it, w, sx, sy, scale, before); else guides();  // Alt: free
         setBox(it); return;
       }
       rx += dx; ry += dy;
