@@ -381,7 +381,7 @@ const m2 = mm => (mm / 1000).toLocaleString("de-DE", { minimumFractionDigits: 2 
 function wallEl(w) {
   const e = el("div", "wall"); e.wl = w;
   Object.assign(e.style, { left: w.x + "px", top: w.y + "px", width: w.w + "px", height: w.h + "px" });
-  e.append(el("div", "label wt", `${esc(w.title)}<small>${m2(w.w)} × ${m2(w.h)} m</small>`), el("div", "wtools", wallTools()));
+  e.append(el("div", "label wt", `${esc(w.title)}<small>${m2(w.w)} × ${m2(w.h)} m</small>`), el("div", "wtools", wallTools(w)));
   return w.el = e;
 }
 board.walls ??= [];
@@ -1054,24 +1054,31 @@ function guides(w, x, y) {
   if (x != null) Object.assign(gX.style, { left: x - px / 2 + "px", top: w.y + "px", width: px + "px", height: w.h + "px" });
   if (y != null) Object.assign(gY.style, { left: w.x + "px", top: y - px / 2 + "px", width: w.w + "px", height: px + "px" });
 }
-function snap(it, w) {  // edges, centres and the gaps already used on this wall; within 12 screen px
-  const H = it.w / (it.ar || 1), t = 12 / view.s;
-  const os = board.items.filter(o => o !== it && o.kind !== "stack" && wallOf(o) === w).map(o => ({ x: o.x, y: o.y, w: o.w, h: o.w / (o.ar || 1) }));
-  const gx = [GAP], gy = [GAP];
-  for (const p of os) for (const q of os) {
+// edges, centres, the wall margin and the gaps on this wall, within 12 screen px; w.gap (wall tools) fixes the one gap
+// skip: cards moving together with it (group drag), which are no targets
+function snap(it, w, skip) {
+  const H = it.w / (it.ar || 1), t = 12 / view.s, fixed = w.gap != null, G = fixed ? w.gap : GAP;
+  const os = board.items.filter(o => o !== it && !skip?.has(o) && o.kind !== "stack" && wallOf(o) === w).map(o => ({ x: o.x, y: o.y, w: o.w, h: o.w / (o.ar || 1) }));
+  const gx = [G], gy = [G];
+  if (!fixed) for (const p of os) for (const q of os) {
     if (p.y < q.y + q.h && q.y < p.y + p.h && q.x > p.x + p.w) gx.push(q.x - p.x - p.w);
     if (p.x < q.x + q.w && q.x < p.x + p.w && q.y > p.y + p.h) gy.push(q.y - p.y - p.h);
   }
-  const cx = [[w.x + w.w / 2, .5]], cy = [[w.y + w.h - EYE, .5]];  // [where, which part of the sheet: 0 start, .5 centre, 1 end]
+  // [where, which part of the sheet: 0 start, .5 centre, 1 end]; wall centre, eye height and the margin to the wall edge
+  const cx = [[w.x + w.w / 2, .5], [w.x + G, 0], [w.x + w.w - G, 1]], cy = [[w.y + w.h - EYE, .5], [w.y + G, 0], [w.y + w.h - G, 1]];
   for (const o of os) {
-    cx.push([o.x, 0], [o.x + o.w, 1], [o.x + o.w / 2, .5], [o.x, 1], [o.x + o.w, 0]);
-    cy.push([o.y, 0], [o.y + o.h, 1], [o.y + o.h / 2, .5], [o.y, 1], [o.y + o.h, 0]);
+    cx.push([o.x, 0], [o.x + o.w, 1], [o.x + o.w / 2, .5]);
+    cy.push([o.y, 0], [o.y + o.h, 1], [o.y + o.h / 2, .5]);
+    if (!fixed) { cx.push([o.x, 1], [o.x + o.w, 0]); cy.push([o.y, 1], [o.y + o.h, 0]); }  // touching: only without a fixed gap
     if (o.y < it.y + H && it.y < o.y + o.h) for (const g of gx) cx.push([o.x + o.w + g, 0], [o.x - g, 1]);  // same row
     if (o.x < it.x + it.w && it.x < o.x + o.w) for (const g of gy) cy.push([o.y + o.h + g, 0], [o.y - g, 1]);  // same column
   }
-  const best = (c, p, s) => c.reduce((b, [v, k]) => { const d = Math.abs(v - p - k * s); return d < b.d ? { d, to: v - k * s, line: v } : b; }, { d: t });
-  const bx = best(cx, it.x, it.w), by = best(cy, it.y, H);
+  // a snap that would push the sheet into a neighbour is no candidate (1 mm slack)
+  const hit = (x, y) => os.some(o => x < o.x + o.w - 1 && o.x < x + it.w - 1 && y < o.y + o.h - 1 && o.y < y + H - 1);
+  const best = (c, p, s, ok) => c.reduce((b, [v, k]) => { const d = Math.abs(v - p - k * s); return d < b.d && ok(v - k * s) ? { d, to: v - k * s, line: v } : b; }, { d: t });
+  const bx = best(cx, it.x, it.w, x => !hit(x, it.y));
   if (bx.to != null) it.x = bx.to;
+  const by = best(cy, it.y, H, y => !hit(it.x, y));
   if (by.to != null) it.y = by.to;
   guides(w, bx.line, by.line);
 }
@@ -1106,12 +1113,19 @@ function setFmt(it, f, flip) {
 }
 const nearest = it => Object.keys(DIN).reduce((b, f) => Math.abs(DIN[f][1] - Math.max(it.w, it.w / (it.ar || 1))) < Math.abs(DIN[b][1] - Math.max(it.w, it.w / (it.ar || 1))) ? f : b);
 // wall tools, left of each Hängeplan wall (edit mode): an empty sheet for this wall; paper sizes for the selected sheets
-function wallTools() {  // a function: walls are drawn before the constants here exist
-  return `<button data-f="ph" title="Leeres Blatt auf diese Wand (Platzhalter)">+ Blatt</button>`
+function wallTools(w) {  // a function: walls are drawn before the constants here exist
+  return `<button data-f="gap" title="Fester Abstand zwischen den Plänen und zum Wandrand (mm); leer = automatisch">Abstand<br>${w.gap != null ? w.gap + " mm" : "auto"}</button>`
+    + `<button data-f="ph" title="Leeres Blatt auf diese Wand (Platzhalter)">+ Blatt</button>`
     + ["A0", "A1", "A2", "A3", "A4"].map(f => `<button class="f" data-f="${f}">${f}</button>`).join("")
     + `<button class="f" data-f="flip" title="Hoch / Quer">↻</button><button class="f" data-f="reset" title="Zuschnitt zurücksetzen">✕ Zuschn.</button>`;
 }
 function wallTool(f, w) {
+  if (f === "gap") {  // one gap for the whole wall: snapping then offers only this one
+    const s = prompt("Fester Abstand zwischen den Plänen in mm (leer = automatisch):", w.gap ?? ""); if (s == null) return;
+    const v = parseFloat(s.replace(",", "."));
+    if (v >= 0) w.gap = Math.round(v); else delete w.gap;
+    w.el.replaceWith(wallEl(w)); select({}); touch(w.id); return save();
+  }
   if (f === "ph") {  // A1 landscape in the middle of the wall
     const it = { id: `ph:${Date.now().toString(36)}`, kind: "ph", title: "Platzhalter", fmt: "A1", x: Math.round(w.x + w.w / 2 - 420), y: Math.round(w.y + w.h / 2 - 297),
       w: 841, ar: 1.4158, moved: true, hp: true, section: "Hängeplan" };
@@ -1151,10 +1165,16 @@ function editDrag(e) {
     } };
   }
   if (c && !rz && sel.has(c.item) && sel.size > 1) {  // drag one of several selected cards: all of them move
-    const group = [...sel], befores = new Map();
-    return { move(dx, dy) {
-      for (const it of group) { if (!befores.has(it)) befores.set(it, keep(it)); touch(it.id); it.x += dx; it.y += dy; setBox(it); }
+    const group = [...sel], befores = new Map(), lead = c.item, others = new Set(group);
+    let rx = lead.x, ry = lead.y;  // where the pointer put the grabbed card; it snaps, the others follow it
+    return { move(dx, dy, ev) {
+      for (const it of group) if (!befores.has(it)) { befores.set(it, keep(it)); touch(it.id); }
+      const px = lead.x, py = lead.y; rx += dx; ry += dy; lead.x = rx; lead.y = ry;
+      const w = wallAt(rx + lead.w / 2, ry + lead.w / (lead.ar || 1) / 2);
+      if (w && !ev?.altKey) snap(lead, w, others); else guides();
+      for (const it of group) { if (it !== lead) { it.x += lead.x - px; it.y += lead.y - py; } setBox(it); }
     }, end() {
+      guides();
       if (!befores.size) return select(c, e);
       for (const it of group) { it.x = Math.round(it.x); it.y = Math.round(it.y); it.moved = true; remember(it.id, befores.get(it)); }
       save();
