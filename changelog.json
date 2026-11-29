@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-29T17:45:40+01:00",
+   "time": "2026-11-29T17:45:40+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Fehler behoben – eingefügte Bilder (z. B. 'grafik') auf einer Hängeplan-Wand erzeugten bei jedem Ziehen eine neue Kopie. Außerdem: ausgewählte Pläne lassen sich mit Entf löschen (Strg+Z holt sie zurück).",
+   "files": []
+  },
+  {
    "id": "andis:2026-11-29T17:00:01+01:00",
    "time": "2026-11-29T17:00:01+01:00",
    "who": "andis",
