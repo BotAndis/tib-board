@@ -39834,21 +39834,20 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v5.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v5.pdf&raw=1",
    "thumb": "thumbs/b6b4c8d48562db02.webp",
-   "ar": 1.4158,
+   "ar": 1.7135620077669236,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/67d1da9d92f5446f935f/",
    "w": 841,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
    "x": 21639,
-   "y": 1367,
+   "y": 1427.865754237472,
    "crop": {
     "x": 0,
-    "y": 60,
+    "y": -0.8657542374721006,
     "w": 841,
     "ar": 1.7742
-   },
-   "fmt": "A1"
+   }
   },
   {
    "id": "uploads/ZK_01_Projekt_A2.pdf",
