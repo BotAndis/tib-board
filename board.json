@@ -197,21 +197,21 @@
    "id": "label:Upload · Luca",
    "text": "Upload · Luca",
    "x": 0,
-   "y": -7190,
+   "y": -5880,
    "inbox": true
   },
   {
    "id": "label:Upload · Andis",
    "text": "Upload · Andis",
    "x": 9200,
-   "y": -7190,
+   "y": -5880,
    "inbox": true
   },
   {
    "id": "label:Changelog",
    "text": "Changelog",
    "x": 5600,
-   "y": -7190,
+   "y": -5880,
    "inbox": true
   }
  ],
@@ -40283,6 +40283,40 @@
    "upload": true
   },
   {
+   "id": "up:Luca/2026-11-29_1641/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v93.3dm",
+   "kind": "file",
+   "title": "TIB Entwurf Detailmodell Anbau-Aufstockung-Fassade-v40 v93",
+   "ext": "3dm",
+   "size": 1637143890,
+   "date": "29.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/3a2002445bbb4a298b34/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3a2002445bbb4a298b34/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3a2002445bbb4a298b34/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "msg": "3D-Modell v93 (Rhino 8) auf Master v88: 2.OG Büro-Flurwände Glas, Bibliothek West mit neuen Wänden/Türen, Lager 2.OG Glas, EG Magazin Türen verschoben, alle Möbel neu aus V88L (Regale mit Aussparung an Stützen, Leinwand schräg auf Stützenachse, neue Regale); Ersetztes auf 06_Ersetzt, Kollisionen geprüft",
+   "x": 0,
+   "y": -5630,
+   "w": 1200
+  },
+  {
+   "id": "up:Luca/2026-11-29_1641/Aenderungen_v93.md",
+   "kind": "file",
+   "title": "Aenderungen v93",
+   "ext": "md",
+   "size": 6554,
+   "date": "29.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/1494391820c941ea88e2/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1494391820c941ea88e2/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1494391820c941ea88e2/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "msg": "3D-Modell v93 (Rhino 8) auf Master v88: 2.OG Büro-Flurwände Glas, Bibliothek West mit neuen Wänden/Türen, Lager 2.OG Glas, EG Magazin Türen verschoben, alle Möbel neu aus V88L (Regale mit Aussparung an Stützen, Leinwand schräg auf Stützenachse, neue Regale); Ersetztes auf 06_Ersetzt, Kollisionen geprüft",
+   "x": 1260,
+   "y": -5630,
+   "w": 1200
+  },
+  {
    "id": "up:Luca/2026-11-29_1631-2/TIB_Entwurf-1UG_Grundriss_M1-200_v88.pdf",
    "kind": "pdf",
    "title": "TIB Entwurf-1UG Grundriss M1-200 v88",
@@ -40297,8 +40331,8 @@
    "thumb": "thumbs/up/be794c914eaccfb0.webp",
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
-   "x": 0,
-   "y": -6940,
+   "x": 2520,
+   "y": -5630,
    "w": 848
   },
   {
@@ -40316,8 +40350,8 @@
    "thumb": "thumbs/up/b8117e2017a34c6a.webp",
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
-   "x": 908,
-   "y": -6940,
+   "x": 3428,
+   "y": -5630,
    "w": 848
   },
   {
@@ -40335,8 +40369,8 @@
    "thumb": "thumbs/up/d70b2d0d6bf9bcf2.webp",
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
-   "x": 1816,
-   "y": -6940,
+   "x": 4336,
+   "y": -5630,
    "w": 848
   },
   {
@@ -40354,8 +40388,8 @@
    "thumb": "thumbs/up/f819a90354475f51.webp",
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
-   "x": 2724,
-   "y": -6940,
+   "x": 0,
+   "y": -4320,
    "w": 848
   },
   {
@@ -40373,8 +40407,8 @@
    "thumb": "thumbs/up/c04773e7c45f078b.webp",
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
-   "x": 3632,
-   "y": -6940,
+   "x": 908,
+   "y": -4320,
    "w": 848
   },
   {
@@ -40392,8 +40426,8 @@
    "thumb": "thumbs/up/cee148d26ecadf7e.webp",
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
-   "x": 0,
-   "y": -5630,
+   "x": 1816,
+   "y": -4320,
    "w": 848
   },
   {
@@ -40409,8 +40443,8 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
-   "x": 908,
-   "y": -5630,
+   "x": 2724,
+   "y": -4320,
    "w": 1200
   },
   {
@@ -40426,8 +40460,8 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
-   "x": 2168,
-   "y": -5630,
+   "x": 3984,
+   "y": -4320,
    "w": 1200
   },
   {
@@ -40445,8 +40479,8 @@
    "thumb": "thumbs/up/4dccee4635e7ce4b.webp",
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
-   "x": 3428,
-   "y": -5630,
+   "x": 0,
+   "y": -3010,
    "w": 934
   },
   {
@@ -40464,8 +40498,8 @@
    "thumb": "thumbs/up/48afae35e86a158a.webp",
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
-   "x": 0,
-   "y": -4320,
+   "x": 994,
+   "y": -3010,
    "w": 934
   },
   {
@@ -40483,8 +40517,8 @@
    "thumb": "thumbs/up/4d01ea9a6a9c39d9.webp",
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
-   "x": 994,
-   "y": -4320,
+   "x": 1988,
+   "y": -3010,
    "w": 934
   },
   {
@@ -40502,43 +40536,9 @@
    "thumb": "thumbs/up/b6650ab31ff321cb.webp",
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
-   "x": 1988,
-   "y": -4320,
-   "w": 934
-  },
-  {
-   "id": "up:Luca/2026-11-29_1224-2/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v92.3dm",
-   "kind": "file",
-   "title": "TIB Entwurf Detailmodell Anbau-Aufstockung-Fassade-v40 v92",
-   "ext": "3dm",
-   "size": 1618594562,
-   "date": "29.11.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/cb915bddeb574d10b0e7/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cb915bddeb574d10b0e7/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cb915bddeb574d10b0e7/",
-   "inbox": "luca",
-   "section": "Upload · Luca",
-   "msg": "3D v92 (Rhino 8): Lageplan 1:500 v1 eingebaut - Pflaster, Innenhof-Belag unter der Bauminsel, 11 Rasenflächen mit Betonkante, Westpark mit Sitzring + Sitzmauer + 5 Bäumen; ersetzte Bäume ausgeblendet unter 06_Ersetzt",
    "x": 2982,
-   "y": -4320,
-   "w": 1200
-  },
-  {
-   "id": "up:Luca/2026-11-29_1224-2/Aenderungen_v92.md",
-   "kind": "file",
-   "title": "Aenderungen v92",
-   "ext": "md",
-   "size": 1631,
-   "date": "29.11.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/9f4e9ce1ed8e432c9834/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9f4e9ce1ed8e432c9834/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9f4e9ce1ed8e432c9834/",
-   "inbox": "luca",
-   "section": "Upload · Luca",
-   "msg": "3D v92 (Rhino 8): Lageplan 1:500 v1 eingebaut - Pflaster, Innenhof-Belag unter der Bauminsel, 11 Rasenflächen mit Betonkante, Westpark mit Sitzring + Sitzmauer + 5 Bäumen; ersetzte Bäume ausgeblendet unter 06_Ersetzt",
-   "x": 0,
    "y": -3010,
-   "w": 1200
+   "w": 934
   },
   {
    "id": "up:Luca/2026-11-29_1224/TIB_Lageplan-Dachaufsicht_M1-500_v1.pdf",
@@ -40555,8 +40555,8 @@
    "thumb": "thumbs/up/9e5fb4d70bc4c2b2.webp",
    "ar": 1.4986,
    "msg": "Lageplan Dachaufsicht M 1:500 v1: Innenhof mit Bauminsel, Pflaster auf der ganzen Fläche, Rasen nach Punktschraffur, Westpark mit Sitzring und 5 neuen Bäumen",
-   "x": 1260,
-   "y": -3010,
+   "x": 0,
+   "y": -1700,
    "w": 1798
   },
   {
@@ -40574,8 +40574,8 @@
    "thumb": "thumbs/up/b9543c041d66b83e.webp",
    "ar": 0.7064,
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
-   "x": 3118,
-   "y": -3010,
+   "x": 1858,
+   "y": -1700,
    "w": 848
   },
   {
@@ -40583,6 +40583,34 @@
    "kind": "stack",
    "title": "Ältere Versionen",
    "items": [
+    {
+     "id": "up:Luca/2026-11-29_1224-2/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v92.3dm",
+     "kind": "file",
+     "title": "TIB Entwurf Detailmodell Anbau-Aufstockung-Fassade-v40 v92",
+     "ext": "3dm",
+     "size": 1618594562,
+     "date": "29.11.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/cb915bddeb574d10b0e7/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cb915bddeb574d10b0e7/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cb915bddeb574d10b0e7/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "3D v92 (Rhino 8): Lageplan 1:500 v1 eingebaut - Pflaster, Innenhof-Belag unter der Bauminsel, 11 Rasenflächen mit Betonkante, Westpark mit Sitzring + Sitzmauer + 5 Bäumen; ersetzte Bäume ausgeblendet unter 06_Ersetzt"
+    },
+    {
+     "id": "up:Luca/2026-11-29_1224-2/Aenderungen_v92.md",
+     "kind": "file",
+     "title": "Aenderungen v92",
+     "ext": "md",
+     "size": 1631,
+     "date": "29.11.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/9f4e9ce1ed8e432c9834/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9f4e9ce1ed8e432c9834/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9f4e9ce1ed8e432c9834/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "3D v92 (Rhino 8): Lageplan 1:500 v1 eingebaut - Pflaster, Innenhof-Belag unter der Bauminsel, 11 Rasenflächen mit Betonkante, Westpark mit Sitzring + Sitzmauer + 5 Bäumen; ersetzte Bäume ausgeblendet unter 06_Ersetzt"
+    },
     {
      "id": "up:Luca/2026-11-28_1958-2/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v91.3dm",
      "kind": "file",
@@ -40802,7 +40830,7 @@
    ],
    "inbox": "luca",
    "section": "Upload · Luca",
-   "x": 0,
+   "x": 2766,
    "y": -1700,
    "w": 1200
   },
@@ -40814,11 +40842,11 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=12",
+   "url": "html/changelog.html?n=13",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
-   "y": -6940,
+   "y": -5630,
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"

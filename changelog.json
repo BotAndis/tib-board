@@ -1,6 +1,32 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-29T16:41:10+01:00",
+   "time": "2026-11-29T16:41:10+01:00",
+   "who": "luca",
+   "msg": "3D-Modell v93 (Rhino 8) auf Master v88: 2.OG Büro-Flurwände Glas, Bibliothek West mit neuen Wänden/Türen, Lager 2.OG Glas, EG Magazin Türen verschoben, alle Möbel neu aus V88L (Regale mit Aussparung an Stützen, Leinwand schräg auf Stützenachse, neue Regale); Ersetztes auf 06_Ersetzt, Kollisionen geprüft",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v93.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1641/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v93.3dm",
+     "size": 1637143890,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3a2002445bbb4a298b34/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3a2002445bbb4a298b34/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v93.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1641/Aenderungen_v93.md",
+     "size": 6554,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1494391820c941ea88e2/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/1494391820c941ea88e2/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-11-29T16:42:13+01:00",
    "time": "2026-11-29T16:42:13+01:00",
    "who": "andis",
