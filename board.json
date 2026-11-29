@@ -39829,15 +39829,14 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18692,
-   "y": 785,
+   "x": 18689,
+   "y": 789,
    "crop": {
     "x": 75,
     "y": 19,
     "w": 272,
     "ar": 0.4618
-   },
-   "req": "v3"
+   }
   },
   {
    "id": "hp:1a20e6a066a:4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v5.pdf",
