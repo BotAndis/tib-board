@@ -1,6 +1,32 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-29T18:35:03+01:00",
+   "time": "2026-11-29T18:35:03+01:00",
+   "who": "luca",
+   "msg": "3D-Modell v96 = Zusammenführung: Innenausbau v95 (Master v88/v89, Möbel V88L) + Außenanlage Westpark der Lageplan-Sitzung (Bordsteine rund, Sitzring radial mit Holzlamellen, Rasen W1 an der Sitzmauer); aktueller gemeinsamer Stand",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v96.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1835/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v96.3dm",
+     "size": 1639690831,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/854297b635f84ddeb8e8/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/854297b635f84ddeb8e8/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v96.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1835/Aenderungen_v96.md",
+     "size": 3938,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/05a40d058d1049868d02/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/05a40d058d1049868d02/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-11-29T18:26:51+01:00",
    "time": "2026-11-29T18:26:51+01:00",
    "who": "andis",
