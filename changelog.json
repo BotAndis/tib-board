@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-29T18:13:10+01:00",
+   "time": "2026-11-29T18:13:10+01:00",
+   "who": "luca",
+   "msg": "3D-Modell v95 (Rhino 8), bereinigt: Glas-Doppeltür 2.OG x 14 lichte 2,72 wie Master (Pfosten 0,08); Meeting-Tisch mit Stützenaussparung, TV-Möbel 2.OG + Medienboard 1.OG um die Wandstützen ausgeschnitten; Büro-Querwand 2.OG y −11,2 auf 0,10 wie Master; Buchrückgabe-Automaten EG als Durchwurf in der Atrium-Glaswand (Öffnung mit Riegel); Kollisionen nur noch gewollte (Regale mit Stütze in der Reihe)",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v95.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1813/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v95.3dm",
+     "size": 1639374693,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e459377c2bc2418a84cc/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e459377c2bc2418a84cc/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v94.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1813/Aenderungen_v94.md",
+     "size": 4589,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6040248419f0495bac6c/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/6040248419f0495bac6c/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v95.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1813/Aenderungen_v95.md",
+     "size": 2320,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/159cb04afb8446a3b019/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/159cb04afb8446a3b019/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-29T18:10:37+01:00",
    "time": "2026-11-29T18:10:37+01:00",
    "who": "luca",
