@@ -40192,9 +40192,9 @@
    "kind": "ph",
    "title": "Detail 2",
    "x": 22531,
-   "y": 1517.5652312451493,
+   "y": 1532,
    "w": 420,
-   "ar": 1.1216646494449112,
+   "ar": 1.1311,
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
@@ -40825,16 +40825,15 @@
   {
    "id": "kopie-mx2070pi0/kopie-mx20wepy0/kopie-mx23goxk0/ph:mx205pc2",
    "kind": "ph",
-   "title": "Detail 2",
+   "title": "Detail 1",
    "x": 22531,
    "y": 1141,
    "w": 420,
-   "ar": 1.4141,
+   "ar": 1.1321,
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
-   "upload": true,
-   "fmt": "A3"
+   "upload": true
   }
  ]
 }
