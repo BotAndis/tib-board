@@ -40810,6 +40810,20 @@
    "hp": true,
    "section": "Hängeplan",
    "upload": true
+  },
+  {
+   "id": "kopie-mx2070pi0/kopie-mx20c2m30/kopie-mx23cx5q0/ph:mx205pc2",
+   "kind": "ph",
+   "title": "Fassaden Schnitt",
+   "x": 21210,
+   "y": 527,
+   "w": 420,
+   "ar": 0.7071,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan",
+   "upload": true,
+   "fmt": "A2"
   }
  ]
 }
