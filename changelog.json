@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-29T16:55:42+01:00",
+   "time": "2026-11-29T16:55:42+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Snapping beim Skalieren/Zuschneiden repariert – die Kante rastet jetzt deutlich an den direkten Nachbarn ein (Kanten und Abstand) und am Wandrand. Mehrere Pläne ausgewählt: an einer Ecke (oder Shift+Seite) ziehen skaliert alle zusammen als Block.",
+   "files": []
+  },
+  {
    "id": "andis:2026-11-29T16:48:14+01:00",
    "time": "2026-11-29T16:48:14+01:00",
    "who": "andis",
