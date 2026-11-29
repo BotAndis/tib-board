@@ -39572,8 +39572,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18515,
-   "y": 201,
+   "x": 18513,
+   "y": 199,
    "fmt": "A2"
   },
   {
@@ -40122,11 +40122,10 @@
    "id": "kopie-mx20matv1/ph:mx20lytx",
    "kind": "ph",
    "title": "Pikto",
-   "fmt": "A3",
    "x": 17938,
    "y": 675,
    "w": 420,
-   "ar": 1.4141,
+   "ar": 1.4511,
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
