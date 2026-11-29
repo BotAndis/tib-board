@@ -55,10 +55,14 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
 .bxs{display:flex;gap:.22em;flex:none;width:4.4em;padding-top:.12em}
 .bx{width:.9em;height:.9em;box-sizing:border-box;border:.11em solid var(--c);border-radius:.12em;background:#fff}
 .bx.on{background:var(--c)}
+.bx.ln{background:color-mix(in srgb, var(--c) 22%, #fff)}
+.clg{display:flex;gap:1.4em;margin-top:.5em;font-size:.72em;color:var(--mute);--c:var(--mute)}
+.clg span{display:flex;align-items:center;gap:.4em}
+.clg .bx{display:inline-block}
 .ct{flex:1}
 .ci.ok .ct{color:var(--mute)}
 .ct small{margin-left:.5em;font-size:.8em;color:var(--c);white-space:nowrap}
-.edit .chk .bx,.edit .chk .ct{cursor:pointer}
+.edit .chk .ci .bx,.edit .chk .ct{cursor:pointer}
 .edit .chk .ct:hover{text-decoration:underline}
 .label{position:absolute;font-size:180px;line-height:1;font-weight:600;letter-spacing:-.025em;white-space:nowrap;user-select:none}
 /* Hängeplan wall: 1 board px = 1 mm, a tick every metre along the floor */
@@ -442,16 +446,17 @@ function listEl(w) {
     let gd = 0, ga = 0;
     grp.style.setProperty("--c", g.c);
     for (const [id, t, n] of g.items) {
-      const a = reqCount(id), f = Math.min(n, a + (w.list[id] || 0)), row = el("div", "ci" + (f === n ? " ok" : "")); row.dataset.id = id;
-      row.append(el("span", "bxs", Array.from({ length: n }, (_, i) => `<span class="bx${i < f ? " on" : ""}" data-i="${i}"></span>`).join("")),
+      // f: boxes ticked as done (w.list); assigned plans only tint the boxes after them: assigned is not done
+      const a = reqCount(id), f = Math.min(n, w.list[id] || 0), row = el("div", "ci" + (f === n ? " ok" : "")); row.dataset.id = id;
+      row.append(el("span", "bxs", Array.from({ length: n }, (_, i) => `<span class="bx${i < f ? " on" : i < Math.min(n, a) ? " ln" : ""}" data-i="${i}"></span>`).join("")),
         el("span", "ct", esc(t) + (a ? `<small>${a} ${a === 1 ? "Plan" : "Pläne"}</small>` : "")));
       rows.push(row); gd += f; ga += n;
     }
     grp.append(el("div", "cg", `<span>${esc(g.k)}</span><b>${gd} / ${ga}</b>`), ...rows);
     body.append(grp); done += gd; all += ga;
   }
-  head.innerHTML = `<span>Abgabeleistungen</span><b>${done} / ${all}</b>`;
-  box.append(head, body);
+  head.innerHTML = `<span>Abgabeleistungen</span><b>${done} / ${all} fertig</b>`;
+  box.append(head, el("div", "clg", `<span><i class="bx"></i>offen</span><span><i class="bx ln"></i>Plan zugeordnet</span><span><i class="bx on"></i>fertig</span>`), body);
   return box;
 }
 function wallEl(w) {
@@ -1281,8 +1286,8 @@ function wallTool(f, w) {
   save();
 }
 function checkPoint(w, id, i) {
-  if (i != null) {  // box i: ticked boxes = assigned plans + ticks by hand; the hand ticks go up to this box or one below it
-    const a = reqCount(id), f = Math.min(REQ[id].n, a + (w.list[id] || 0)), m = Math.max(0, (i < f ? i : i + 1) - a);
+  if (i != null) {  // box i: done up to this box, or (a done box) up to the one before it
+    const f = Math.min(REQ[id].n, w.list[id] || 0), m = i < f ? i : i + 1;
     if (m) w.list[id] = m; else delete w.list[id];
     touch(w.id); lists(); return save();
   }
