@@ -1249,20 +1249,28 @@ function editDrag(e) {
     } };
   }
   if (c && rz && sel.has(c.item) && sel.size > 1 && (rz.length === 2 || e.shiftKey)) {
-    // corner (or Shift+side) of one of several selected cards: all of them scale as one block, its opposite corner / side stays put
+    // corner (or Shift+side) of one of several selected cards: every sheet scales, the gaps between them stay as they are;
+    // the group's opposite corner / side stays put
     const group = [...sel].filter(i => i.kind !== "stack"), befores = new Map(group.map(i => [i, keep(i)]));
     const box = i => [i.x, i.y, i.x + i.w, i.y + i.w / (i.ar || 1)];
     const x0 = Math.min(...group.map(i => box(i)[0])), y0 = Math.min(...group.map(i => box(i)[1]));
     const x1 = Math.max(...group.map(i => box(i)[2])), y1 = Math.max(...group.map(i => box(i)[3])), W0 = x1 - x0, H0 = y1 - y0;
     const sx = rz.includes("l") ? -1 : rz.includes("r") ? 1 : 0, sy = rz.includes("t") ? -1 : rz.includes("b") ? 1 : 0;
     const ax = sx > 0 ? x0 : sx < 0 ? x1 : (x0 + x1) / 2, ay = sy > 0 ? y0 : sy < 0 ? y1 : (y0 + y1) / 2;
-    let rw = W0, moved = false;
+    // along each axis the sheets cover intervals (merged); only covered length scales, the free length (gaps) does not
+    const merge = l => l.sort((p, q) => p[0] - q[0]).reduce((m, [a, b]) => (m.length && a <= m.at(-1)[1] ? (m.at(-1)[1] = Math.max(m.at(-1)[1], b)) : m.push([a, b]), m), []);
+    const ix = merge(group.map(i => [box(i)[0], box(i)[2]])), iy = merge(group.map(i => [box(i)[1], box(i)[3]]));
+    const cov = (iv, a, p) => iv.reduce((s, [u, v]) => s + Math.max(0, Math.min(v, Math.max(a, p)) - Math.max(u, Math.min(a, p))), 0);
+    const map = (iv, a, p, f) => { const c = cov(iv, a, p); return a + Math.sign(p - a) * (c * f + Math.abs(p - a) - c); };
+    const gX = W0 - cov(ix, x0, x1), gY = H0 - cov(iy, y0, y1);  // total gaps across the group
+    let rw = W0, rh = H0, moved = false;
     return { move(dx, dy) {
-      moved = true;
-      rw += !sy ? sx * dx : !sx ? sy * dy * W0 / H0 : Math.abs(dx) > Math.abs(dy * W0 / H0) ? sx * dx : sy * dy * W0 / H0;
-      const f = Math.max(.05, rw / W0);
+      moved = true; if (sx) rw += sx * dx; if (sy) rh += sy * dy;
+      const fx = (rw - gX) / (W0 - gX), fy = (rh - gY) / (H0 - gY);
+      const f = Math.max(.05, sx && sy ? (Math.abs(fx - 1) > Math.abs(fy - 1) ? fx : fy) : sx ? fx : fy);
       for (const [i, b] of befores) {
-        Object.assign(i, { x: ax + (b.x - ax) * f, y: ay + (b.y - ay) * f, w: b.w * f, ar: b.ar, fmt: undefined,
+        const bh = b.w / (b.ar || 1), cx = map(ix, ax, b.x + b.w / 2, f), cy = map(iy, ay, b.y + bh / 2, f);
+        Object.assign(i, { x: cx - b.w * f / 2, y: cy - bh * f / 2, w: b.w * f, ar: b.ar, fmt: undefined,
           crop: b.crop && { ...b.crop, x: b.crop.x * f, y: b.crop.y * f, w: b.crop.w * f } });
         touch(i.id); setBox(i);
       }
