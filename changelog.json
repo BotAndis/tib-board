@@ -1,6 +1,54 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-29T18:10:37+01:00",
+   "time": "2026-11-29T18:10:37+01:00",
+   "who": "luca",
+   "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
+   "files": [
+    {
+     "name": "TIB_EG_Staffage_M1-200_v17.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1810/TIB_EG_Staffage_M1-200_v17.pdf",
+     "size": 3644125,
+     "kind": "pdf",
+     "key": "tib_eg_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ed5f415efe945a69680/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3ed5f415efe945a69680/?dl=1",
+     "thumb": "thumbs/up/d23d990b82469e6c.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_Entwurf-EG_Grundriss_M1-200_v89.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1810/TIB_Entwurf-EG_Grundriss_M1-200_v89.pdf",
+     "size": 965435,
+     "kind": "pdf",
+     "key": "tib_entwurf-eg_grundriss_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e3cbcfc0688744559f73/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e3cbcfc0688744559f73/?dl=1",
+     "thumb": "thumbs/up/23634011e04e6dd9.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf_Master-2D_M1-1_v89.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1810/TIB_Entwurf_Master-2D_M1-1_v89.dxf",
+     "size": 8067005,
+     "kind": "file",
+     "key": "tib_entwurf_master-2d_m1-1.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fd2f6d3fe372425bb111/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/fd2f6d3fe372425bb111/?dl=1"
+    },
+    {
+     "name": "CHANGELOG.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1810/CHANGELOG.md",
+     "size": 38706,
+     "kind": "file",
+     "key": "changelog.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ba50d1ada894f7ab735/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3ba50d1ada894f7ab735/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-11-29T17:46:41+01:00",
    "time": "2026-11-29T17:46:41+01:00",
    "who": "andis",
