@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-29T16:32:54+01:00",
+   "time": "2026-11-29T16:32:54+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Final-Wand auf 7,09 m verbreitert. Hängeplan-Wände haben links eine Leiste: Abstand (fester Abstand in mm zwischen den Plänen), + Blatt (leerer Platzhalter, Doppelklick benennt ihn), A0–A4, Hoch/Quer, Zuschnitt zurück. Pläne haben Griffe wie ein Zuschnittrahmen: Ecken skalieren 1:1, Seiten schneiden ab, Shift+Seite skaliert 1:1. Shift+Ziehen zieht einen Auswahlrahmen, ausgewählte Pläne verschieben sich zusammen. Snapping: Wandrand, keine Überlappung, Gruppen snappen mit.",
+   "files": []
+  },
+  {
    "id": "luca:2026-11-29T16:31:58+01:00",
    "time": "2026-11-29T16:31:58+01:00",
    "who": "luca",
