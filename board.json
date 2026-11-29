@@ -40261,11 +40261,12 @@
    "x": 22322,
    "y": 885,
    "w": 420,
-   "ar": 1.4155,
+   "ar": 1.4141,
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
-   "upload": true
+   "upload": true,
+   "fmt": "A3"
   },
   {
    "id": "uploads/grafik_2.png",
@@ -40852,19 +40853,6 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
-  },
-  {
-   "id": "kopie-mx22ip2f0/ph:mx205pc2",
-   "kind": "ph",
-   "title": "Ansicht Pikto",
-   "x": 22322,
-   "y": 603.3171987020523,
-   "w": 420,
-   "ar": 1.6019998655011478,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan",
-   "upload": true
   }
  ]
 }
