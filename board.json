@@ -40977,6 +40977,19 @@
    "hp": true,
    "section": "Hängeplan",
    "upload": true
+  },
+  {
+   "id": "ph:mx24etxw",
+   "kind": "ph",
+   "title": "Platzhalter",
+   "fmt": "A1",
+   "x": 21436,
+   "y": 754,
+   "w": 841,
+   "ar": 1.4158,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
