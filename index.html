@@ -38,7 +38,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
 .mosaic img{width:100%;height:100%;object-fit:contain;background:#fff}
 .count{position:absolute;right:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:10px;padding:2px 8px;font-size:12px}
 .card.sel .media{outline:calc(1.5px * var(--k, 1)) solid #2a6cff;outline-offset:0}
-.card.rq:not(.sel) .media{outline:6px solid color-mix(in srgb, var(--rq) 50%, transparent);outline-offset:-6px}
+.card.rq:not(.sel) .media::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border:6px solid color-mix(in srgb, var(--rq) 50%, transparent)}  /* on top of the plan, inside its edge */
 /* Abgabeleistungen checklist right of the wall: exactly the wall's height, everything in em of the wall height (cqh) */
 .wall{container-type:size}
 .chk{position:absolute;left:calc(100% + 250px);top:0;height:100%;width:30em;box-sizing:border-box;padding:1.3em 1.5em 1.2em;
@@ -457,6 +457,8 @@ function listEl(w) {
   }
   head.innerHTML = `<span>Abgabeleistungen</span><b>${done} / ${all} fertig</b>`;
   box.append(head, el("div", "clg", `<span><i class="bx"></i>offen</span><span><i class="bx ln"></i>Plan zugeordnet</span><span><i class="bx on"></i>fertig</span>`), body);
+  // fonts wrap differently per browser: shrink the text (in wall heights, so it keeps scaling with the wall) until it fits
+  requestAnimationFrame(() => { for (let f = 2.05; box.scrollHeight > box.clientHeight + 1 && f > .8; f -= .05) box.style.fontSize = f.toFixed(2) + "cqh"; });
   return box;
 }
 function wallEl(w) {
