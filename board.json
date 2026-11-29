@@ -40690,15 +40690,29 @@
   {
    "id": "ph:mx20lytx",
    "kind": "ph",
-   "title": "Platzhalter",
-   "fmt": "A1",
-   "x": 20591,
-   "y": 754,
-   "w": 841,
-   "ar": 1.4158,
+   "title": "Perspektive",
+   "fmt": "A3",
+   "x": 23576,
+   "y": 250,
+   "w": 420,
+   "ar": 1.4141,
    "moved": true,
    "hp": true,
    "section": "Hängeplan"
+  },
+  {
+   "id": "kopie-mx20m61z0/ph:mx20lytx",
+   "kind": "ph",
+   "title": "Perspektive",
+   "fmt": "A3",
+   "x": 24016,
+   "y": 250,
+   "w": 420,
+   "ar": 1.4141,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan",
+   "upload": true
   }
  ]
 }
