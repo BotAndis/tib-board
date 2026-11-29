@@ -1,6 +1,25 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-29T12:24:26+01:00",
+   "time": "2026-11-29T12:24:26+01:00",
+   "who": "luca",
+   "msg": "Lageplan Dachaufsicht M 1:500 v1: Innenhof mit Bauminsel, Pflaster auf der ganzen Fläche, Rasen nach Punktschraffur, Westpark mit Sitzring und 5 neuen Bäumen",
+   "files": [
+    {
+     "name": "TIB_Lageplan-Dachaufsicht_M1-500_v1.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1224/TIB_Lageplan-Dachaufsicht_M1-500_v1.pdf",
+     "size": 289646,
+     "kind": "pdf",
+     "key": "tib_lageplan-dachaufsicht_m1-500.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/98012d5ac5df48088689/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/98012d5ac5df48088689/?dl=1",
+     "thumb": "thumbs/up/9e5fb4d70bc4c2b2.webp",
+     "ar": 1.4986
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-28T19:58:33+01:00",
    "time": "2026-11-28T19:58:33+01:00",
    "who": "luca",
