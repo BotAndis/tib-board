@@ -40954,14 +40954,15 @@
    "kind": "ph",
    "title": "Pikto",
    "fmt": "A3",
-   "x": 17748,
-   "y": 851,
+   "x": 17973,
+   "y": 266,
    "w": 420,
    "ar": 1.4141,
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
-   "upload": true
+   "upload": true,
+   "req": "d1"
   },
   {
    "id": "kopie-mx247olw0/kopie-mx24a9wf0/ph:mx20lytx",
