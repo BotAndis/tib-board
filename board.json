@@ -39572,8 +39572,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17666,
-   "y": 200
+   "x": 17924,
+   "y": 206
   },
   {
    "id": "hp:1a20e028fcb:4_Entwurf/Layout/TIB_09_Referenzen-1_A3_v4.pdf",
@@ -39591,8 +39591,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21087,
-   "y": 604
+   "x": 21641,
+   "y": 160
   },
   {
    "id": "hp:1a20e028fcc:4_Entwurf/Layout/TIB_09_Referenzen-2_A3_v4.pdf",
@@ -39610,8 +39610,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21087,
-   "y": 952
+   "x": 21641,
+   "y": 508
   },
   {
    "id": "hp:1a20e028fcd:4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz_M1-200_A0_v6.pdf",
@@ -39629,8 +39629,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18106,
-   "y": 200
+   "x": 18364,
+   "y": 206
   },
   {
    "id": "hp:1a20e028fce:4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz_M1-200_A0_v6.pdf",
@@ -39648,8 +39648,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18106,
-   "y": 1062
+   "x": 18364,
+   "y": 1068
   },
   {
    "id": "hp:1a20e028fcf:4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v3.pdf",
@@ -39667,8 +39667,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 19315,
-   "y": 200
+   "x": 19573,
+   "y": 206
   },
   {
    "id": "hp:1a20e028fd0:4_Entwurf/Layout/TIB_13_Schnitt-West_RotSchwarz_M1-200_Sondermass-841x285_v1.pdf",
@@ -39686,8 +39686,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 19315,
-   "y": 814
+   "x": 19573,
+   "y": 820
   },
   {
    "id": "hp:1a20e028fd1:4_Entwurf/Layout/TIB_13_Schnitt-Mitte_RotSchwarz_M1-200_Sondermass-841x285_v1.pdf",
@@ -39705,8 +39705,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 19315,
-   "y": 1119
+   "x": 19573,
+   "y": 1125
   },
   {
    "id": "hp:1a20e028fd2:4_Entwurf/Layout/TIB_15_Schnitt-Ost_M1-200_Sondermass-841x478_v3.pdf",
@@ -39724,8 +39724,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 19315,
-   "y": 1424
+   "x": 19573,
+   "y": 1430
   },
   {
    "id": "hp:1a20e028fd3:4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz+Schnitte_M1-200_Uebergroesse-420x771_v6.pdf",
@@ -39768,8 +39768,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17666,
-   "y": 1412,
+   "x": 17924,
+   "y": 1418,
    "crop": {
     "x": 40,
     "y": 12,
@@ -39793,8 +39793,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22061,
-   "y": 829,
+   "x": 17310,
+   "y": 1459.3032821285508,
    "fmt": "A2"
   },
   {
@@ -39927,8 +39927,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17666,
-   "y": 518,
+   "x": 17924,
+   "y": 524,
    "crop": {
     "x": 6,
     "y": 0,
@@ -40270,8 +40270,8 @@
    "kind": "ph",
    "title": "Ansicht Pikto",
    "fmt": "A2",
-   "x": 20176,
-   "y": 200,
+   "x": 20434,
+   "y": 206,
    "w": 420,
    "ar": 0.7071,
    "moved": true,
