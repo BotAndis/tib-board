@@ -100,11 +100,29 @@ iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 #save{bottom:58px}
 #undo{bottom:100px}
 #add{bottom:142px}
-.edit .card{cursor:move}
+.edit .card{cursor:move;user-select:none}
 .edit .label{cursor:move}
 .rz{display:none;position:absolute;right:0;top:var(--h);width:calc(16px * var(--k, 1));height:calc(16px * var(--k, 1));transform:translate(50%,-50%);
   background:#fff;border:calc(2px * var(--k, 1)) solid #2a6cff;border-radius:50%;cursor:nwse-resize;z-index:1}
 .edit .card:hover .rz,.edit .card.sel .rz{display:block}
+/* side handles: drag an edge to extend or cut the sheet without scaling it */
+.sd{display:none;position:absolute;z-index:1;--t:calc(12px * var(--k, 1))}
+.sd[data-s=l],.sd[data-s=r]{top:0;height:var(--h);width:var(--t);cursor:ew-resize}
+.sd[data-s=l]{left:0;transform:translateX(-50%)}.sd[data-s=r]{right:0;transform:translateX(50%)}
+.sd[data-s=t],.sd[data-s=b]{left:0;width:100%;height:var(--t);cursor:ns-resize}
+.sd[data-s=t]{top:0;transform:translateY(-50%)}.sd[data-s=b]{top:var(--h);transform:translateY(-50%)}
+.sd:hover{background:rgba(42,108,255,.35)}
+.edit .card:hover .sd,.edit .card.sel .sd{display:block}
+.media>.in{position:absolute;left:0;top:0;width:100%;height:100%}
+.ph .media{outline:2px dashed #c9c6be;outline-offset:-2px}
+.ph .tile{background:#fff;font-size:60px;text-transform:none;letter-spacing:0;color:var(--mute);text-align:center;padding:5%}
+#ph{position:fixed;right:16px;bottom:184px;z-index:5;padding:8px 14px;border:1px solid var(--ink);background:#fff;font:inherit;cursor:pointer}
+#fmt{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:5;display:flex;gap:4px;padding:6px;border:1px solid var(--ink);background:#fff}
+#fmt[hidden],#ph[hidden]{display:none}
+#fmt button{background:none;border:1px solid transparent;font:inherit;cursor:pointer;padding:4px 10px}
+#fmt button:hover{border-color:var(--ink)}
+#fmt span{width:1px;background:var(--line);margin:0 4px}
+.marq{position:absolute;background:rgba(42,108,255,.08);outline:calc(1.5px * var(--k, 1)) solid #2a6cff;pointer-events:none;z-index:4}
 @media (max-width:600px){.bar{gap:12px;padding:10px 12px}}
 .kb{position:fixed;left:12px;bottom:10px;z-index:5;color:var(--mute);text-decoration:none;font-size:12px}
 .kb:hover{color:var(--ink)}
@@ -317,7 +335,8 @@ function thumbImg(src) {
 
 function media(item, big) {
   const m = el("div", "media");
-  if (item.kind === "stack") {
+  if (item.kind === "ph") m.append(el("div", "tile", esc(item.title || "")));
+  else if (item.kind === "stack") {
     const mo = el("div", "mosaic");
     for (const c of item.items.slice(0, 4)) mo.append(c.thumb ? thumbImg(c.thumb) : el("div", "", esc(c.ext)));
     m.append(mo, el("span", "count", item.items.length));
@@ -333,14 +352,21 @@ function media(item, big) {
 
 function card(item) {
   const c = el("div", "card " + item.kind); c.item = item;
-  const m = media(item);
-  const ar = item.ar || 1;
-  m.style.width = item.w + "px"; m.style.height = item.w / ar + "px"; c.style.setProperty("--h", item.w / ar + "px");
-  c.style.left = item.x + "px"; c.style.top = item.y + "px"; c.style.width = item.w + "px";
-  c.append(m, el("div", "cap", dlLink(item) + esc(item.title) + (item.kind === "stack" ? ` · ${item.items.length}` : "")));
+  const m = media(item), inn = el("div", "in");  // inn: the content; m is the sheet, which may cut or extend it (item.crop)
+  inn.append(...m.childNodes); m.append(inn);
+  c.append(m, el("div", "cap", item.kind === "ph" ? esc(item.fmt || "") : dlLink(item) + esc(item.title) + (item.kind === "stack" ? ` · ${item.items.length}` : "")));
   c.append(el("div", "rz"));  // resize handle, shown only while unlocked (.edit)
-  if (item.kind === "pdf" && item.url) pdfTargets.push({ box: m, page: () => getDoc(item.url).then(d => d.getPage(1)), minPx: 1250 });
+  if (item.hp) for (const s of "lrtb") { const d = el("div", "sd"); d.dataset.s = s; c.append(d); }  // cut / extend: Hängeplan sheets only
+  setBox(item, c);
+  if (item.kind === "pdf" && item.url) pdfTargets.push({ box: inn, page: () => getDoc(item.url).then(d => d.getPage(1)), minPx: 1250 });
   return c;
+}
+// item.ar: the sheet's aspect; item.crop {x, y, w, ar}: where the content sits on the sheet (mm), when it was cut, extended or fitted
+function setBox(it, c = it.el) {
+  const m = c.querySelector(".media"), k = it.crop, h = it.w / (it.ar || 1);
+  c.style.left = it.x + "px"; c.style.top = it.y + "px"; c.style.width = m.style.width = it.w + "px"; m.style.height = h + "px"; c.style.setProperty("--h", h + "px");
+  Object.assign(m.firstChild.style, k ? { left: k.x + "px", top: k.y + "px", width: k.w + "px", height: k.w / k.ar + "px" } : { left: "", top: "", width: "", height: "" },
+    { clipPath: k?.c ? `inset(${k.c.map(q => q * 100 + "%").join(" ")})` : "" });
 }
 
 function label(l) {
@@ -369,7 +395,7 @@ const view = new View(host, world, {
   onClick(t, e) {
     if (editing) return select(t, e);
     const a = t.closest?.("a.dl"); if (a) { location.href = a.href; return; }  // pointer capture on the host swallows the link's own click
-    const c = t.closest?.(".card"); if (c) openItem(c.item, siblingsOf(c.item));
+    const c = t.closest?.(".card"); if (c && c.item.kind !== "ph") openItem(c.item, siblingsOf(c.item));
   },
   onDrag: e => editing ? editDrag(e) : null,
 });
@@ -900,7 +926,7 @@ async function push() {
     const mine = new Map([...board.items, ...board.labels].map(i => [i.id, i]));
     for (const o of [...nb.items, ...nb.labels]) {
       const m = ids.has(o.id) && mine.get(o.id);
-      if (m) for (const k of ["x", "y", "w", "text", "moved"]) if (k in m) o[k] = m[k];
+      if (m) for (const k of ["x", "y", "w", "ar", "crop", "fmt", "title", "text", "moved"]) if (k in m) o[k] = m[k];
     }
     for (const id of ids.keys()) if ((mine.get(id)?.upload || mine.get(id)?.hp) && !nb.items.some(i => i.id === id)) nb.items.push(strip(mine.get(id)));
     nb.items = nb.items.filter(i => !gone.has(i.id));
@@ -981,10 +1007,6 @@ async function upload(file, x, y, old) {
 const undos = [], undoBtn = el("button", "", "↶"); undoBtn.id = "undo"; undoBtn.title = "Rückgängig (Strg+Z)"; undoBtn.hidden = true;
 // no before: an upload / a sheet hung on the wall; removed: a sheet taken off the wall
 function remember(id, before, removed) { undos.push({ id, before, removed }); undoBtn.hidden = false; }
-function setBox(it) {
-  const c = it.el, m = c.querySelector(".media");
-  c.style.left = it.x + "px"; c.style.top = it.y + "px"; c.style.width = m.style.width = it.w + "px"; m.style.height = it.w / (it.ar || 1) + "px"; c.style.setProperty("--h", m.style.height);
-}
 function undo() {
   const u = undos.pop(); undoBtn.hidden = !undos.length;
   if (u?.removed) { gone.delete(u.id); board.items.push(u.removed); world.append(u.removed.el = card(u.removed)); touch(u.id); save(); return; }
@@ -992,7 +1014,8 @@ function undo() {
   if (!u.before) { gone.add(o.id); o.el.remove(); board.items.splice(board.items.indexOf(o), 1); }
   else {
     Object.assign(o, u.before);
-    if (o.el.lab) { o.el.textContent = o.text; o.el.style.left = o.x + "px"; o.el.style.top = o.y + "px"; } else setBox(o);
+    if (o.el.lab) { o.el.textContent = o.text; o.el.style.left = o.x + "px"; o.el.style.top = o.y + "px"; }
+    else { const n = card(o); o.el.replaceWith(n); o.el = n; select({}); if (o.kind === "model" && o.url) io.observe(n.querySelector(".media")); }  // new card: name, format and cut come back too
   }
   touch(o.id); save();
 }
@@ -1002,8 +1025,8 @@ const sel = new Set();
 function select(t, e) {
   const c = t.closest?.(".card");
   if (!e?.shiftKey) { for (const s of sel) s.el.classList.remove("sel"); sel.clear(); }
-  if (!c) return;
-  if (sel.has(c.item)) { sel.delete(c.item); c.classList.remove("sel"); } else { sel.add(c.item); c.classList.add("sel"); }
+  if (c) { if (sel.has(c.item)) { sel.delete(c.item); c.classList.remove("sel"); } else { sel.add(c.item); c.classList.add("sel"); } }
+  document.getElementById("fmt").hidden = !editing || ![...sel].some(i => i.hp);  // paper sizes: Hängeplan sheets only
 }
 
 /* ---------- Hängeplan: the wall is in mm, sheets hang at paper size and snap to each other ---------- */
@@ -1048,14 +1071,88 @@ function snap(it, w) {  // edges, centres and the gaps already used on this wall
   guides(w, bx.line, by.line);
 }
 
+const keep = it => ({ x: it.x, y: it.y, w: it.w, ar: it.ar, crop: it.crop, fmt: it.fmt, title: it.title, moved: it.moved });  // undo snapshot; crop is replaced, never mutated
+// edge drag: the sheet grows (white paper) or shrinks (cuts the content) on that side; the content keeps its size and place
+function cut(it, s, dx, dy) {
+  let h = it.w / (it.ar || 1);
+  const k = it.kind === "ph" ? {} : { ...(it.crop || { x: 0, y: 0, w: it.w, ar: it.ar || 1 }) };
+  if (s === "l") { dx = Math.min(dx, it.w - 20); it.x += dx; it.w -= dx; k.x -= dx; }
+  if (s === "r") it.w = Math.max(20, it.w + dx);
+  if (s === "t") { dy = Math.min(dy, h - 20); it.y += dy; h -= dy; k.y -= dy; }
+  if (s === "b") h = Math.max(20, h + dy);
+  it.ar = it.w / h; it.fmt = undefined;
+  if (it.kind !== "ph") it.crop = k;
+}
+// DIN format: the sheet becomes exactly that paper size (same centre), the content fits inside it
+const DIN = { A0: [841, 1189], A1: [594, 841], A2: [420, 594], A3: [297, 420], A4: [210, 297] };
+function setFmt(it, f, flip) {
+  const land = (it.ar || 1) >= 1 !== !!flip, [a, b] = DIN[f], W = land ? b : a, H = land ? a : b;
+  // the sheet as it looks now (cut and white extensions included) is scaled to fit the paper and centred on it;
+  // what was cut off stays hidden (crop.c: clip of the content as [top, right, bottom, left] fractions)
+  const h = it.w / (it.ar || 1), k = it.crop || { x: 0, y: 0, w: it.w, ar: it.ar || 1 }, kh = k.w / k.ar, c = k.c || [0, 0, 0, 0];
+  const cx = it.x + it.w / 2, cy = it.y + h / 2;
+  const v = [Math.max(0, k.y + c[0] * kh), Math.min(it.w, k.x + k.w - c[1] * k.w), Math.min(h, k.y + kh - c[2] * kh), Math.max(0, k.x + c[3] * k.w)];  // visible part of the content, frame coords
+  const s = Math.min(W / it.w, H / h), ox = (W - it.w * s) / 2, oy = (H - h * s) / 2;
+  const nc = [(v[0] - k.y) / kh, (k.x + k.w - v[1]) / k.w, (k.y + kh - v[2]) / kh, (v[3] - k.x) / k.w].map(q => +Math.max(0, q).toFixed(4));
+  const n = { x: Math.round(k.x * s + ox), y: Math.round(k.y * s + oy), w: Math.round(k.w * s), ar: k.ar, ...(nc.some(q => q > .001) && { c: nc }) };
+  it.x = Math.round(cx - W / 2); it.y = Math.round(cy - H / 2); it.w = W; it.ar = +(W / H).toFixed(4); it.fmt = f;
+  it.crop = it.kind === "ph" || (!n.c && Math.abs(n.x) < 2 && Math.abs(n.y) < 2 && Math.abs(n.w - W) < 3) ? undefined : n;
+  if (it.kind === "ph") it.el.querySelector(".cap").textContent = f;
+}
+const nearest = it => Object.keys(DIN).reduce((b, f) => Math.abs(DIN[f][1] - Math.max(it.w, it.w / (it.ar || 1))) < Math.abs(DIN[b][1] - Math.max(it.w, it.w / (it.ar || 1))) ? f : b);
+const fmtBar = el("div"); fmtBar.id = "fmt"; fmtBar.hidden = true;
+fmtBar.innerHTML = Object.keys(DIN).map(f => `<button data-f="${f}">${f}</button>`).join("")
+  + `<span></span><button data-f="flip" title="Hoch / Quer">↻</button><button data-f="reset" title="Zuschnitt zurücksetzen">Zuschnitt ✕</button>`;
+document.body.append(fmtBar);
+fmtBar.onclick = e => {
+  const f = e.target.dataset?.f; if (!f) return;
+  for (const it of sel) {
+    if (!it.hp) continue;
+    const before = keep(it);
+    if (f === "reset") { if (!it.crop) continue; it.w = it.crop.w; it.ar = it.crop.ar; it.x += it.crop.x; it.y += it.crop.y; it.crop = undefined; it.fmt = undefined; }
+    else if (f === "flip") setFmt(it, it.fmt || nearest(it), true);
+    else setFmt(it, f);
+    setBox(it); touch(it.id); it.moved = true; remember(it.id, before);
+  }
+  save();
+};
 function editDrag(e) {
-  const rz = e.target.closest(".rz"), c = e.target.closest(".card"), lab = e.target.closest(".label:not(.wt)");
+  const rz = e.target.closest(".rz") || e.target.closest(".sd")?.dataset.s, c = e.target.closest(".card"), lab = e.target.closest(".label:not(.wt)");
   let before;  // set on the first move, so a plain click changes nothing
+  if (e.shiftKey && !rz) {  // Shift+drag: selection frame (adds to the selection); Shift+click still toggles one card
+    const r = host.getBoundingClientRect(), x0 = (e.clientX - r.left - view.x) / view.s, y0 = (e.clientY - r.top - view.y) / view.s;
+    let x1 = x0, y1 = y0; const box = el("div", "marq");
+    return { move(dx, dy) {
+      if (!box.isConnected) world.append(box);
+      x1 += dx; y1 += dy;
+      Object.assign(box.style, { left: Math.min(x0, x1) + "px", top: Math.min(y0, y1) + "px", width: Math.abs(x1 - x0) + "px", height: Math.abs(y1 - y0) + "px" });
+    }, end() {
+      if (!box.isConnected) return select(e.target, e);
+      box.remove();
+      const [a, b, p, q] = [Math.min(x0, x1), Math.min(y0, y1), Math.max(x0, x1), Math.max(y0, y1)];
+      for (const it of board.items) if (it.el?.isConnected && !sel.has(it) && it.x < p && it.x + it.w > a && it.y < q && it.y + it.w / (it.ar || 1) > b) select(it.el, { shiftKey: true });
+    } };
+  }
+  if (c && !rz && sel.has(c.item) && sel.size > 1) {  // drag one of several selected cards: all of them move
+    const group = [...sel], befores = new Map();
+    return { move(dx, dy) {
+      for (const it of group) { if (!befores.has(it)) befores.set(it, keep(it)); touch(it.id); it.x += dx; it.y += dy; setBox(it); }
+    }, end() {
+      if (!befores.size) return select(c, e);
+      for (const it of group) { it.x = Math.round(it.x); it.y = Math.round(it.y); it.moved = true; remember(it.id, befores.get(it)); }
+      save();
+    } };
+  }
   if (c) {
     let it = c.item, rx = it.x, ry = it.y, hung = false;  // rx/ry: where the pointer put it, before snapping
     return { move(dx, dy, ev) {
-      before ??= { x: it.x, y: it.y, w: it.w, moved: it.moved }; touch(it.id);
-      if (rz) { it.w = Math.max(60, it.w + dx); setBox(it); return; }
+      before ??= keep(it); touch(it.id);
+      if (typeof rz === "string") { cut(it, rz, dx, dy); setBox(it); return; }
+      if (rz) {  // corner: scales sheet and content together
+        const f = Math.max(60, it.w + dx) / it.w; it.w *= f; it.fmt = undefined;
+        if (it.crop) it.crop = { ...it.crop, x: it.crop.x * f, y: it.crop.y * f, w: it.crop.w * f };
+        setBox(it); return;
+      }
       rx += dx; ry += dy;
       const h = it.w / (it.ar || 1), w = wallAt(rx + it.w / 2, ry + h / 2);
       if (w && !it.hp && !hung && it.kind !== "stack") {
@@ -1069,7 +1166,8 @@ function editDrag(e) {
     }, end() {
       guides();
       if (!before) return select(c, e);  // not moved: a click
-      it.x = Math.round(it.x); it.y = Math.round(it.y); it.w = Math.round(it.w);
+      it.x = Math.round(it.x); it.y = Math.round(it.y); it.w = Math.round(it.w); it.ar = +(+it.ar || 1).toFixed(4);
+      if (it.crop) it.crop = { ...it.crop, x: Math.round(it.crop.x), y: Math.round(it.crop.y), w: Math.round(it.crop.w) };
       if (hung) remember(it.id);
       else if (it.hp && !rz && !wallOf(it)) {  // dragged off the wall: the copy goes
         gone.add(it.id); it.el.remove(); board.items.splice(board.items.indexOf(it), 1);
@@ -1094,15 +1192,31 @@ function editDrag(e) {
     editing = !editing;
     document.body.classList.toggle("edit", editing);
     lock.innerHTML = editing ? OPEN : LOCKED; lock.title = editing ? "Sperren" : "Zum Bearbeiten entsperren";
-    btn.hidden = add.hidden = !editing; undoBtn.hidden = !editing || !undos.length;
+    btn.hidden = add.hidden = phBtn.hidden = !editing; undoBtn.hidden = !editing || !undos.length;
     if (!editing) select({});
   };
   document.body.append(lock, btn, undoBtn);
   undoBtn.onclick = undo;
   addEventListener("keydown", e => {
     if (editing && ov.hidden && (e.ctrlKey || e.metaKey) && !e.shiftKey && e.key.toLowerCase() === "z" && !e.target.isContentEditable) { e.preventDefault(); undo(); }
+    // Entf: selected placeholders and wall copies go (originals stay in their sections)
+    if (editing && ov.hidden && (e.key === "Delete" || e.key === "Backspace") && !e.target.isContentEditable && sel.size) {
+      for (const it of [...sel]) if (it.kind === "ph" || it.hp) {
+        gone.add(it.id); it.el.remove(); board.items.splice(board.items.indexOf(it), 1); sel.delete(it); touch(it.id); remember(it.id, null, it);
+      }
+      select({}); save();
+    }
   });
-  world.addEventListener("dblclick", e => {
+  host.addEventListener("dblclick", ev => {  // pointer capture makes the host the target: look up what is under the pointer
+    const e = { target: document.elementFromPoint(ev.clientX, ev.clientY) || ev.target };
+    const card = editing && e.target.closest(".card");
+    if (card?.item.hp) {  // name a Hängeplan sheet, e.g. a placeholder "Perspektive"
+      const it = card.item, s = prompt("Name:", it.title || ""); if (s == null) return;
+      remember(it.id, keep(it)); it.title = s.trim(); touch(it.id);
+      if (it.kind === "ph") card.querySelector(".tile").textContent = it.title;
+      else card.querySelector(".cap").innerHTML = dlLink(it) + esc(it.title);
+      return save();
+    }
     const wt = editing && e.target.closest(".wt");
     if (wt) {  // wall size in metres
       const w = wt.parentNode.wl, s = prompt("Wand in m (Breite × Höhe):", `${m2(w.w)} × ${m2(w.h)}`);
@@ -1188,7 +1302,22 @@ function editDrag(e) {
   const add = el("button", "", "+"); add.id = "add"; add.title = "Datei hochladen (oder hineinziehen / Strg+V)"; add.hidden = true;
   add.onclick = () => pick.click();
   pick.onchange = () => { place([...pick.files], ...mid()); pick.value = ""; };
-  document.body.append(add, pick);
+  // empty sheet (A1 landscape) on a Hängeplan wall: where the view is, else in the middle of the nearest wall, which the view then shows
+  const phBtn = el("button", "", "▭"); phBtn.id = "ph"; phBtn.title = "Leeres Blatt auf die Hängeplan-Wand (Platzhalter)"; phBtn.hidden = true;
+  phBtn.onclick = () => {
+    let [mx, my] = mid();
+    if (!board.walls.length) return;
+    if (!wallAt(mx, my)) {
+      const w = board.walls.reduce((b, w) => Math.hypot(w.x + w.w / 2 - mx, w.y + w.h / 2 - my) < Math.hypot(b.x + b.w / 2 - mx, b.y + b.h / 2 - my) ? w : b);
+      mx = w.x + w.w / 2; my = w.y + w.h / 2;
+      const r = host.getBoundingClientRect(); view.x = r.width / 2 - mx * view.s; view.y = r.height / 2 - my * view.s; view.apply();
+    }
+    const it = { id: `ph:${Date.now().toString(36)}`, kind: "ph", title: "Platzhalter", fmt: "A1", x: Math.round(mx - 420), y: Math.round(my - 297), w: 841, ar: 1.4158,
+      moved: true, hp: true, section: "Hängeplan" };
+    touch(it.id); board.items.push(it); world.append(it.el = card(it)); remember(it.id);
+    select({}); select(it.el); save(true);
+  };
+  document.body.append(add, pick, phBtn);
   addEventListener("beforeunload", e => { if (REPO && (dirty.size || saving)) e.preventDefault(); });
 }
 </script>
