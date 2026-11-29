@@ -39591,8 +39591,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17666,
-   "y": 517
+   "x": 21087,
+   "y": 604
   },
   {
    "id": "hp:1a20e028fcc:4_Entwurf/Layout/TIB_09_Referenzen-2_A3_v4.pdf",
@@ -39762,17 +39762,17 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_03_Nutzung_M1-200_A2_v6.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_03_Nutzung_M1-200_A2_v6.pdf&raw=1",
    "thumb": "thumbs/bbacd537e7092302.webp",
-   "ar": 0.8809,
+   "ar": 0.8601,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5fac219ec6f64044a03e/",
    "w": 420,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
    "x": 17666,
-   "y": 1683,
+   "y": 1412,
    "crop": {
     "x": 40,
-    "y": 0,
+    "y": 12,
     "w": 337,
     "ar": 0.7071
    }
@@ -39927,8 +39927,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17666,
-   "y": 1151,
+   "x": 17631.310717900385,
+   "y": 880.4287454323994,
    "crop": {
     "x": 92,
     "y": 0,
