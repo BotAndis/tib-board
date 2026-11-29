@@ -40357,8 +40357,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 25208,
-   "y": 288,
+   "x": 25632,
+   "y": 138,
    "fmt": "A2"
   },
   {
@@ -40377,8 +40377,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 25208,
-   "y": 728,
+   "x": 25632,
+   "y": 578,
    "fmt": "A2"
   },
   {
@@ -40570,8 +40570,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 25208,
-   "y": 1168,
+   "x": 25632,
+   "y": 1018,
    "fmt": "A2"
   },
   {
