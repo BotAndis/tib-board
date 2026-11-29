@@ -1,6 +1,78 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-29T20:25:12+01:00",
+   "time": "2026-11-29T20:25:12+01:00",
+   "who": "luca",
+   "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
+   "files": [
+    {
+     "name": "tib_aussen_v07.blend",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_2025/tib_aussen_v07.blend",
+     "size": 1530492019,
+     "kind": "file",
+     "key": "tib_aussen.blend",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7949a28ec08b4959ad9b/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/7949a28ec08b4959ad9b/?dl=1"
+    },
+    {
+     "name": "baeume_neu_test1.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_2025/baeume_neu_test1.jpg",
+     "size": 235108,
+     "kind": "image",
+     "key": "baeume_neu_test1.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/eec30cb736274769aab5/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/eec30cb736274769aab5/?dl=1",
+     "thumb": "thumbs/up/43a0c0101acc42c4.webp",
+     "ar": 1.7787
+    },
+    {
+     "name": "kante_nah_v6.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_2025/kante_nah_v6.jpg",
+     "size": 326966,
+     "kind": "image",
+     "key": "kante_nah.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/511fa8a313be4281a3aa/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/511fa8a313be4281a3aa/?dl=1",
+     "thumb": "thumbs/up/c53ce74e7b45de62.webp",
+     "ar": 1.7787
+    },
+    {
+     "name": "eingang_bestandsmaterial3.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_2025/eingang_bestandsmaterial3.jpg",
+     "size": 267627,
+     "kind": "image",
+     "key": "eingang_bestandsmaterial3.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c81ef94a2a2f40319d86/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/c81ef94a2a2f40319d86/?dl=1",
+     "thumb": "thumbs/up/77a5c41082abf5fc.webp",
+     "ar": 1.7787
+    },
+    {
+     "name": "glas_weniger_spiegeln.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_2025/glas_weniger_spiegeln.jpg",
+     "size": 268948,
+     "kind": "image",
+     "key": "glas_weniger_spiegeln.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e1ac4f62da2449ec8d2f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e1ac4f62da2449ec8d2f/?dl=1",
+     "thumb": "thumbs/up/f52fe4e8dadd77cd.webp",
+     "ar": 1.7787
+    },
+    {
+     "name": "vorhang_rand_links2.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_2025/vorhang_rand_links2.jpg",
+     "size": 528490,
+     "kind": "image",
+     "key": "vorhang_rand_links2.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/46b27ef234fa4cf2a5bf/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/46b27ef234fa4cf2a5bf/?dl=1",
+     "thumb": "thumbs/up/80868128e78f7eea.webp",
+     "ar": 1.0
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-29T20:23:42+01:00",
    "time": "2026-11-29T20:23:42+01:00",
    "who": "luca",
