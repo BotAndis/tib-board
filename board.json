@@ -40853,6 +40853,19 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
+  },
+  {
+   "id": "ph:mx22j10r",
+   "kind": "ph",
+   "title": "Pikto",
+   "fmt": "A3",
+   "x": 22322,
+   "y": 568,
+   "w": 420,
+   "ar": 1.4141,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
