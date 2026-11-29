@@ -39585,14 +39585,15 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_09_Referenzen-1_A3_v4.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_09_Referenzen-1_A3_v4.pdf&raw=1",
    "thumb": "thumbs/2f3973b80c0b94b6.webp",
-   "ar": 1.4139,
+   "ar": 1.4143,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3061efa3896e4f0aa40a/",
-   "w": 420,
+   "w": 594,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17512,
-   "y": 779
+   "x": 17563,
+   "y": 568,
+   "fmt": "A2"
   },
   {
    "id": "hp:1a20e028fcc:4_Entwurf/Layout/TIB_09_Referenzen-2_A3_v4.pdf",
@@ -39604,14 +39605,15 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_09_Referenzen-2_A3_v4.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_09_Referenzen-2_A3_v4.pdf&raw=1",
    "thumb": "thumbs/707faa66ca808bea.webp",
-   "ar": 1.4139,
+   "ar": 1.4143,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a4c7a0568f7c4cb39e11/",
-   "w": 420,
+   "w": 594,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17512,
-   "y": 1096
+   "x": 17563,
+   "y": 1008,
+   "fmt": "A2"
   },
   {
    "id": "hp:1a20e028fcd:4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz_M1-200_A0_v6.pdf",
@@ -39789,12 +39791,13 @@
    "thumb": "thumbs/c8bcfe26332bad37.webp",
    "ar": 1.4143,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6e65f2b3cd7746cfa4f4/",
-   "w": 695,
+   "w": 594,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17512,
-   "y": 1412
+   "x": 17563,
+   "y": 1448,
+   "fmt": "A2"
   },
   {
    "id": "hp:1a20e028fd6:4_Entwurf/Layout/TIB_10_Perspektive-1_A3_v1.pdf",
