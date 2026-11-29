@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-29T18:26:51+01:00",
+   "time": "2026-11-29T18:26:51+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Checkliste – zugeordnete Pläne färben ein Kästchen nur noch hell ein; fertig ist ein Punkt erst, wenn das Kästchen von Hand abgehakt ist (voll gefärbt). Die Zähler zählen nur fertige Kästchen; Legende oben in der Liste.",
+   "files": []
+  },
+  {
    "id": "andis:2026-11-29T18:16:45+01:00",
    "time": "2026-11-29T18:16:45+01:00",
    "who": "andis",
