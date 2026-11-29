@@ -1114,16 +1114,26 @@ function scaleAt(it, f, sx, sy) {
   if (it.crop) it.crop = { ...it.crop, x: it.crop.x * f, y: it.crop.y * f, w: it.crop.w * f };
 }
 // resize snapping: the dragged edge goes to another sheet's edge, the fixed gap next to it or the wall margin (12 screen px)
-// never into a neighbour (1 mm slack); with a fixed gap (wall tools) never flush against one either
+// prefers lines that keep out of a neighbour (with a fixed gap: not flush against one either)
 function snapSize(it, w, sx, sy, scale, base) {  // base: the sheet when the drag began
   const t = 12 / view.s, fixed = w.gap != null, G = fixed ? w.gap : GAP, h = it.w / (it.ar || 1);
   const os = board.items.filter(o => o !== it && o.kind !== "stack" && wallOf(o) === w).map(o => ({ x: o.x, y: o.y, w: o.w, h: o.w / (o.ar || 1) }));
+  // only the direct neighbours count (every sheet on the wall gives so many lines that it would stick everywhere):
+  // left / right: their top and bottom, and the gap next to them; above / below: their left and right, and the gap
+  const row = o => o.y < it.y + h && it.y < o.y + o.h, col = o => o.x < it.x + it.w && it.x < o.x + o.w;
+  const first = (l, k) => l.sort((p, q) => k(p) - k(q))[0];
+  const L = first(os.filter(o => row(o) && o.x + o.w <= it.x + 1), o => -(o.x + o.w)), R = first(os.filter(o => row(o) && o.x >= it.x + it.w - 1), o => o.x);
+  const U = first(os.filter(o => col(o) && o.y + o.h <= it.y + 1), o => -(o.y + o.h)), D = first(os.filter(o => col(o) && o.y >= it.y + h - 1), o => o.y);
   const cand = [];  // [axis, line]
   if (sx) cand.push(["x", w.x + G], ["x", w.x + w.w - G]);
   if (sy) cand.push(["y", w.y + G], ["y", w.y + w.h - G]);
-  for (const o of os) {
-    if (sx) cand.push(["x", o.x], ["x", o.x + o.w], ["x", o.x - G], ["x", o.x + o.w + G]);
-    if (sy) cand.push(["y", o.y], ["y", o.y + o.h], ["y", o.y - G], ["y", o.y + o.h + G]);
+  for (const o of [L, R]) if (o) {
+    if (sx) cand.push(["x", o.x - G], ["x", o.x + o.w + G], ...(fixed ? [] : [["x", o.x], ["x", o.x + o.w]]));
+    if (sy) cand.push(["y", o.y], ["y", o.y + o.h]);
+  }
+  for (const o of [U, D]) if (o) {
+    if (sy) cand.push(["y", o.y - G], ["y", o.y + o.h + G], ...(fixed ? [] : [["y", o.y], ["y", o.y + o.h]]));
+    if (sx) cand.push(["x", o.x], ["x", o.x + o.w]);
   }
   const ex = sx > 0 ? it.x + it.w : it.x, ey = sy > 0 ? it.y + h : it.y;
   const put = (a, v) => {  // the sheet with its dragged edge on line v
@@ -1140,11 +1150,12 @@ function snapSize(it, w, sx, sy, scale, base) {  // base: the sheet when the dra
   const m = fixed ? G - 1 : -1, near = (n, o) => { const nh = n.w / (n.ar || 1); return n.x < o.x + o.w + m && o.x < n.x + n.w + m && n.y < o.y + o.h + m && o.y < n.y + nh + m; };
   const bad = n => n.w < 20 || n.w / (n.ar || 1) < 20 || os.some(o => near(n, o) && !near(base, o));  // only conflicts the drag would create
   const ok = cand.map(([a, v]) => [a, v, Math.abs(v - (a === "x" ? ex : ey))]).filter(c => c[2] < t).sort((p, q) => p[2] - q[2]);
-  for (const [a, v] of ok) {
-    const n = put(a, v); if (bad(n)) continue;
-    Object.assign(it, n); return guides(w, a === "x" ? v : undefined, a === "y" ? v : undefined);
-  }
-  guides();
+  // the nearest line that keeps clear of the neighbours; if every one touches a neighbour, the nearest anyway
+  // (growing a sheet in a tight wall always reaches one, and the drag itself already goes there)
+  const pick = ok.find(([a, v]) => !bad(put(a, v))) || ok[0];
+  if (!pick) return guides();
+  const [a, v] = pick; Object.assign(it, put(a, v));
+  guides(w, a === "x" ? v : undefined, a === "y" ? v : undefined);
 }
 // DIN format: the sheet becomes exactly that paper size (same centre), the content fits inside it
 const DIN = { A0: [841, 1189], A1: [594, 841], A2: [420, 594], A3: [297, 420], A4: [210, 297] };
@@ -1235,6 +1246,34 @@ function editDrag(e) {
       box.remove();
       const [a, b, p, q] = [Math.min(x0, x1), Math.min(y0, y1), Math.max(x0, x1), Math.max(y0, y1)];
       for (const it of board.items) if (it.el?.isConnected && !sel.has(it) && it.x < p && it.x + it.w > a && it.y < q && it.y + it.w / (it.ar || 1) > b) select(it.el, { shiftKey: true });
+    } };
+  }
+  if (c && rz && sel.has(c.item) && sel.size > 1 && (rz.length === 2 || e.shiftKey)) {
+    // corner (or Shift+side) of one of several selected cards: all of them scale as one block, its opposite corner / side stays put
+    const group = [...sel].filter(i => i.kind !== "stack"), befores = new Map(group.map(i => [i, keep(i)]));
+    const box = i => [i.x, i.y, i.x + i.w, i.y + i.w / (i.ar || 1)];
+    const x0 = Math.min(...group.map(i => box(i)[0])), y0 = Math.min(...group.map(i => box(i)[1]));
+    const x1 = Math.max(...group.map(i => box(i)[2])), y1 = Math.max(...group.map(i => box(i)[3])), W0 = x1 - x0, H0 = y1 - y0;
+    const sx = rz.includes("l") ? -1 : rz.includes("r") ? 1 : 0, sy = rz.includes("t") ? -1 : rz.includes("b") ? 1 : 0;
+    const ax = sx > 0 ? x0 : sx < 0 ? x1 : (x0 + x1) / 2, ay = sy > 0 ? y0 : sy < 0 ? y1 : (y0 + y1) / 2;
+    let rw = W0, moved = false;
+    return { move(dx, dy) {
+      moved = true;
+      rw += !sy ? sx * dx : !sx ? sy * dy * W0 / H0 : Math.abs(dx) > Math.abs(dy * W0 / H0) ? sx * dx : sy * dy * W0 / H0;
+      const f = Math.max(.05, rw / W0);
+      for (const [i, b] of befores) {
+        Object.assign(i, { x: ax + (b.x - ax) * f, y: ay + (b.y - ay) * f, w: b.w * f, ar: b.ar, fmt: undefined,
+          crop: b.crop && { ...b.crop, x: b.crop.x * f, y: b.crop.y * f, w: b.crop.w * f } });
+        touch(i.id); setBox(i);
+      }
+    }, end() {
+      if (!moved) return select(c, e);
+      for (const [i, b] of befores) {
+        i.x = Math.round(i.x); i.y = Math.round(i.y); i.w = Math.round(i.w); i.moved = true;
+        if (i.crop) i.crop = { ...i.crop, x: Math.round(i.crop.x), y: Math.round(i.crop.y), w: Math.round(i.crop.w) };
+        remember(i.id, b);
+      }
+      save();
     } };
   }
   if (c && !rz && sel.has(c.item) && sel.size > 1) {  // drag one of several selected cards: all of them move
