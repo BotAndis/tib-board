@@ -40805,6 +40805,20 @@
    "moved": true,
    "hp": true,
    "section": "Hängeplan"
+  },
+  {
+   "id": "kopie-mx2070pi0/ph:mx205pc2",
+   "kind": "ph",
+   "title": "Platzhalter",
+   "fmt": "A2",
+   "x": 19786,
+   "y": 842,
+   "w": 420,
+   "ar": 0.7071,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan",
+   "upload": true
   }
  ]
 }
