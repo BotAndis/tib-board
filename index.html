@@ -37,7 +37,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
   color:var(--mute);font-size:12px;text-transform:uppercase}
 .mosaic img{width:100%;height:100%;object-fit:contain;background:#fff}
 .count{position:absolute;right:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:10px;padding:2px 8px;font-size:12px}
-.card.sel .media{outline:3px solid #2a6cff;outline-offset:2px}
+.card.sel .media{outline:calc(1.5px * var(--k, 1)) solid #2a6cff;outline-offset:0}
 .label{position:absolute;font-size:180px;line-height:1;font-weight:600;letter-spacing:-.025em;white-space:nowrap;user-select:none}
 /* Hängeplan wall: 1 board px = 1 mm, a tick every metre along the floor */
 .wall{position:absolute;background:#f3f2ee repeating-linear-gradient(90deg,#b9b6ae 0 6px,transparent 6px 1000px) 0 100%/100% 60px no-repeat;outline:2px solid #d9d7d1}
@@ -102,17 +102,21 @@ iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 #add{bottom:142px}
 .edit .card{cursor:move;user-select:none}
 .edit .label{cursor:move}
-.rz{display:none;position:absolute;right:0;top:var(--h);width:calc(16px * var(--k, 1));height:calc(16px * var(--k, 1));transform:translate(50%,-50%);
-  background:#fff;border:calc(2px * var(--k, 1)) solid #2a6cff;border-radius:50%;cursor:nwse-resize;z-index:1}
-.edit .card:hover .rz,.edit .card.sel .rz{display:block}
-/* side handles: drag an edge to extend or cut the sheet without scaling it */
-.sd{display:none;position:absolute;z-index:1;--t:calc(12px * var(--k, 1))}
-.sd[data-s=l],.sd[data-s=r]{top:0;height:var(--h);width:var(--t);cursor:ew-resize}
-.sd[data-s=l]{left:0;transform:translateX(-50%)}.sd[data-s=r]{right:0;transform:translateX(50%)}
-.sd[data-s=t],.sd[data-s=b]{left:0;width:100%;height:var(--t);cursor:ns-resize}
-.sd[data-s=t]{top:0;transform:translateY(-50%)}.sd[data-s=b]{top:var(--h);transform:translateY(-50%)}
-.sd:hover{background:rgba(42,108,255,.35)}
-.edit .card:hover .sd,.edit .card.sel .sd{display:block}
+/* handles like a crop frame: corner brackets scale 1:1, side bars cut / extend (Shift: scale 1:1); shown while unlocked */
+.hd{display:none;position:absolute;z-index:2;--s:calc(16px * var(--k, 1));--b:calc(3px * var(--k, 1));border:0 solid #2a6cff}
+.edit .card:hover .hd,.edit .card.sel .hd{display:block}
+.hd[data-h=tl],.hd[data-h=tr],.hd[data-h=bl],.hd[data-h=br]{width:var(--s);height:var(--s);z-index:3}
+.hd[data-h=tl]{left:calc(-1 * var(--b));top:calc(-1 * var(--b));border-width:var(--b) 0 0 var(--b);cursor:nwse-resize}
+.hd[data-h=tr]{right:calc(-1 * var(--b));top:calc(-1 * var(--b));border-width:var(--b) var(--b) 0 0;cursor:nesw-resize}
+.hd[data-h=bl]{left:calc(-1 * var(--b));top:calc(var(--h) + var(--b) - var(--s));border-width:0 0 var(--b) var(--b);cursor:nesw-resize}
+.hd[data-h=br]{right:calc(-1 * var(--b));top:calc(var(--h) + var(--b) - var(--s));border-width:0 var(--b) var(--b) 0;cursor:nwse-resize}
+.hd[data-h=l],.hd[data-h=r]{top:0;height:var(--h);width:var(--s);cursor:ew-resize}
+.hd[data-h=l]{left:0;transform:translateX(-50%)}.hd[data-h=r]{right:0;transform:translateX(50%)}
+.hd[data-h=t],.hd[data-h=b]{left:0;width:100%;height:var(--s);cursor:ns-resize}
+.hd[data-h=t]{top:0;transform:translateY(-50%)}.hd[data-h=b]{top:var(--h);transform:translateY(-50%)}
+.hd[data-h=l]::after,.hd[data-h=r]::after,.hd[data-h=t]::after,.hd[data-h=b]::after{content:"";position:absolute;left:50%;top:50%;background:#2a6cff;transform:translate(-50%,-50%)}
+.hd[data-h=l]::after,.hd[data-h=r]::after{width:var(--b);height:calc(var(--s) * 1.6)}
+.hd[data-h=t]::after,.hd[data-h=b]::after{height:var(--b);width:calc(var(--s) * 1.6)}
 .media>.in{position:absolute;left:0;top:0;width:100%;height:100%}
 .ph .media{outline:2px dashed #c9c6be;outline-offset:-2px}
 .ph .tile{background:#fff;font-size:60px;text-transform:none;letter-spacing:0;color:var(--mute);text-align:center;padding:5%}
@@ -356,8 +360,8 @@ function card(item) {
   const m = media(item), inn = el("div", "in");  // inn: the content; m is the sheet, which may cut or extend it (item.crop)
   inn.append(...m.childNodes); m.append(inn);
   c.append(m, el("div", "cap", item.kind === "ph" ? esc(item.fmt || "") : dlLink(item) + esc(item.title) + (item.kind === "stack" ? ` · ${item.items.length}` : "")));
-  c.append(el("div", "rz"));  // resize handle, shown only while unlocked (.edit)
-  if (item.hp) for (const s of "lrtb") { const d = el("div", "sd"); d.dataset.s = s; c.append(d); }  // cut / extend: Hängeplan sheets only
+  // handles (shown only while unlocked): corners scale on every card; sides cut / extend only on Hängeplan sheets
+  for (const h of item.hp ? ["tl", "tr", "bl", "br", "l", "r", "t", "b"] : ["tl", "tr", "bl", "br"]) { const d = el("div", "hd"); d.dataset.h = h; c.append(d); }
   setBox(item, c);
   if (item.kind === "pdf" && item.url) pdfTargets.push({ box: inn, page: () => getDoc(item.url).then(d => d.getPage(1)), minPx: 1250 });
   return c;
@@ -1130,7 +1134,7 @@ function editDrag(e) {
     const b = e.target.closest("button");
     return { move() {}, end() { if (b) wallTool(b.dataset.f, tool.parentNode.wl); } };
   }
-  const rz = e.target.closest(".rz") || e.target.closest(".sd")?.dataset.s, c = e.target.closest(".card"), lab = e.target.closest(".label:not(.wt)");
+  const rz = e.target.closest(".hd")?.dataset.h, c = e.target.closest(".card"), lab = e.target.closest(".label:not(.wt)");
   let before;  // set on the first move, so a plain click changes nothing
   if (e.shiftKey && !rz) {  // Shift+drag: selection frame (adds to the selection); Shift+click still toggles one card
     const r = host.getBoundingClientRect(), x0 = (e.clientX - r.left - view.x) / view.s, y0 = (e.clientY - r.top - view.y) / view.s;
@@ -1160,10 +1164,15 @@ function editDrag(e) {
     let it = c.item, rx = it.x, ry = it.y, hung = false;  // rx/ry: where the pointer put it, before snapping
     return { move(dx, dy, ev) {
       before ??= keep(it); touch(it.id);
-      if (typeof rz === "string") { cut(it, rz, dx, dy); setBox(it); return; }
-      if (rz) {  // corner: scales sheet and content together
-        const f = Math.max(60, it.w + dx) / it.w; it.w *= f; it.fmt = undefined;
-        if (it.crop) it.crop = { ...it.crop, x: it.crop.x * f, y: it.crop.y * f, w: it.crop.w * f };
+      if (rz) {
+        if (rz.length === 1 && !ev?.shiftKey) cut(it, rz, dx, dy);  // side: cut / extend
+        else {  // corner, or Shift+side: sheet and content scale 1:1, the opposite corner / side stays put
+          const ar = it.ar || 1, sx = rz.includes("l") ? -1 : rz.includes("r") ? 1 : 0, sy = rz.includes("t") ? -1 : rz.includes("b") ? 1 : 0;
+          const dw = !sy ? sx * dx : !sx ? sy * dy * ar : Math.abs(dx) > Math.abs(dy * ar) ? sx * dx : sy * dy * ar;
+          const f = Math.max(60, it.w + dw) / it.w, h = it.w / ar, ax = sx ? (1 - sx) / 2 : .5, ay = sy ? (1 - sy) / 2 : .5;
+          it.x += it.w * (1 - f) * ax; it.y += h * (1 - f) * ay; it.w *= f; it.fmt = undefined;
+          if (it.crop) it.crop = { ...it.crop, x: it.crop.x * f, y: it.crop.y * f, w: it.crop.w * f };
+        }
         setBox(it); return;
       }
       rx += dx; ry += dy;
