@@ -39743,7 +39743,7 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21197,
+   "x": 21420,
    "y": 200,
    "crop": {
     "x": 0,
@@ -39768,7 +39768,7 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21637,
+   "x": 21860,
    "y": 200
   },
   {
@@ -39787,7 +39787,7 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21637,
+   "x": 21860,
    "y": 802
   },
   {
@@ -39920,7 +39920,7 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22077,
+   "x": 22300,
    "y": 203,
    "crop": {
     "x": 0,
@@ -40798,8 +40798,8 @@
    "kind": "ph",
    "title": "Platzhalter",
    "fmt": "A2",
-   "x": 21197,
-   "y": 1366,
+   "x": 21420,
+   "y": 1309,
    "w": 420,
    "ar": 0.7071,
    "moved": true,
@@ -40811,8 +40811,8 @@
    "kind": "ph",
    "title": "Platzhalter",
    "fmt": "A2",
-   "x": 21637,
-   "y": 1366,
+   "x": 21860,
+   "y": 1309,
    "w": 420,
    "ar": 0.7071,
    "moved": true,
