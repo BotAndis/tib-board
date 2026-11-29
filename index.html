@@ -39,15 +39,25 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
 .count{position:absolute;right:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:10px;padding:2px 8px;font-size:12px}
 .card.sel .media{outline:calc(1.5px * var(--k, 1)) solid #2a6cff;outline-offset:0}
 .card.rq:not(.sel) .media{outline:10px solid var(--rq);outline-offset:0}
-/* Abgabeleistungen checklist right of the wall (board px = mm) */
-.chk{position:absolute;left:calc(100% + 250px);top:0;width:2100px;font:400 46px/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);cursor:default}
-.chk h3{margin:0 0 10px;font-size:90px;font-weight:600;letter-spacing:-.02em}
-.cg{margin:44px 0 12px;font-size:54px;font-weight:600;color:var(--c)}
-.ci{display:flex;gap:22px;align-items:flex-start;margin:10px 0}
-.bxs{display:flex;gap:8px;flex:none;padding-top:5px}
-.bx{width:44px;height:44px;border:5px solid var(--c);background:#fff}
+/* Abgabeleistungen checklist right of the wall: exactly the wall's height, everything in em of the wall height (cqh) */
+.wall{container-type:size}
+.chk{position:absolute;left:calc(100% + 250px);top:0;height:100%;width:30em;box-sizing:border-box;padding:1.3em 1.5em 1.2em;
+  display:flex;flex-direction:column;background:#fff;outline:3px solid var(--line);
+  font:400 2.05cqh/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);cursor:default}
+.chd{display:flex;justify-content:space-between;align-items:baseline;font-size:1.55em;font-weight:600;letter-spacing:-.02em;
+  padding-bottom:.35em;border-bottom:.06em solid var(--ink)}
+.chd b,.cg b{font-weight:400;color:var(--mute);font-variant-numeric:tabular-nums}
+.cbd{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding-top:.8em}
+.cg{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.35em;padding-bottom:.2em;border-bottom:.08em solid var(--c);
+  font-size:.82em;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--c)}
+.cg b{font-size:.95em;letter-spacing:0}
+.ci{display:flex;gap:.7em;align-items:flex-start;padding:.16em 0}
+.bxs{display:flex;gap:.22em;flex:none;width:4.4em;padding-top:.12em}
+.bx{width:.9em;height:.9em;box-sizing:border-box;border:.11em solid var(--c);border-radius:.12em;background:#fff}
 .bx.on{background:var(--c)}
-.ct small{color:var(--mute);font-size:40px}
+.ct{flex:1}
+.ci.ok .ct{color:var(--mute)}
+.ct small{margin-left:.5em;font-size:.8em;color:var(--c);white-space:nowrap}
 .edit .chk .bx,.edit .chk .ct{cursor:pointer}
 .edit .chk .ct:hover{text-decoration:underline}
 .label{position:absolute;font-size:180px;line-height:1;font-weight:600;letter-spacing:-.025em;white-space:nowrap;user-select:none}
@@ -425,17 +435,23 @@ const REQS = [
 const REQ = Object.fromEntries(REQS.flatMap(g => g.items.map(([id, t, n]) => [id, { c: g.c, id, t, n }])));
 const reqCount = id => board.items.filter(i => i.req === id).length;
 function listEl(w) {
-  const box = el("div", "chk", "<h3>Abgabeleistungen</h3>");
+  const box = el("div", "chk"), head = el("div", "chd"), body = el("div", "cbd");
+  let done = 0, all = 0;
   for (const g of REQS) {
-    const grp = el("div", "cgr"); grp.style.setProperty("--c", g.c); grp.append(el("div", "cg", esc(g.k)));
+    const grp = el("div", "cgr"), rows = [];
+    let gd = 0, ga = 0;
+    grp.style.setProperty("--c", g.c);
     for (const [id, t, n] of g.items) {
-      const a = reqCount(id), f = Math.min(n, a + (w.list[id] || 0)), row = el("div", "ci"); row.dataset.id = id;
-      const bxs = el("span", "bxs", Array.from({ length: n }, (_, i) => `<span class="bx${i < f ? " on" : ""}" data-i="${i}"></span>`).join(""));
-      row.append(bxs, el("span", "ct", esc(t) + (a ? ` <small>· ${a} ${a === 1 ? "Plan" : "Pläne"}</small>` : "")));
-      grp.append(row);
+      const a = reqCount(id), f = Math.min(n, a + (w.list[id] || 0)), row = el("div", "ci" + (f === n ? " ok" : "")); row.dataset.id = id;
+      row.append(el("span", "bxs", Array.from({ length: n }, (_, i) => `<span class="bx${i < f ? " on" : ""}" data-i="${i}"></span>`).join("")),
+        el("span", "ct", esc(t) + (a ? `<small>${a} ${a === 1 ? "Plan" : "Pläne"}</small>` : "")));
+      rows.push(row); gd += f; ga += n;
     }
-    box.append(grp);
+    grp.append(el("div", "cg", `<span>${esc(g.k)}</span><b>${gd} / ${ga}</b>`), ...rows);
+    body.append(grp); done += gd; all += ga;
   }
+  head.innerHTML = `<span>Abgabeleistungen</span><b>${done} / ${all}</b>`;
+  box.append(head, body);
   return box;
 }
 function wallEl(w) {
