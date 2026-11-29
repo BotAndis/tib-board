@@ -39572,8 +39572,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18077,
-   "y": 199,
+   "x": 18515,
+   "y": 201,
    "fmt": "A2"
   },
   {
@@ -39811,16 +39811,16 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-420x911_v1.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-420x911_v1.pdf&raw=1",
    "thumb": "thumbs/39edc74a221ea035.webp",
-   "ar": 0.4858,
+   "ar": 0.7122,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/132d23d790db44bd9ee8/",
-   "w": 287,
+   "w": 420,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18759,
-   "y": 798,
+   "x": 18689,
+   "y": 799,
    "crop": {
-    "x": 5,
+    "x": 76,
     "y": -3,
     "w": 275,
     "ar": 0.4618
