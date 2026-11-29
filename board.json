@@ -39572,8 +39572,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18227,
-   "y": 199
+   "x": 18689,
+   "y": 201
   },
   {
    "id": "hp:1a20e028fcb:4_Entwurf/Layout/TIB_09_Referenzen-1_A3_v4.pdf",
@@ -39629,8 +39629,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18667,
-   "y": 199
+   "x": 19129,
+   "y": 201
   },
   {
    "id": "hp:1a20e028fce:4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz_M1-200_A0_v6.pdf",
@@ -39648,8 +39648,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18667,
-   "y": 1061
+   "x": 19129,
+   "y": 1063
   },
   {
    "id": "hp:1a20e028fcf:4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v3.pdf",
@@ -39667,8 +39667,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 19876,
-   "y": 199
+   "x": 20338,
+   "y": 201
   },
   {
    "id": "hp:1a20e028fd0:4_Entwurf/Layout/TIB_13_Schnitt-West_RotSchwarz_M1-200_Sondermass-841x285_v1.pdf",
@@ -39686,8 +39686,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 19876,
-   "y": 813
+   "x": 20338,
+   "y": 815
   },
   {
    "id": "hp:1a20e028fd1:4_Entwurf/Layout/TIB_13_Schnitt-Mitte_RotSchwarz_M1-200_Sondermass-841x285_v1.pdf",
@@ -39705,8 +39705,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 19876,
-   "y": 1118
+   "x": 20338,
+   "y": 1120
   },
   {
    "id": "hp:1a20e028fd2:4_Entwurf/Layout/TIB_15_Schnitt-Ost_M1-200_Sondermass-841x478_v3.pdf",
@@ -39724,8 +39724,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 19876,
-   "y": 1423
+   "x": 20338,
+   "y": 1425
   },
   {
    "id": "hp:1a20e028fd3:4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz+Schnitte_M1-200_Uebergroesse-420x771_v6.pdf",
@@ -39768,8 +39768,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18227,
-   "y": 1411,
+   "x": 18689,
+   "y": 1413,
    "crop": {
     "x": 40,
     "y": 12,
@@ -39926,8 +39926,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18227,
-   "y": 514,
+   "x": 18689,
+   "y": 516,
    "crop": {
     "x": 6,
     "y": 0,
@@ -40269,8 +40269,8 @@
    "kind": "ph",
    "title": "Ansicht Pikto",
    "fmt": "A2",
-   "x": 20737,
-   "y": 199,
+   "x": 21199,
+   "y": 201,
    "w": 420,
    "ar": 0.7071,
    "moved": true,
