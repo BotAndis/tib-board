@@ -40196,7 +40196,8 @@
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
-   "upload": true
+   "upload": true,
+   "req": "v2"
   },
   {
    "id": "kopie-mx2070pi0/kopie-mx20wepy0/ph:mx205pc2",
