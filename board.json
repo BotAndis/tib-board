@@ -40216,7 +40216,8 @@
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
-   "upload": true
+   "upload": true,
+   "req": "p5"
   },
   {
    "id": "ph:mx22j10r",
