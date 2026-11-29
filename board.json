@@ -39811,17 +39811,17 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-420x911_v1.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-420x911_v1.pdf&raw=1",
    "thumb": "thumbs/39edc74a221ea035.webp",
-   "ar": 0.7122,
+   "ar": 0.5617,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/132d23d790db44bd9ee8/",
    "w": 420,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
    "x": 18689,
-   "y": 799,
+   "y": 641,
    "crop": {
     "x": 76,
-    "y": -3,
+    "y": 155,
     "w": 275,
     "ar": 0.4618
    }
