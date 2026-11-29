@@ -40096,14 +40096,13 @@
    "kind": "ph",
    "title": "Detail 1",
    "x": 22535,
-   "y": 1307,
+   "y": 1141,
    "w": 420,
-   "ar": 0.7071,
+   "ar": 0.5526,
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
-   "upload": true,
-   "fmt": "A2"
+   "upload": true
   },
   {
    "id": "ph:mx20lytx",
@@ -40205,8 +40204,8 @@
    "id": "kopie-mx2070pi0/kopie-mx20wepy0/ph:mx205pc2",
    "kind": "ph",
    "title": "Detail 2",
-   "x": 22975,
-   "y": 201,
+   "x": 22532.072853655944,
+   "y": 1594.8266949063088,
    "w": 420,
    "ar": 1.4141,
    "moved": true,
