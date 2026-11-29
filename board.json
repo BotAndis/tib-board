@@ -40103,7 +40103,8 @@
    "ar": 1.4141,
    "moved": true,
    "hp": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "req": "d2"
   },
   {
    "id": "ph:mx20lytx",
@@ -40957,7 +40958,6 @@
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
-   "req": "d1",
    "upload": true
   },
   {
