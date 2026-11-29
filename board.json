@@ -39572,8 +39572,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18058,
-   "y": 197,
+   "x": 18077,
+   "y": 412.00629936504527,
    "fmt": "A2"
   },
   {
@@ -39592,8 +39592,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17573.374079130546,
-   "y": 601.3195545543931,
+   "x": 23742,
+   "y": 342,
    "fmt": "A2"
   },
   {
@@ -39606,15 +39606,20 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_09_Referenzen-2_A3_v4.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_09_Referenzen-2_A3_v4.pdf&raw=1",
    "thumb": "thumbs/707faa66ca808bea.webp",
-   "ar": 1.4143,
+   "ar": 1.249,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a4c7a0568f7c4cb39e11/",
    "w": 594,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17573.374079130546,
-   "y": 1041.319554554393,
-   "fmt": "A2"
+   "x": 23741,
+   "y": 727,
+   "crop": {
+    "x": 0,
+    "y": 56,
+    "w": 594,
+    "ar": 1.4143
+   }
   },
   {
    "id": "hp:1a20e028fcd:4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz_M1-200_A0_v6.pdf",
@@ -39797,8 +39802,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17573.374079130546,
-   "y": 1481.319554554393,
+   "x": 23742,
+   "y": 1222,
    "fmt": "A2"
   },
   {
