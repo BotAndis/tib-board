@@ -126,6 +126,17 @@ iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .wtools button{flex:1;min-height:0;background:none;border:0;border-bottom:3px solid var(--line);font:600 56px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);cursor:pointer;padding:0}
 .wtools button:last-child{border-bottom:0}
 .wtools button:hover{background:var(--tile)}
+.wtools [data-f=size],.wtools [data-f=gap]{font-size:40px;font-weight:400;line-height:1.25}
+/* wall edges: drag right / bottom / the corner to resize (edit mode) */
+.wh{display:none;position:absolute;z-index:2;--s:calc(16px * var(--k, 1));--b:calc(3px * var(--k, 1))}
+.edit .wh{display:block}
+.wh[data-h=r]{right:0;top:0;height:100%;width:var(--s);transform:translateX(50%);cursor:ew-resize}
+.wh[data-h=b]{left:0;bottom:0;width:100%;height:var(--s);transform:translateY(50%);cursor:ns-resize}
+.wh[data-h=br]{right:calc(-1 * var(--b));bottom:calc(-1 * var(--b));width:calc(var(--s) * 1.4);height:calc(var(--s) * 1.4);border:solid #8a8a8a;border-width:0 var(--b) var(--b) 0;cursor:nwse-resize;z-index:3}
+.wh[data-h=r]::after,.wh[data-h=b]::after{content:"";position:absolute;left:50%;top:50%;background:#8a8a8a;transform:translate(-50%,-50%)}
+.wh[data-h=r]::after{width:var(--b);height:calc(var(--s) * 2.5)}
+.wh[data-h=b]::after{height:var(--b);width:calc(var(--s) * 2.5)}
+.wh:hover::after{background:#2a6cff}.wh[data-h=br]:hover{border-color:#2a6cff}
 .wall:not(.hpsel) .wtools .f{color:#c9c6be;pointer-events:none}
 .marq{position:absolute;background:rgba(42,108,255,.08);outline:calc(1.5px * var(--k, 1)) solid #2a6cff;pointer-events:none;z-index:4}
 @media (max-width:600px){.bar{gap:12px;padding:10px 12px}}
@@ -382,6 +393,7 @@ function wallEl(w) {
   const e = el("div", "wall"); e.wl = w;
   Object.assign(e.style, { left: w.x + "px", top: w.y + "px", width: w.w + "px", height: w.h + "px" });
   e.append(el("div", "label wt", `${esc(w.title)}<small>${m2(w.w)} × ${m2(w.h)} m</small>`), el("div", "wtools", wallTools(w)));
+  for (const h of ["r", "b", "br"]) { const d = el("div", "wh"); d.dataset.h = h; e.append(d); }  // drag to resize (edit mode)
   return w.el = e;
 }
 board.walls ??= [];
@@ -1153,12 +1165,19 @@ function setFmt(it, f, flip) {
 const nearest = it => Object.keys(DIN).reduce((b, f) => Math.abs(DIN[f][1] - Math.max(it.w, it.w / (it.ar || 1))) < Math.abs(DIN[b][1] - Math.max(it.w, it.w / (it.ar || 1))) ? f : b);
 // wall tools, left of each Hängeplan wall (edit mode): an empty sheet for this wall; paper sizes for the selected sheets
 function wallTools(w) {  // a function: walls are drawn before the constants here exist
-  return `<button data-f="gap" title="Fester Abstand zwischen den Plänen und zum Wandrand (mm); leer = automatisch">Abstand<br>${w.gap != null ? w.gap + " mm" : "auto"}</button>`
+  return `<button data-f="size" title="Wandgröße in m eingeben (oder an der rechten / unteren Wandkante ziehen)">Wand<br>${m2(w.w)} × ${m2(w.h)}</button>`
+    + `<button data-f="gap" title="Fester Abstand zwischen den Plänen und zum Wandrand (mm); leer = automatisch">Abstand<br>${w.gap != null ? w.gap + " mm" : "auto"}</button>`
     + `<button data-f="ph" title="Leeres Blatt auf diese Wand (Platzhalter)">+ Blatt</button>`
     + ["A0", "A1", "A2", "A3", "A4"].map(f => `<button class="f" data-f="${f}">${f}</button>`).join("")
     + `<button class="f" data-f="flip" title="Hoch / Quer">↻</button><button class="f" data-f="reset" title="Zuschnitt zurücksetzen">✕ Zuschn.</button>`;
 }
 function wallTool(f, w) {
+  if (f === "size") {
+    const s = prompt("Wand in m (Breite × Höhe):", `${m2(w.w)} × ${m2(w.h)}`);
+    const [a, b] = (s || "").replace(/,/g, ".").match(/\d+(\.\d+)?/g) || [];
+    if (+a > 0 && +b > 0) { w.w = Math.round(a * 1000); w.h = Math.round(b * 1000); w.el.replaceWith(wallEl(w)); select({}); touch(w.id); save(); }
+    return;
+  }
   if (f === "gap") {  // one gap for the whole wall: snapping then offers only this one
     const s = prompt("Fester Abstand zwischen den Plänen in mm (leer = automatisch):", w.gap ?? ""); if (s == null) return;
     const v = parseFloat(s.replace(",", "."));
@@ -1182,6 +1201,21 @@ function wallTool(f, w) {
   save();
 }
 function editDrag(e) {
+  const wh = e.target.closest(".wh");
+  if (wh) {  // wall edge: the wall grows / shrinks to the right or downward, in 10 mm steps
+    const w = wh.parentNode.wl, k = wh.dataset.h, b = { w: w.w, h: w.h };
+    let rw = w.w, rh = w.h, moved = false;
+    return { move(dx, dy) {
+      moved = true; rw += k !== "b" ? dx : 0; rh += k !== "r" ? dy : 0;
+      if (k !== "b") w.w = Math.max(500, Math.round(rw / 10) * 10);
+      if (k !== "r") w.h = Math.max(500, Math.round(rh / 10) * 10);
+      Object.assign(w.el.style, { width: w.w + "px", height: w.h + "px" });
+      w.el.querySelector(".wt small").textContent = `${m2(w.w)} × ${m2(w.h)} m`;
+    }, end() {
+      if (!moved || (w.w === b.w && w.h === b.h)) return;
+      w.el.replaceWith(wallEl(w)); select({}); touch(w.id); save();
+    } };
+  }
   const tool = e.target.closest(".wtools");
   if (tool) {  // the host holds the pointer, so the button's own click never comes: act on release over it
     const b = e.target.closest("button");
@@ -1302,12 +1336,7 @@ function editDrag(e) {
       return save();
     }
     const wt = editing && e.target.closest(".wt");
-    if (wt) {  // wall size in metres
-      const w = wt.parentNode.wl, s = prompt("Wand in m (Breite × Höhe):", `${m2(w.w)} × ${m2(w.h)}`);
-      const [a, b] = (s || "").replace(/,/g, ".").match(/\d+(\.\d+)?/g) || [];
-      if (+a > 0 && +b > 0) { w.w = Math.round(a * 1000); w.h = Math.round(b * 1000); w.el.replaceWith(wallEl(w)); touch(w.id); save(); }
-      return;
-    }
+    if (wt) return wallTool("size", wt.parentNode.wl);  // wall size in metres
     const lab = editing && e.target.closest(".label"); if (!lab) return;
     const before = { text: lab.lab.text };
     touch(lab.lab.id); lab.contentEditable = "true"; lab.focus();
