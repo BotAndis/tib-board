@@ -40295,6 +40295,20 @@
    "upload": true
   },
   {
+   "id": "kopie-mx2070pi0/kopie-mx20c2m30/ph:mx205pc2",
+   "kind": "ph",
+   "title": "Detail 1",
+   "fmt": "A2",
+   "x": 21765,
+   "y": 1187.0164819503366,
+   "w": 420,
+   "ar": 0.7071,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan",
+   "upload": true
+  },
+  {
    "id": "up:Luca/2026-11-29_1641/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v93.3dm",
    "kind": "file",
    "title": "TIB Entwurf Detailmodell Anbau-Aufstockung-Fassade-v40 v93",
@@ -40854,7 +40868,7 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=13",
+   "url": "html/changelog.html?n=14",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
@@ -40862,20 +40876,6 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
-  },
-  {
-   "id": "kopie-mx2070pi0/kopie-mx20c2m30/ph:mx205pc2",
-   "kind": "ph",
-   "title": "Detail 1",
-   "fmt": "A2",
-   "x": 21765,
-   "y": 1187.0164819503366,
-   "w": 420,
-   "ar": 0.7071,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan",
-   "upload": true
   }
  ]
 }

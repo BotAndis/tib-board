@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-29T16:48:14+01:00",
+   "time": "2026-11-29T16:48:14+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Hängeplan-Wände lassen sich größer/kleiner machen – an der rechten oder unteren Wandkante bzw. der Ecke ziehen (10-mm-Schritte) oder oben in der Wandleiste auf 'Wand' klicken und Breite × Höhe in m eingeben.",
+   "files": []
+  },
+  {
    "id": "luca:2026-11-29T16:41:10+01:00",
    "time": "2026-11-29T16:41:10+01:00",
    "who": "luca",
