@@ -39743,8 +39743,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21141,
-   "y": 1005,
+   "x": 21036.987781387634,
+   "y": 736.1912377760758,
    "crop": {
     "x": 0,
     "y": 129,
@@ -39768,8 +39768,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21581,
-   "y": 1005
+   "x": 21476.987781387634,
+   "y": 736.1912377760758
   },
   {
    "id": "hp:1a20e028fd5:4_Entwurf/Layout/TIB_04_Bestand-Nutzung+Bedarf_A3_v2.pdf",
@@ -39787,8 +39787,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21581,
-   "y": 1607
+   "x": 21476.987781387634,
+   "y": 1338.1912377760755
   },
   {
    "id": "hp:1a20e028fd6:4_Entwurf/Layout/TIB_10_Perspektive-1_A3_v1.pdf",
@@ -39920,8 +39920,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22019,
-   "y": 1008,
+   "x": 21914.987781387634,
+   "y": 739.1912377760758,
    "crop": {
     "x": 0,
     "y": 123,
@@ -39945,7 +39945,7 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 20176,
+   "x": 22436,
    "y": 1413
   },
   {
