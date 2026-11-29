@@ -39788,8 +39788,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21668,
-   "y": 741,
+   "x": 22061,
+   "y": 829,
    "fmt": "A2"
   },
   {
@@ -39922,8 +39922,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22164,
-   "y": 354,
+   "x": 22235,
+   "y": 209,
    "crop": {
     "x": 92,
     "y": 82,
@@ -39942,14 +39942,20 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v5.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v5.pdf&raw=1",
    "thumb": "thumbs/b6b4c8d48562db02.webp",
-   "ar": 1.7742,
+   "ar": 1.7685,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/67d1da9d92f5446f935f/",
    "w": 1049,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 20176,
-   "y": 814
+   "x": 21441,
+   "y": 1357,
+   "crop": {
+    "x": 0,
+    "y": 2,
+    "w": 1049,
+    "ar": 1.7742
+   }
   },
   {
    "id": "hp:1a20e130231:4_Entwurf/Layout/TIB_10_Perspektive-9_A3_v1.pdf",
@@ -40271,10 +40277,10 @@
   {
    "id": "kopie-mx2070pi0/ph:mx205pc2",
    "kind": "ph",
-   "title": "Platzhalter",
+   "title": "Detail 2",
    "fmt": "A2",
-   "x": 21718,
-   "y": 1190,
+   "x": 23003,
+   "y": 1359,
    "w": 420,
    "ar": 0.7071,
    "moved": true,
@@ -40850,6 +40856,20 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
+  },
+  {
+   "id": "kopie-mx2070pi0/kopie-mx20c2m30/ph:mx205pc2",
+   "kind": "ph",
+   "title": "Detail 1",
+   "fmt": "A2",
+   "x": 22563,
+   "y": 1359,
+   "w": 420,
+   "ar": 0.7071,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan",
+   "upload": true
   }
  ]
 }
