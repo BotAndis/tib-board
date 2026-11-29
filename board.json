@@ -8,7 +8,9 @@
    "w": 8780,
    "h": 2102,
    "gap": 20,
-   "list": {}
+   "list": {
+    "p2": 1
+   }
   },
   {
    "id": "wall:Hängeplan",
