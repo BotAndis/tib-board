@@ -40256,6 +40256,33 @@
    "y": 4536
   },
   {
+   "id": "ph:mx205pc2",
+   "kind": "ph",
+   "title": "Ansicht Pikto",
+   "fmt": "A2",
+   "x": 20176,
+   "y": 200,
+   "w": 420,
+   "ar": 0.7071,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan"
+  },
+  {
+   "id": "kopie-mx2070pi0/ph:mx205pc2",
+   "kind": "ph",
+   "title": "Platzhalter",
+   "fmt": "A2",
+   "x": 21718,
+   "y": 1190,
+   "w": 420,
+   "ar": 0.7071,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan",
+   "upload": true
+  },
+  {
    "id": "up:Luca/2026-11-29_1631-2/TIB_Entwurf-1UG_Grundriss_M1-200_v88.pdf",
    "kind": "pdf",
    "title": "TIB Entwurf-1UG Grundriss M1-200 v88",
@@ -40787,7 +40814,7 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=11",
+   "url": "html/changelog.html?n=12",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
@@ -40795,33 +40822,6 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
-  },
-  {
-   "id": "ph:mx205pc2",
-   "kind": "ph",
-   "title": "Ansicht Pikto",
-   "fmt": "A2",
-   "x": 20176,
-   "y": 200,
-   "w": 420,
-   "ar": 0.7071,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan"
-  },
-  {
-   "id": "kopie-mx2070pi0/ph:mx205pc2",
-   "kind": "ph",
-   "title": "Platzhalter",
-   "fmt": "A2",
-   "x": 21718,
-   "y": 1190,
-   "w": 420,
-   "ar": 0.7071,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan",
-   "upload": true
   }
  ]
 }
