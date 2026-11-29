@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-29T18:15:14+01:00",
+   "time": "2026-11-29T18:15:14+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Checkliste 'Abgabeleistungen' rechts neben der Final-Wand – jede Kategorie in eigener Farbe, pro Punkt so viele Kästchen wie verlangt. Kästchen anklicken hakt ab; Pläne auswählen und auf einen Punkt klicken ordnet sie zu (farbiger Umriss, zählt als Haken; nochmal klicken nimmt die Zuordnung weg).",
+   "files": []
+  },
+  {
    "id": "luca:2026-11-29T18:13:10+01:00",
    "time": "2026-11-29T18:13:10+01:00",
    "who": "luca",
