@@ -40093,7 +40093,7 @@
    "id": "kopie-mx2070pi0/ph:mx205pc2",
    "kind": "ph",
    "title": "Detail 2",
-   "x": 23884,
+   "x": 23892,
    "y": 516,
    "w": 420,
    "ar": 0.6821,
@@ -40923,6 +40923,25 @@
    "section": "Hängeplan",
    "x": 21655,
    "y": 700
+  },
+  {
+   "id": "hp:mx22k3mp:uploads/grafik_2.png",
+   "kind": "image",
+   "title": "grafik",
+   "ext": "png",
+   "size": 80105,
+   "dl": "uploads/grafik_2.png",
+   "raw": "uploads/grafik_2.png",
+   "url": "uploads/grafik_2.png",
+   "w": 594,
+   "moved": true,
+   "upload": true,
+   "ar": 1.5618,
+   "thumb": "uploads/thumbs/grafik_2.png.webp",
+   "hp": true,
+   "section": "Hängeplan",
+   "x": 21547,
+   "y": 1035
   }
  ]
 }
