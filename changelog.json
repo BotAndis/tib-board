@@ -1,6 +1,32 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-29T12:24:45+01:00",
+   "time": "2026-11-29T12:24:45+01:00",
+   "who": "luca",
+   "msg": "3D v92 (Rhino 8): Lageplan 1:500 v1 eingebaut - Pflaster, Innenhof-Belag unter der Bauminsel, 11 Rasenflächen mit Betonkante, Westpark mit Sitzring + Sitzmauer + 5 Bäumen; ersetzte Bäume ausgeblendet unter 06_Ersetzt",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v92.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1224-2/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v92.3dm",
+     "size": 1618594562,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cb915bddeb574d10b0e7/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/cb915bddeb574d10b0e7/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v92.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1224-2/Aenderungen_v92.md",
+     "size": 1631,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9f4e9ce1ed8e432c9834/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/9f4e9ce1ed8e432c9834/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-29T12:24:26+01:00",
    "time": "2026-11-29T12:24:26+01:00",
    "who": "luca",
