@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-29T18:47:10+01:00",
+   "time": "2026-11-29T18:47:10+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Farbiger Rand ist jetzt auch auf PDF-Plänen sichtbar (lag vorher unter dem Plan). Die Checkliste passt sich in jedem Browser genau in die Wandhöhe ein und läuft nicht mehr unten über.",
+   "files": []
+  },
+  {
    "id": "luca:2026-11-29T18:44:15+01:00",
    "time": "2026-11-29T18:44:15+01:00",
    "who": "luca",
