@@ -39765,7 +39765,8 @@
     "w": 309,
     "ar": 0.5455
    },
-   "fmt": "A2"
+   "fmt": "A2",
+   "req": "d3"
   },
   {
    "id": "hp:1a20e028fd4:4_Entwurf/Layout/TIB_03_Nutzung_M1-200_A2_v6.pdf",
