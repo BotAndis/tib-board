@@ -1,6 +1,50 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-29T18:54:50+01:00",
+   "time": "2026-11-29T18:54:50+01:00",
+   "who": "luca",
+   "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
+   "files": [
+    {
+     "name": "TIB_Arbeitsstand_Luca_2026-11-29.zip",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1854/TIB_Arbeitsstand_Luca_2026-11-29.zip",
+     "size": 600302379,
+     "kind": "file",
+     "key": "tib_arbeitsstand_luca_2026-11.zip",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dbf7e04efa5740f08f5b/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/dbf7e04efa5740f08f5b/?dl=1"
+    },
+    {
+     "name": "WEITERARBEITEN_2026-11-29.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1854/WEITERARBEITEN_2026-11-29.md",
+     "size": 6447,
+     "kind": "file",
+     "key": "weiterarbeiten_2026-11.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6ac4c8f89c2543fda00f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/6ac4c8f89c2543fda00f/?dl=1"
+    },
+    {
+     "name": "tib_entpacken.py",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1854/tib_entpacken.py",
+     "size": 3836,
+     "kind": "file",
+     "key": "tib_entpacken.py",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/db02d7d5ada44c1e91f9/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/db02d7d5ada44c1e91f9/?dl=1"
+    },
+    {
+     "name": "pfade_umschreiben.py",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1854/pfade_umschreiben.py",
+     "size": 6085,
+     "kind": "file",
+     "key": "pfade_umschreiben.py",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1eeb22193c0a44018aea/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/1eeb22193c0a44018aea/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-11-29T18:47:10+01:00",
    "time": "2026-11-29T18:47:10+01:00",
    "who": "andis",
