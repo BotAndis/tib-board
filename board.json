@@ -40269,23 +40269,6 @@
    "fmt": "A3"
   },
   {
-   "id": "uploads/grafik_2.png",
-   "kind": "image",
-   "title": "grafik",
-   "ext": "png",
-   "size": 80105,
-   "dl": "uploads/grafik_2.png",
-   "raw": "uploads/grafik_2.png",
-   "url": "uploads/grafik_2.png",
-   "x": 21662,
-   "y": 1140,
-   "w": 469,
-   "moved": true,
-   "upload": true,
-   "ar": 1.5618,
-   "thumb": "uploads/thumbs/grafik_2.png.webp"
-  },
-  {
    "id": "ph:mx22j10r",
    "kind": "ph",
    "title": "Pikto",
