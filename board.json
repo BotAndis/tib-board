@@ -40792,6 +40792,19 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
+  },
+  {
+   "id": "ph:mx205pc2",
+   "kind": "ph",
+   "title": "Platzhalter",
+   "fmt": "A1",
+   "x": 20591,
+   "y": 754,
+   "w": 841,
+   "ar": 1.4158,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
