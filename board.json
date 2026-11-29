@@ -39610,8 +39610,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17666,
-   "y": 834
+   "x": 20866,
+   "y": 1191
   },
   {
    "id": "hp:1a20e028fcd:4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz_M1-200_A0_v6.pdf",
@@ -39768,8 +39768,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 20177,
-   "y": 1424,
+   "x": 17666,
+   "y": 1683,
    "crop": {
     "x": 40,
     "y": 0,
@@ -39921,7 +39921,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-420x911_v1.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-420x911_v1.pdf&raw=1",
    "thumb": "thumbs/39edc74a221ea035.webp",
-   "ar": 0.7071,
+   "ar": 0.821,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/132d23d790db44bd9ee8/",
    "w": 420,
    "hp": true,
@@ -39931,11 +39931,10 @@
    "y": 1151,
    "crop": {
     "x": 92,
-    "y": 82,
+    "y": 0,
     "w": 237,
     "ar": 0.4618
-   },
-   "fmt": "A2"
+   }
   },
   {
    "id": "hp:1a20e6a066a:4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v5.pdf",
