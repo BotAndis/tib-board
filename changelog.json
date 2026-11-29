@@ -1,6 +1,98 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-29T16:31:58+01:00",
+   "time": "2026-11-29T16:31:58+01:00",
+   "who": "luca",
+   "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
+   "files": [
+    {
+     "name": "TIB_Entwurf-1UG_Grundriss_M1-200_v88.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1631-2/TIB_Entwurf-1UG_Grundriss_M1-200_v88.pdf",
+     "size": 857635,
+     "kind": "pdf",
+     "key": "tib_entwurf-1ug_grundriss_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3bce2e5dbe204a45b652/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3bce2e5dbe204a45b652/?dl=1",
+     "thumb": "thumbs/up/be794c914eaccfb0.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf-EG_Grundriss_M1-200_v88.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1631-2/TIB_Entwurf-EG_Grundriss_M1-200_v88.pdf",
+     "size": 965341,
+     "kind": "pdf",
+     "key": "tib_entwurf-eg_grundriss_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d41654655b8049b29082/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/d41654655b8049b29082/?dl=1",
+     "thumb": "thumbs/up/b8117e2017a34c6a.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf-1OG_Grundriss_M1-200_v88.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1631-2/TIB_Entwurf-1OG_Grundriss_M1-200_v88.pdf",
+     "size": 826894,
+     "kind": "pdf",
+     "key": "tib_entwurf-1og_grundriss_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/80f5da963fc944358c53/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/80f5da963fc944358c53/?dl=1",
+     "thumb": "thumbs/up/d70b2d0d6bf9bcf2.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf-2OG_Grundriss_M1-200_v88.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1631-2/TIB_Entwurf-2OG_Grundriss_M1-200_v88.pdf",
+     "size": 942737,
+     "kind": "pdf",
+     "key": "tib_entwurf-2og_grundriss_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f9ae775b867d4c0c8a8f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/f9ae775b867d4c0c8a8f/?dl=1",
+     "thumb": "thumbs/up/f819a90354475f51.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf-3OG_Grundriss_M1-200_v88.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1631-2/TIB_Entwurf-3OG_Grundriss_M1-200_v88.pdf",
+     "size": 699650,
+     "kind": "pdf",
+     "key": "tib_entwurf-3og_grundriss_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c1cb494fc4fa4275ab87/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/c1cb494fc4fa4275ab87/?dl=1",
+     "thumb": "thumbs/up/c04773e7c45f078b.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf-Flaechenbilanz_v88.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1631-2/TIB_Entwurf-Flaechenbilanz_v88.pdf",
+     "size": 1168943,
+     "kind": "pdf",
+     "key": "tib_entwurf-flaechenbilanz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/df87318f0a18422ebcbe/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/df87318f0a18422ebcbe/?dl=1",
+     "thumb": "thumbs/up/cee148d26ecadf7e.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Entwurf_Master-2D_M1-1_v88.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1631-2/TIB_Entwurf_Master-2D_M1-1_v88.dxf",
+     "size": 8068051,
+     "kind": "file",
+     "key": "tib_entwurf_master-2d_m1-1.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0829cf4648aa4d1388f7/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0829cf4648aa4d1388f7/?dl=1"
+    },
+    {
+     "name": "CHANGELOG.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1631-2/CHANGELOG.md",
+     "size": 38346,
+     "kind": "file",
+     "key": "changelog.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0fa1ae38fcff44099770/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0fa1ae38fcff44099770/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-29T16:31:27+01:00",
    "time": "2026-11-29T16:31:27+01:00",
    "who": "luca",
