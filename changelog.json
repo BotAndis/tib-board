@@ -1,6 +1,58 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-29T16:31:27+01:00",
+   "time": "2026-11-29T16:31:27+01:00",
+   "who": "luca",
+   "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
+   "files": [
+    {
+     "name": "TIB_EG_Staffage_M1-200_v16.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1631/TIB_EG_Staffage_M1-200_v16.pdf",
+     "size": 3644387,
+     "kind": "pdf",
+     "key": "tib_eg_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cac93d3d3f2049ef91c1/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/cac93d3d3f2049ef91c1/?dl=1",
+     "thumb": "thumbs/up/4dccee4635e7ce4b.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_1OG_Staffage_M1-200_v24.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1631/TIB_1OG_Staffage_M1-200_v24.pdf",
+     "size": 6032261,
+     "kind": "pdf",
+     "key": "tib_1og_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f471807b4d2244aba8d6/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/f471807b4d2244aba8d6/?dl=1",
+     "thumb": "thumbs/up/48afae35e86a158a.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_2OG_Staffage_M1-200_v12.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1631/TIB_2OG_Staffage_M1-200_v12.pdf",
+     "size": 4408136,
+     "kind": "pdf",
+     "key": "tib_2og_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/df5ea8003aa84f5e8840/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/df5ea8003aa84f5e8840/?dl=1",
+     "thumb": "thumbs/up/4d01ea9a6a9c39d9.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_3OG_Staffage_M1-200_v9.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_1631/TIB_3OG_Staffage_M1-200_v9.pdf",
+     "size": 1442490,
+     "kind": "pdf",
+     "key": "tib_3og_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0efb6349e6004bcc9b51/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0efb6349e6004bcc9b51/?dl=1",
+     "thumb": "thumbs/up/b6650ab31ff321cb.webp",
+     "ar": 0.7782
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-29T12:45:50+01:00",
    "time": "2026-11-29T12:45:50+01:00",
    "who": "luca",
