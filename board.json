@@ -40118,7 +40118,7 @@
   {
    "id": "kopie-mx20m61z0/ph:mx20lytx",
    "kind": "ph",
-   "title": "Perspektive",
+   "title": "Pikto",
    "fmt": "A3",
    "x": 22129,
    "y": 197,
@@ -40836,6 +40836,20 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
+  },
+  {
+   "id": "kopie-mx230gt00/ph:mx22j10r",
+   "kind": "ph",
+   "title": "Pikto",
+   "fmt": "A3",
+   "x": 21210,
+   "y": 833,
+   "w": 420,
+   "ar": 1.4141,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan",
+   "upload": true
   }
  ]
 }
