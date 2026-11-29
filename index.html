@@ -38,6 +38,18 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
 .mosaic img{width:100%;height:100%;object-fit:contain;background:#fff}
 .count{position:absolute;right:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:10px;padding:2px 8px;font-size:12px}
 .card.sel .media{outline:calc(1.5px * var(--k, 1)) solid #2a6cff;outline-offset:0}
+.card.rq:not(.sel) .media{outline:10px solid var(--rq);outline-offset:0}
+/* Abgabeleistungen checklist right of the wall (board px = mm) */
+.chk{position:absolute;left:calc(100% + 250px);top:0;width:2100px;font:400 46px/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);cursor:default}
+.chk h3{margin:0 0 10px;font-size:90px;font-weight:600;letter-spacing:-.02em}
+.cg{margin:44px 0 12px;font-size:54px;font-weight:600;color:var(--c)}
+.ci{display:flex;gap:22px;align-items:flex-start;margin:10px 0}
+.bxs{display:flex;gap:8px;flex:none;padding-top:5px}
+.bx{width:44px;height:44px;border:5px solid var(--c);background:#fff}
+.bx.on{background:var(--c)}
+.ct small{color:var(--mute);font-size:40px}
+.edit .chk .bx,.edit .chk .ct{cursor:pointer}
+.edit .chk .ct:hover{text-decoration:underline}
 .label{position:absolute;font-size:180px;line-height:1;font-weight:600;letter-spacing:-.025em;white-space:nowrap;user-select:none}
 /* Hängeplan wall: 1 board px = 1 mm, a tick every metre along the floor */
 .wall{position:absolute;background:#f3f2ee repeating-linear-gradient(90deg,#b9b6ae 0 6px,transparent 6px 1000px) 0 100%/100% 60px no-repeat;outline:2px solid #d9d7d1}
@@ -373,6 +385,7 @@ function card(item) {
   c.append(m, el("div", "cap", item.kind === "ph" ? esc(item.fmt || "") : dlLink(item) + esc(item.title) + (item.kind === "stack" ? ` · ${item.items.length}` : "")));
   // handles (shown only while unlocked): corners scale on every card; sides cut / extend only on Hängeplan sheets
   for (const h of item.hp ? ["tl", "tr", "bl", "br", "l", "r", "t", "b"] : ["tl", "tr", "bl", "br"]) { const d = el("div", "hd"); d.dataset.h = h; c.append(d); }
+  if (REQ[item.req]) { c.classList.add("rq"); c.style.setProperty("--rq", REQ[item.req].c); c.title = REQ[item.req].t; }  // assigned to a checklist point
   setBox(item, c);
   if (item.kind === "pdf" && item.url) pdfTargets.push({ box: inn, page: () => getDoc(item.url).then(d => d.getPage(1)), minPx: 1250 });
   return c;
@@ -389,13 +402,51 @@ function label(l) {
   const e = el("div", "label", esc(l.text)); e.style.left = l.x + "px"; e.style.top = l.y + "px"; e.lab = l; return l.el = e;
 }
 const m2 = mm => (mm / 1000).toLocaleString("de-DE", { minimumFractionDigits: 2 });
+/* Abgabeleistungen: a checklist right of a wall that has `list` (manual ticks per point); plans assigned to a point
+   (item.req) tick its boxes and get an outline in the colour of its group */
+const REQS = [
+  { k: "Text", c: "#6b7a8f", items: [["t1", "Projektbeschreibung / Erläuterung der Entwurfsgedanken, mind. 500 Wörter", 1]] },
+  { k: "Diagramme, Konzeptmodelle, Ideen-Collagen", c: "#f08a24", items: [
+    ["d1", "Skizzen, die den Entwurfsprozess darstellen", 1], ["d2", "Mind. 3 Darstellungen, die das Konzept erklären", 3],
+    ["d3", "Rot/Gelb/Schwarz-Pläne", 1]] },
+  { k: "Planzeichnungen (Rot-Schwarz)", c: "#c2185b", items: [
+    ["p1", "Lageplan mit Dachaufsicht 1:500", 1], ["p2", "Alle relevanten Grundrisse 1:200", 1], ["p3", "Alle relevanten Schnitte 1:200", 1],
+    ["p4", "Alle relevanten Ansichten 1:200", 1], ["p5", "Fassaden-/Detailschnitt 1:50", 1]] },
+  { k: "Perspektiven", c: "#2a6cff", items: [
+    ["v1", "1–2 Perspektiven von außen (Rendering / Collage / Modellfoto)", 2], ["v2", "1–2 Perspektiven von innen (Rendering / Collage / Modellfoto)", 2],
+    ["v3", "3–4 einfache Linienperspektiven von außen (Handzeichnung, Axonometrie, alternative Darstellung)", 4],
+    ["v4", "3–4 einfache Linienperspektiven von innen (Handzeichnung, Axonometrie, alternative Darstellung)", 4]] },
+  { k: "Modelle", c: "#1a9e4b", items: [
+    ["m1", "Einsatz und Situationsmodell 1:500 (gemeinsam gebaut)", 1], ["m2", "Gebäudemodell 1:100", 1], ["m3", "Modellausschnitt 1:33 / 1:20", 1]] },
+  { k: "Abgabe", c: "#8e44ad", items: [
+    ["a1", "Pläne als PDF (Zeichnungen vektorbasiert)", 1], ["a2", "Modellfotos als JPEG", 1],
+    ["a3", "Dateibenennung: WiSe26-27_SKT_Die Bibliothek_BT_Nachname_Projektname.pdf", 1]] },
+];
+const REQ = Object.fromEntries(REQS.flatMap(g => g.items.map(([id, t, n]) => [id, { c: g.c, id, t, n }])));
+const reqCount = id => board.items.filter(i => i.req === id).length;
+function listEl(w) {
+  const box = el("div", "chk", "<h3>Abgabeleistungen</h3>");
+  for (const g of REQS) {
+    const grp = el("div", "cgr"); grp.style.setProperty("--c", g.c); grp.append(el("div", "cg", esc(g.k)));
+    for (const [id, t, n] of g.items) {
+      const a = reqCount(id), f = Math.min(n, a + (w.list[id] || 0)), row = el("div", "ci"); row.dataset.id = id;
+      const bxs = el("span", "bxs", Array.from({ length: n }, (_, i) => `<span class="bx${i < f ? " on" : ""}" data-i="${i}"></span>`).join(""));
+      row.append(bxs, el("span", "ct", esc(t) + (a ? ` <small>· ${a} ${a === 1 ? "Plan" : "Pläne"}</small>` : "")));
+      grp.append(row);
+    }
+    box.append(grp);
+  }
+  return box;
+}
 function wallEl(w) {
   const e = el("div", "wall"); e.wl = w;
   Object.assign(e.style, { left: w.x + "px", top: w.y + "px", width: w.w + "px", height: w.h + "px" });
   e.append(el("div", "label wt", `${esc(w.title)}<small>${m2(w.w)} × ${m2(w.h)} m</small>`), el("div", "wtools", wallTools(w)));
   for (const h of ["r", "b", "br"]) { const d = el("div", "wh"); d.dataset.h = h; e.append(d); }  // drag to resize (edit mode)
+  if (w.list) e.append(listEl(w));  // a child of the wall: it moves along when the wall grows
   return w.el = e;
 }
+const lists = () => { for (const w of board.walls) if (w.list) w.el.replaceWith(wallEl(w)); };
 board.walls ??= [];
 for (const w of board.walls) world.append(wallEl(w));
 for (const l of board.labels) world.append(label(l));
@@ -893,6 +944,7 @@ function apply(nb) {
     if (n.kind === "model" && n.url) io.observe(c.querySelector(".media"));
     return c;
   });
+  lists();  // counts of assigned plans
   for (let i = pdfTargets.length; i--;) if (!pdfTargets[i].box.isConnected) pdfTargets.splice(i, 1);
   view.apply();
 }
@@ -943,7 +995,7 @@ async function push() {
     const mine = new Map([...board.items, ...board.labels].map(i => [i.id, i]));
     for (const o of [...nb.items, ...nb.labels]) {
       const m = ids.has(o.id) && mine.get(o.id);
-      if (m) for (const k of ["x", "y", "w", "ar", "crop", "fmt", "title", "text", "moved"]) if (k in m) o[k] = m[k];
+      if (m) for (const k of ["x", "y", "w", "ar", "crop", "fmt", "title", "req", "text", "moved"]) if (k in m) o[k] = m[k];
     }
     for (const id of ids.keys()) if ((mine.get(id)?.upload || mine.get(id)?.hp) && !nb.items.some(i => i.id === id)) nb.items.push(strip(mine.get(id)));
     nb.items = nb.items.filter(i => !gone.has(i.id));
@@ -1033,7 +1085,7 @@ function undo() {
   else {
     Object.assign(o, u.before);
     if (o.el.lab) { o.el.textContent = o.text; o.el.style.left = o.x + "px"; o.el.style.top = o.y + "px"; }
-    else { const n = card(o); o.el.replaceWith(n); o.el = n; select({}); if (o.kind === "model" && o.url) io.observe(n.querySelector(".media")); }  // new card: name, format and cut come back too
+    else { const n = card(o); o.el.replaceWith(n); o.el = n; select({}); lists(); if (o.kind === "model" && o.url) io.observe(n.querySelector(".media")); }  // new card: name, format, cut and checklist point come back too
   }
   touch(o.id); save();
 }
@@ -1212,6 +1264,20 @@ function wallTool(f, w) {
   }
   save();
 }
+function checkPoint(w, id, i) {
+  if (i != null) {  // box i: ticked boxes = assigned plans + ticks by hand; the hand ticks go up to this box or one below it
+    const a = reqCount(id), f = Math.min(REQ[id].n, a + (w.list[id] || 0)), m = Math.max(0, (i < f ? i : i + 1) - a);
+    if (m) w.list[id] = m; else delete w.list[id];
+    touch(w.id); lists(); return save();
+  }
+  const s = [...sel].filter(it => it.kind !== "stack"); if (!s.length) return;
+  const off = s.every(it => it.req === id);
+  for (const it of s) {
+    remember(it.id, { req: it.req }); it.req = off ? undefined : id; it.moved = true; touch(it.id);
+    const n = card(it); it.el.replaceWith(n); it.el = n;
+  }
+  select({}); lists(); save();
+}
 function editDrag(e) {
   const wh = e.target.closest(".wh");
   if (wh) {  // wall edge: the wall grows / shrinks to the right or downward, in 10 mm steps
@@ -1227,6 +1293,11 @@ function editDrag(e) {
       if (!moved || (w.w === b.w && w.h === b.h)) return;
       w.el.replaceWith(wallEl(w)); select({}); touch(w.id); save();
     } };
+  }
+  const chk = e.target.closest(".chk");
+  if (chk) {  // checklist: a box ticks / unticks by hand; a point's text assigns the selected plans to it (again: takes them off)
+    const row = e.target.closest(".ci"), bx = e.target.closest(".bx");
+    return { move() {}, end() { if (row) checkPoint(chk.parentNode.wl, row.dataset.id, bx ? +bx.dataset.i : null); } };
   }
   const tool = e.target.closest(".wtools");
   if (tool) {  // the host holds the pointer, so the button's own click never comes: act on release over it
@@ -1375,7 +1446,7 @@ function editDrag(e) {
       for (const it of [...sel]) if (it.kind !== "stack") {
         gone.add(it.id); it.el.remove(); board.items.splice(board.items.indexOf(it), 1); sel.delete(it); touch(it.id); remember(it.id, null, it);
       }
-      select({}); save();
+      select({}); lists(); save();
     }
   });
   host.addEventListener("dblclick", ev => {  // pointer capture makes the host the target: look up what is under the pointer
