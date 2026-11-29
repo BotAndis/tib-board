@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-29T18:16:45+01:00",
+   "time": "2026-11-29T18:16:45+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Checkliste 'Abgabeleistungen' ist jetzt immer genau so hoch wie die Wand und skaliert mit, wenn die Wand größer oder kleiner wird; neues, ruhigeres Layout mit Fortschritt je Kategorie (z. B. 3 / 5) und gesamt.",
+   "files": []
+  },
+  {
    "id": "andis:2026-11-29T18:15:14+01:00",
    "time": "2026-11-29T18:15:14+01:00",
    "who": "andis",
