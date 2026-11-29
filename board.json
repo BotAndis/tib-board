@@ -39739,17 +39739,17 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz%2BSchnitte_M1-200_Uebergroesse-420x771_v6.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz%2BSchnitte_M1-200_Uebergroesse-420x771_v6.pdf&raw=1",
    "thumb": "thumbs/83933be43341fb86.webp",
-   "ar": 0.4663,
+   "ar": 0.528,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/580d6f5f8e3641a28e42/",
    "w": 433,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23123,
-   "y": 252,
+   "x": 22047,
+   "y": 358,
    "crop": {
     "x": 0,
-    "y": 133,
+    "y": 25,
     "w": 433,
     "ar": 0.5455
    }
@@ -39834,17 +39834,17 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v5.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v5.pdf&raw=1",
    "thumb": "thumbs/b6b4c8d48562db02.webp",
-   "ar": 1.7135620077669236,
+   "ar": 1.7136,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/67d1da9d92f5446f935f/",
    "w": 841,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
    "x": 21639,
-   "y": 1427.865754237472,
+   "y": 1428,
    "crop": {
     "x": 0,
-    "y": -0.8657542374721006,
+    "y": -1,
     "w": 841,
     "ar": 1.7742
    }
