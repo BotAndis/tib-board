@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-29T17:46:41+01:00",
+   "time": "2026-11-29T17:46:41+01:00",
+   "who": "andis",
+   "msg": "Board: die 4 doppelten Kopien von 'grafik 2' auf der Final-Wand entfernt (Folge des behobenen Kopier-Fehlers); die eingefügten Bilder selbst bleiben.",
+   "files": []
+  },
+  {
    "id": "andis:2026-11-29T17:45:40+01:00",
    "time": "2026-11-29T17:45:40+01:00",
    "who": "andis",
