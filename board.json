@@ -39573,7 +39573,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_07_Lageplan_M1-500_A3_v5.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_07_Lageplan_M1-500_A3_v5.pdf&raw=1",
    "thumb": "thumbs/da51940a36ee3bca.webp",
-   "ar": 1.4143,
+   "ar": 1.4523,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f6f555825a774520a9c0/",
    "w": 610,
    "hp": true,
@@ -39581,7 +39581,13 @@
    "section": "Hängeplan",
    "x": 18497,
    "y": 199,
-   "req": "p1"
+   "req": "p1",
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 610,
+    "ar": 1.4143
+   }
   },
   {
    "id": "hp:1a20e028fcb:4_Entwurf/Layout/TIB_09_Referenzen-1_A3_v4.pdf",
@@ -40268,7 +40274,7 @@
    "id": "kopie-mx2070pi0/kopie-mx20wepy0/kopie-mx23goxk0/ph:mx205pc2",
    "kind": "ph",
    "title": "Detail 1",
-   "x": 22531,
+   "x": 22535,
    "y": 1141,
    "w": 420,
    "ar": 1.1321,
@@ -40283,8 +40289,8 @@
    "kind": "ph",
    "title": "Pikto",
    "fmt": "A3",
-   "x": 18200,
-   "y": 675,
+   "x": 18180,
+   "y": 650,
    "w": 420,
    "ar": 1.4141,
    "moved": true,
