@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-29T20:23:42+01:00",
+   "time": "2026-11-29T20:23:42+01:00",
+   "who": "luca",
+   "msg": "3D-Modell v98 (Rhino 8): Vorhangfassade Süd – an allen mittleren Naben jetzt volle X-Arme (80 Gegendiagonalen, vorher nur 2 von 4 Armen), Außenkanten links/rechts mit V-Armen von der Randnabe statt gerader Stäbe (nach Lucas Skizze), einige Halter gelöscht; Halftone-Druckmuster wieder im Modell (aus fassade.3dm 27.11., 1,6 cm vor der Scheibe, sichtbar Variante 01 Linien verjüngen)",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v98.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_2023/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v98.3dm",
+     "size": 1716672161,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3bda11b8ec9841caa7ee/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3bda11b8ec9841caa7ee/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v97.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_2023/Aenderungen_v97.md",
+     "size": 2044,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/068bf15e72a747018fd2/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/068bf15e72a747018fd2/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v98.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-29_2023/Aenderungen_v98.md",
+     "size": 637,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a59df93362514e1f8349/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a59df93362514e1f8349/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-29T18:54:50+01:00",
    "time": "2026-11-29T18:54:50+01:00",
    "who": "luca",
