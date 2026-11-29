@@ -116,12 +116,13 @@ iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .media>.in{position:absolute;left:0;top:0;width:100%;height:100%}
 .ph .media{outline:2px dashed #c9c6be;outline-offset:-2px}
 .ph .tile{background:#fff;font-size:60px;text-transform:none;letter-spacing:0;color:var(--mute);text-align:center;padding:5%}
-#ph{position:fixed;right:16px;bottom:184px;z-index:5;padding:8px 14px;border:1px solid var(--ink);background:#fff;font:inherit;cursor:pointer}
-#fmt{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:5;display:flex;gap:4px;padding:6px;border:1px solid var(--ink);background:#fff}
-#fmt[hidden],#ph[hidden]{display:none}
-#fmt button{background:none;border:1px solid transparent;font:inherit;cursor:pointer;padding:4px 10px}
-#fmt button:hover{border-color:var(--ink)}
-#fmt span{width:1px;background:var(--line);margin:0 4px}
+/* wall tools: a bar the wall's height on its left, in wall millimetres (scales with the board) */
+.wtools{display:none;position:absolute;right:calc(100% + 25px);top:0;width:340px;height:100%;flex-direction:column;background:#fff;outline:3px solid var(--line);cursor:default}
+.edit .wtools{display:flex}
+.wtools button{flex:1;min-height:0;background:none;border:0;border-bottom:3px solid var(--line);font:600 56px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);cursor:pointer;padding:0}
+.wtools button:last-child{border-bottom:0}
+.wtools button:hover{background:var(--tile)}
+.wall:not(.hpsel) .wtools .f{color:#c9c6be;pointer-events:none}
 .marq{position:absolute;background:rgba(42,108,255,.08);outline:calc(1.5px * var(--k, 1)) solid #2a6cff;pointer-events:none;z-index:4}
 @media (max-width:600px){.bar{gap:12px;padding:10px 12px}}
 .kb{position:fixed;left:12px;bottom:10px;z-index:5;color:var(--mute);text-decoration:none;font-size:12px}
@@ -376,7 +377,7 @@ const m2 = mm => (mm / 1000).toLocaleString("de-DE", { minimumFractionDigits: 2 
 function wallEl(w) {
   const e = el("div", "wall"); e.wl = w;
   Object.assign(e.style, { left: w.x + "px", top: w.y + "px", width: w.w + "px", height: w.h + "px" });
-  e.append(el("div", "label wt", `${esc(w.title)}<small>${m2(w.w)} × ${m2(w.h)} m</small>`));
+  e.append(el("div", "label wt", `${esc(w.title)}<small>${m2(w.w)} × ${m2(w.h)} m</small>`), el("div", "wtools", wallTools()));
   return w.el = e;
 }
 board.walls ??= [];
@@ -1026,7 +1027,7 @@ function select(t, e) {
   const c = t.closest?.(".card");
   if (!e?.shiftKey) { for (const s of sel) s.el.classList.remove("sel"); sel.clear(); }
   if (c) { if (sel.has(c.item)) { sel.delete(c.item); c.classList.remove("sel"); } else { sel.add(c.item); c.classList.add("sel"); } }
-  document.getElementById("fmt").hidden = !editing || ![...sel].some(i => i.hp);  // paper sizes: Hängeplan sheets only
+  for (const w of board.walls) w.el.classList.toggle("hpsel", editing && [...sel].some(i => i.hp && wallOf(i) === w));  // paper sizes on that wall's tools
 }
 
 /* ---------- Hängeplan: the wall is in mm, sheets hang at paper size and snap to each other ---------- */
@@ -1100,12 +1101,19 @@ function setFmt(it, f, flip) {
   if (it.kind === "ph") it.el.querySelector(".cap").textContent = f;
 }
 const nearest = it => Object.keys(DIN).reduce((b, f) => Math.abs(DIN[f][1] - Math.max(it.w, it.w / (it.ar || 1))) < Math.abs(DIN[b][1] - Math.max(it.w, it.w / (it.ar || 1))) ? f : b);
-const fmtBar = el("div"); fmtBar.id = "fmt"; fmtBar.hidden = true;
-fmtBar.innerHTML = Object.keys(DIN).map(f => `<button data-f="${f}">${f}</button>`).join("")
-  + `<span></span><button data-f="flip" title="Hoch / Quer">↻</button><button data-f="reset" title="Zuschnitt zurücksetzen">Zuschnitt ✕</button>`;
-document.body.append(fmtBar);
-fmtBar.onclick = e => {
-  const f = e.target.dataset?.f; if (!f) return;
+// wall tools, left of each Hängeplan wall (edit mode): an empty sheet for this wall; paper sizes for the selected sheets
+function wallTools() {  // a function: walls are drawn before the constants here exist
+  return `<button data-f="ph" title="Leeres Blatt auf diese Wand (Platzhalter)">+ Blatt</button>`
+    + ["A0", "A1", "A2", "A3", "A4"].map(f => `<button class="f" data-f="${f}">${f}</button>`).join("")
+    + `<button class="f" data-f="flip" title="Hoch / Quer">↻</button><button class="f" data-f="reset" title="Zuschnitt zurücksetzen">✕ Zuschn.</button>`;
+}
+function wallTool(f, w) {
+  if (f === "ph") {  // A1 landscape in the middle of the wall
+    const it = { id: `ph:${Date.now().toString(36)}`, kind: "ph", title: "Platzhalter", fmt: "A1", x: Math.round(w.x + w.w / 2 - 420), y: Math.round(w.y + w.h / 2 - 297),
+      w: 841, ar: 1.4158, moved: true, hp: true, section: "Hängeplan" };
+    touch(it.id); board.items.push(it); world.append(it.el = card(it)); remember(it.id);
+    select({}); select(it.el); return save(true);
+  }
   for (const it of sel) {
     if (!it.hp) continue;
     const before = keep(it);
@@ -1115,8 +1123,13 @@ fmtBar.onclick = e => {
     setBox(it); touch(it.id); it.moved = true; remember(it.id, before);
   }
   save();
-};
+}
 function editDrag(e) {
+  const tool = e.target.closest(".wtools");
+  if (tool) {  // the host holds the pointer, so the button's own click never comes: act on release over it
+    const b = e.target.closest("button");
+    return { move() {}, end() { if (b) wallTool(b.dataset.f, tool.parentNode.wl); } };
+  }
   const rz = e.target.closest(".rz") || e.target.closest(".sd")?.dataset.s, c = e.target.closest(".card"), lab = e.target.closest(".label:not(.wt)");
   let before;  // set on the first move, so a plain click changes nothing
   if (e.shiftKey && !rz) {  // Shift+drag: selection frame (adds to the selection); Shift+click still toggles one card
@@ -1192,7 +1205,7 @@ function editDrag(e) {
     editing = !editing;
     document.body.classList.toggle("edit", editing);
     lock.innerHTML = editing ? OPEN : LOCKED; lock.title = editing ? "Sperren" : "Zum Bearbeiten entsperren";
-    btn.hidden = add.hidden = phBtn.hidden = !editing; undoBtn.hidden = !editing || !undos.length;
+    btn.hidden = add.hidden = !editing; undoBtn.hidden = !editing || !undos.length;
     if (!editing) select({});
   };
   document.body.append(lock, btn, undoBtn);
@@ -1302,22 +1315,7 @@ function editDrag(e) {
   const add = el("button", "", "+"); add.id = "add"; add.title = "Datei hochladen (oder hineinziehen / Strg+V)"; add.hidden = true;
   add.onclick = () => pick.click();
   pick.onchange = () => { place([...pick.files], ...mid()); pick.value = ""; };
-  // empty sheet (A1 landscape) on a Hängeplan wall: where the view is, else in the middle of the nearest wall, which the view then shows
-  const phBtn = el("button", "", "▭"); phBtn.id = "ph"; phBtn.title = "Leeres Blatt auf die Hängeplan-Wand (Platzhalter)"; phBtn.hidden = true;
-  phBtn.onclick = () => {
-    let [mx, my] = mid();
-    if (!board.walls.length) return;
-    if (!wallAt(mx, my)) {
-      const w = board.walls.reduce((b, w) => Math.hypot(w.x + w.w / 2 - mx, w.y + w.h / 2 - my) < Math.hypot(b.x + b.w / 2 - mx, b.y + b.h / 2 - my) ? w : b);
-      mx = w.x + w.w / 2; my = w.y + w.h / 2;
-      const r = host.getBoundingClientRect(); view.x = r.width / 2 - mx * view.s; view.y = r.height / 2 - my * view.s; view.apply();
-    }
-    const it = { id: `ph:${Date.now().toString(36)}`, kind: "ph", title: "Platzhalter", fmt: "A1", x: Math.round(mx - 420), y: Math.round(my - 297), w: 841, ar: 1.4158,
-      moved: true, hp: true, section: "Hängeplan" };
-    touch(it.id); board.items.push(it); world.append(it.el = card(it)); remember(it.id);
-    select({}); select(it.el); save(true);
-  };
-  document.body.append(add, pick, phBtn);
+  document.body.append(add, pick);
   addEventListener("beforeunload", e => { if (REPO && (dirty.size || saving)) e.preventDefault(); });
 }
 </script>
