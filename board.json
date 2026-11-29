@@ -39746,7 +39746,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 22090,
-   "y": 526,
+   "y": 536,
    "crop": {
     "x": 49,
     "y": 17,
@@ -40095,13 +40095,14 @@
    "kind": "ph",
    "title": "Detail 1",
    "x": 21650,
-   "y": 516,
+   "y": 536.0333056638462,
    "w": 420,
-   "ar": 0.6841,
+   "ar": 0.7071,
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
-   "upload": true
+   "upload": true,
+   "fmt": "A2"
   },
   {
    "id": "ph:mx20lytx",
