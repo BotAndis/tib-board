@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-29T18:37:53+01:00",
+   "time": "2026-11-29T18:37:53+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: farbiger Rand der zugeordneten Pläne ist jetzt dünner (6 mm statt 10 mm), liegt innen auf dem Plan und hat 50 % Deckkraft.",
+   "files": []
+  },
+  {
    "id": "luca:2026-11-29T18:35:03+01:00",
    "time": "2026-11-29T18:35:03+01:00",
    "who": "luca",
