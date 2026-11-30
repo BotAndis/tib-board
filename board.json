@@ -41074,7 +41074,8 @@
    "ar": 0.7071,
    "moved": true,
    "hp": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "req": "t1"
   },
   {
    "id": "up:Luca/2026-11-29_2025/tib_aussen_v07.blend",
