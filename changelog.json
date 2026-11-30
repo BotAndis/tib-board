@@ -1,6 +1,50 @@
 {
  "entries": [
   {
+   "id": "andis:2026-11-30T14:28:46+01:00",
+   "time": "2026-11-30T14:28:46+01:00",
+   "who": "andis",
+   "msg": "3D-Modell v101 (ab v99 Rhino-9-Format) auf Basis Lucas v98: EG-Nordfassade Anbau West 12 Felder (v99), Obergeschossfassade Anbau im Raster 1,40 wie Master v89 (v100), Geschossteilung mit Riegel an Fassade x -1,4 und Hof West (v101); Naht, Fugenblech und Vorhang unverändert; Ersetztes auf 06_Ersetzt",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v101.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-11-30_1428/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v101.3dm",
+     "size": 2315103136,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0503fcf05cdb4f5c9ccd/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0503fcf05cdb4f5c9ccd/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v99.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-11-30_1428/Aenderungen_v99.md",
+     "size": 2161,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/113c89dfe4274581b3cf/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/113c89dfe4274581b3cf/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v100.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-11-30_1428/Aenderungen_v100.md",
+     "size": 5301,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b7373fcdb5f84f4bb3c2/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/b7373fcdb5f84f4bb3c2/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v101.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-11-30_1428/Aenderungen_v101.md",
+     "size": 3448,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8ef975bfc2444a5caf38/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/8ef975bfc2444a5caf38/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-30T14:19:14+01:00",
    "time": "2026-11-30T14:19:14+01:00",
    "who": "luca",
