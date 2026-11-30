@@ -1,6 +1,67 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-30T11:46:29+01:00",
+   "time": "2026-11-30T11:46:29+01:00",
+   "who": "luca",
+   "msg": "EG: Innenhof nach Rhino v103 (40 Bänke regelmäßig, Ecken frei, Betonstufe, 11 Höhenlinien mit Koten) + Vorplatz West mit Sitzring (Holzlamellen), Sitzmauer, Rasen mit Betonkanten und Bäumen; Master v90",
+   "files": [
+    {
+     "name": "TIB_EG_Staffage_M1-200_v18.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-30_1146/TIB_EG_Staffage_M1-200_v18.pdf",
+     "size": 4359238,
+     "kind": "pdf",
+     "key": "tib_eg_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/021e5ecb090248b6a9d3/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/021e5ecb090248b6a9d3/?dl=1",
+     "thumb": "thumbs/up/651a7c3c36193412.webp",
+     "ar": 0.63
+    },
+    {
+     "name": "TIB_EG_Staffage-RotSchwarz_M1-200_v10.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-30_1146/TIB_EG_Staffage-RotSchwarz_M1-200_v10.pdf",
+     "size": 4289081,
+     "kind": "pdf",
+     "key": "tib_eg_staffage-rotschwarz_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/033af2c7097a4016bb54/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/033af2c7097a4016bb54/?dl=1",
+     "thumb": "thumbs/up/1576bfe753ae48e6.webp",
+     "ar": 0.5827
+    },
+    {
+     "name": "TIB_EG_Staffage_Archicad_M1-200_v18.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-30_1146/TIB_EG_Staffage_Archicad_M1-200_v18.dxf",
+     "size": 23588716,
+     "kind": "file",
+     "key": "tib_eg_staffage_archicad_m1-200.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/75f4fa5407a146f8904c/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/75f4fa5407a146f8904c/?dl=1"
+    },
+    {
+     "name": "TIB_Entwurf-EG_Grundriss_M1-300_A3_v90.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-30_1146/TIB_Entwurf-EG_Grundriss_M1-300_A3_v90.pdf",
+     "size": 981231,
+     "kind": "pdf",
+     "key": "tib_entwurf-eg_grundriss_m1-300_a3.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d0ca4e73c5dc479f949c/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/d0ca4e73c5dc479f949c/?dl=1",
+     "thumb": "thumbs/up/99d7a7ccd1a50f2c.webp",
+     "ar": 0.7073
+    },
+    {
+     "name": "TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v90.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-30_1146/TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v90.pdf",
+     "size": 982098,
+     "kind": "pdf",
+     "key": "tib_entwurf-eg_rotschwarz_m1-300_a3.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2dd3f52b3ecd40099a8e/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/2dd3f52b3ecd40099a8e/?dl=1",
+     "thumb": "thumbs/up/2379117f620ec2ed.webp",
+     "ar": 0.7073
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-29T20:25:12+01:00",
    "time": "2026-11-29T20:25:12+01:00",
    "who": "luca",
