@@ -1,6 +1,23 @@
 {
  "entries": [
   {
+   "id": "luca:2026-11-30T14:19:14+01:00",
+   "time": "2026-11-30T14:19:14+01:00",
+   "who": "luca",
+   "msg": "EG Rot-Schwarz möbliert v10 als DXF (M 1:200, Master v90): Bäume als Kreise, Bänke im Innenhof symmetrisch; nur dieser Plan, keine überlagerten Layer",
+   "files": [
+    {
+     "name": "TIB_EG_Staffage-RotSchwarz_M1-200_v10.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-11-30_1419/TIB_EG_Staffage-RotSchwarz_M1-200_v10.dxf",
+     "size": 21817552,
+     "kind": "file",
+     "key": "tib_eg_staffage-rotschwarz_m1-200.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f463aabeeae3441f9563/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/f463aabeeae3441f9563/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-11-29T20:25:12+01:00",
    "time": "2026-11-29T20:25:12+01:00",
    "who": "luca",
