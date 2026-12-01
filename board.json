@@ -43322,6 +43322,25 @@
    "thumb": "uploads/thumbs/TIB_Pikto_D6_Schnitt-durch-die-Mitte_riso_v1.png.webp",
    "hp": true,
    "section": "Hängeplan"
+  },
+  {
+   "id": "uploads/TIB_Pikto_B2_Nach-oben-ruhiger_papier_v1.png",
+   "kind": "image",
+   "title": "TIB Pikto B2 Nach-oben-ruhiger papier v1",
+   "ext": "png",
+   "size": 1737382,
+   "dl": "uploads/TIB_Pikto_B2_Nach-oben-ruhiger_papier_v1.png",
+   "raw": "uploads/TIB_Pikto_B2_Nach-oben-ruhiger_papier_v1.png",
+   "url": "uploads/TIB_Pikto_B2_Nach-oben-ruhiger_papier_v1.png",
+   "x": 22702,
+   "y": 1053,
+   "w": 450,
+   "moved": true,
+   "upload": true,
+   "ar": 1.5,
+   "thumb": "uploads/thumbs/TIB_Pikto_B2_Nach-oben-ruhiger_papier_v1.png.webp",
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
