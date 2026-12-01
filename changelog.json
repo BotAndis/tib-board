@@ -1,6 +1,45 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-01T12:41:42+01:00",
+   "time": "2026-12-01T12:41:42+01:00",
+   "who": "andis",
+   "msg": "Fassadenschnitt M 1:50 v14 (A1 hoch): Südfassade an der Naht Bestand/Anbau – Schnitt Bestand X 49,65, Ansicht Süd, Schnitt Anbau X 55,30, Horizontalschnitt 1.OG, Lupe Fuge 1:10, Legende; RotSchwarz + SW + DXF",
+   "files": [
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v14.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-01_1241/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v14.pdf",
+     "size": 2037647,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ba5737deb2643b5a7c1/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3ba5737deb2643b5a7c1/?dl=1",
+     "thumb": "thumbs/up/4bd4895e4baf004e.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v14.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-01_1241/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v14.pdf",
+     "size": 2034166,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht_sw.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4fd49d9c14874771b626/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/4fd49d9c14874771b626/?dl=1",
+     "thumb": "thumbs/up/8cef3a9398642003.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v14.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-01_1241/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v14.dxf",
+     "size": 8418109,
+     "kind": "file",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d0e19910ab7e480d891a/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/d0e19910ab7e480d891a/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-01T04:12:38+01:00",
    "time": "2026-12-01T04:12:38+01:00",
    "who": "luca",

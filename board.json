@@ -42271,6 +42271,61 @@
    "w": 1200
   },
   {
+   "id": "up:Andis/2026-12-01_1241/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v14.pdf",
+   "kind": "pdf",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v14",
+   "ext": "pdf",
+   "size": 2037647,
+   "date": "01.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/3ba5737deb2643b5a7c1/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ba5737deb2643b5a7c1/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ba5737deb2643b5a7c1/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/4bd4895e4baf004e.webp",
+   "ar": 0.7064,
+   "msg": "Fassadenschnitt M 1:50 v14 (A1 hoch): Südfassade an der Naht Bestand/Anbau – Schnitt Bestand X 49,65, Ansicht Süd, Schnitt Anbau X 55,30, Horizontalschnitt 1.OG, Lupe Fuge 1:10, Legende; RotSchwarz + SW + DXF",
+   "x": 9200,
+   "y": -20040,
+   "w": 848
+  },
+  {
+   "id": "up:Andis/2026-12-01_1241/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v14.pdf",
+   "kind": "pdf",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v14",
+   "ext": "pdf",
+   "size": 2034166,
+   "date": "01.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/4fd49d9c14874771b626/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4fd49d9c14874771b626/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4fd49d9c14874771b626/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/8cef3a9398642003.webp",
+   "ar": 0.7064,
+   "msg": "Fassadenschnitt M 1:50 v14 (A1 hoch): Südfassade an der Naht Bestand/Anbau – Schnitt Bestand X 49,65, Ansicht Süd, Schnitt Anbau X 55,30, Horizontalschnitt 1.OG, Lupe Fuge 1:10, Legende; RotSchwarz + SW + DXF",
+   "x": 10108,
+   "y": -20040,
+   "w": 848
+  },
+  {
+   "id": "up:Andis/2026-12-01_1241/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v14.dxf",
+   "kind": "file",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht v14",
+   "ext": "dxf",
+   "size": 8418109,
+   "date": "01.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/d0e19910ab7e480d891a/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d0e19910ab7e480d891a/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d0e19910ab7e480d891a/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "msg": "Fassadenschnitt M 1:50 v14 (A1 hoch): Südfassade an der Naht Bestand/Anbau – Schnitt Bestand X 49,65, Ansicht Süd, Schnitt Anbau X 55,30, Horizontalschnitt 1.OG, Lupe Fuge 1:10, Legende; RotSchwarz + SW + DXF",
+   "x": 11016,
+   "y": -20040,
+   "w": 1200
+  },
+  {
    "id": "up:Andis/2026-11-30_1435/TIB_Ansichten_M1-200_Baeume-transparent_Archicad_v34.dxf",
    "kind": "file",
    "title": "TIB Ansichten M1-200 Baeume-transparent Archicad v34",
@@ -42283,7 +42338,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 9200,
+   "x": 12276,
    "y": -20040,
    "w": 1200
   },
@@ -42300,8 +42355,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 10460,
-   "y": -20040,
+   "x": 9200,
+   "y": -18730,
    "w": 1200
   },
   {
@@ -42319,8 +42374,8 @@
    "thumb": "thumbs/up/aab38df6b2fe4296.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 11720,
-   "y": -20040,
+   "x": 10460,
+   "y": -18730,
    "w": 1699
   },
   {
@@ -42338,7 +42393,7 @@
    "thumb": "thumbs/up/bd2bc04339a2f54c.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 9200,
+   "x": 12219,
    "y": -18730,
    "w": 1699
   },
@@ -42357,8 +42412,8 @@
    "thumb": "thumbs/up/bedb5e7cac3fcadb.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 10959,
-   "y": -18730,
+   "x": 9200,
+   "y": -17420,
    "w": 1699
   },
   {
@@ -42376,7 +42431,7 @@
    "thumb": "thumbs/up/14322949f7614892.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -17420,
    "w": 1699
   },
@@ -42395,8 +42450,8 @@
    "thumb": "thumbs/up/fab0e325d081cc0c.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 10959,
-   "y": -17420,
+   "x": 9200,
+   "y": -16110,
    "w": 1699
   },
   {
@@ -42414,7 +42469,7 @@
    "thumb": "thumbs/up/e41c6b89ca51683a.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -16110,
    "w": 1699
   },
@@ -42431,7 +42486,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12718,
    "y": -16110,
    "w": 1200
   },
@@ -42448,8 +42503,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -16110,
+   "x": 9200,
+   "y": -14800,
    "w": 1200
   },
   {
@@ -42467,7 +42522,7 @@
    "thumb": "thumbs/up/fefd2e5b7f3ec5d1.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10460,
    "y": -14800,
    "w": 1699
   },
@@ -42484,7 +42539,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12219,
    "y": -14800,
    "w": 1200
   },
@@ -42503,8 +42558,8 @@
    "thumb": "thumbs/up/5376b8795200347c.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -14800,
+   "x": 9200,
+   "y": -13490,
    "w": 1699
   },
   {
@@ -42520,7 +42575,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -13490,
    "w": 1200
   },
@@ -42539,7 +42594,7 @@
    "thumb": "thumbs/up/b5410c8157aef8ef.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10460,
+   "x": 12219,
    "y": -13490,
    "w": 1699
   },
@@ -42556,8 +42611,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -13490,
+   "x": 9200,
+   "y": -12180,
    "w": 1200
   },
   {
@@ -42573,7 +42628,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10460,
    "y": -12180,
    "w": 1200
   },
@@ -42592,7 +42647,7 @@
    "thumb": "thumbs/up/dd0174b99d23ccb1.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10460,
+   "x": 11720,
    "y": -12180,
    "w": 1699
   },
@@ -42611,8 +42666,8 @@
    "thumb": "thumbs/up/1fff98d95bce21b6.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -12180,
+   "x": 9200,
+   "y": -10870,
    "w": 1699
   },
   {
@@ -42630,7 +42685,7 @@
    "thumb": "thumbs/up/45f4dc94c3b2d265.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -10870,
    "w": 1699
   },
@@ -42647,7 +42702,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12718,
    "y": -10870,
    "w": 1200
   },
@@ -42664,8 +42719,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -10870,
+   "x": 9200,
+   "y": -9560,
    "w": 1200
   },
   {
@@ -42683,7 +42738,7 @@
    "thumb": "thumbs/up/5d6bb30a14f19a34.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10460,
    "y": -9560,
    "w": 1699
   },
@@ -42700,7 +42755,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12219,
    "y": -9560,
    "w": 1200
   },
@@ -42719,8 +42774,8 @@
    "thumb": "thumbs/up/74eabb7b75b681ff.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -9560,
+   "x": 9200,
+   "y": -8250,
    "w": 1699
   },
   {
@@ -42736,7 +42791,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -8250,
    "w": 1200
   },
@@ -42755,7 +42810,7 @@
    "thumb": "thumbs/up/b94879d1f05ed6c8.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10460,
+   "x": 12219,
    "y": -8250,
    "w": 1699
   },
@@ -42772,8 +42827,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -8250,
+   "x": 9200,
+   "y": -6940,
    "w": 1200
   },
   {
@@ -42789,7 +42844,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10460,
    "y": -6940,
    "w": 1200
   },
@@ -42808,7 +42863,7 @@
    "thumb": "thumbs/up/07978c5d5bcd7694.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10460,
+   "x": 11720,
    "y": -6940,
    "w": 1699
   },
@@ -42827,8 +42882,8 @@
    "thumb": "thumbs/up/8950e0ca88198d38.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -6940,
+   "x": 9200,
+   "y": -5630,
    "w": 1699
   },
   {
@@ -42846,7 +42901,7 @@
    "thumb": "thumbs/up/95bc0efbb709b2cd.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -5630,
    "w": 1699
   },
@@ -42863,7 +42918,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12718,
    "y": -5630,
    "w": 1200
   },
@@ -42880,8 +42935,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -5630,
+   "x": 9200,
+   "y": -4320,
    "w": 1200
   },
   {
@@ -42899,7 +42954,7 @@
    "thumb": "thumbs/up/26236b2cf052e8c9.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10460,
    "y": -4320,
    "w": 1699
   },
@@ -42916,7 +42971,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12219,
    "y": -4320,
    "w": 1200
   },
@@ -42935,8 +42990,8 @@
    "thumb": "thumbs/up/ba32850c544fe83f.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -4320,
+   "x": 9200,
+   "y": -3010,
    "w": 1699
   },
   {
@@ -42954,7 +43009,7 @@
    "thumb": "thumbs/up/01d0a10e77373b22.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -3010,
    "w": 1699
   },
@@ -42971,7 +43026,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "3D-Modell v101 (ab v99 Rhino-9-Format) auf Basis Lucas v98: EG-Nordfassade Anbau West 12 Felder (v99), Obergeschossfassade Anbau im Raster 1,40 wie Master v89 (v100), Geschossteilung mit Riegel an Fassade x -1,4 und Hof West (v101); Naht, Fugenblech und Vorhang unverändert; Ersetztes auf 06_Ersetzt",
-   "x": 10959,
+   "x": 12718,
    "y": -3010,
    "w": 1200
   },
@@ -42988,8 +43043,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "3D-Modell v101 (ab v99 Rhino-9-Format) auf Basis Lucas v98: EG-Nordfassade Anbau West 12 Felder (v99), Obergeschossfassade Anbau im Raster 1,40 wie Master v89 (v100), Geschossteilung mit Riegel an Fassade x -1,4 und Hof West (v101); Naht, Fugenblech und Vorhang unverändert; Ersetztes auf 06_Ersetzt",
-   "x": 12219,
-   "y": -3010,
+   "x": 9200,
+   "y": -1700,
    "w": 1200
   },
   {
@@ -43028,7 +43083,7 @@
    ],
    "inbox": "andis",
    "section": "Upload · Andis",
-   "x": 9200,
+   "x": 10460,
    "y": -1700,
    "w": 1200
   },
@@ -43040,7 +43095,7 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=36",
+   "url": "html/changelog.html?n=37",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
