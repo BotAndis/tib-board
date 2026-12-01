@@ -1,6 +1,80 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-01T01:16:52+01:00",
+   "time": "2026-12-01T01:16:52+01:00",
+   "who": "luca",
+   "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
+   "files": [
+    {
+     "name": "TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-01.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-01_0116/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-01.jpg",
+     "size": 1409266,
+     "kind": "image",
+     "key": "tib_perspektive_aussen_ecke-neubau_2026-12.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/004cbfb706b441b9a37c/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/004cbfb706b441b9a37c/?dl=1",
+     "thumb": "thumbs/up/8803200d9b252ab1.webp",
+     "ar": 1.7787
+    },
+    {
+     "name": "TIB_Perspektive_Aussen_Westpark-Sitzring_2026-12-01.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-01_0116/TIB_Perspektive_Aussen_Westpark-Sitzring_2026-12-01.jpg",
+     "size": 1556956,
+     "kind": "image",
+     "key": "tib_perspektive_aussen_westpark-sitzring_2026-12.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/24b75cba67774705ad94/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/24b75cba67774705ad94/?dl=1",
+     "thumb": "thumbs/up/5145e578c414c204.webp",
+     "ar": 1.7787
+    },
+    {
+     "name": "TIB_Perspektive_Aussen_Stadtbahn_2026-12-01.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-01_0116/TIB_Perspektive_Aussen_Stadtbahn_2026-12-01.jpg",
+     "size": 1205113,
+     "kind": "image",
+     "key": "tib_perspektive_aussen_stadtbahn_2026-12.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/741a6b897c9f49d881cb/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/741a6b897c9f49d881cb/?dl=1",
+     "thumb": "thumbs/up/43a9a7ab6ec84c70.webp",
+     "ar": 1.7787
+    },
+    {
+     "name": "TIB_Perspektive_Aussen_Schlosstreppe_2026-12-01.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-01_0116/TIB_Perspektive_Aussen_Schlosstreppe_2026-12-01.jpg",
+     "size": 850435,
+     "kind": "image",
+     "key": "tib_perspektive_aussen_schlosstreppe_2026-12.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fb25a93209b84f7aa464/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/fb25a93209b84f7aa464/?dl=1",
+     "thumb": "thumbs/up/6c557a75bd0c305c.webp",
+     "ar": 1.7787
+    },
+    {
+     "name": "TIB_Perspektive_Innenhof_2026-12-01.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-01_0116/TIB_Perspektive_Innenhof_2026-12-01.jpg",
+     "size": 1182757,
+     "kind": "image",
+     "key": "tib_perspektive_innenhof_2026-12.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cea9bc4e72c146a1b24d/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/cea9bc4e72c146a1b24d/?dl=1",
+     "thumb": "thumbs/up/ae2949035c76db5e.webp",
+     "ar": 1.7787
+    },
+    {
+     "name": "TIB_Perspektive_Innen_Atrium_2026-12-01.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-01_0116/TIB_Perspektive_Innen_Atrium_2026-12-01.jpg",
+     "size": 455927,
+     "kind": "image",
+     "key": "tib_perspektive_innen_atrium_2026-12.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/89696634d6c2470cac8d/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/89696634d6c2470cac8d/?dl=1",
+     "thumb": "thumbs/up/c32876f84f32432c.webp",
+     "ar": 1.7787
+    }
+   ]
+  },
+  {
    "id": "andis:2026-11-30T14:35:01+01:00",
    "time": "2026-11-30T14:35:01+01:00",
    "who": "andis",
