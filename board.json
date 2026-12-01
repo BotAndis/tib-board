@@ -43284,6 +43284,25 @@
    "thumb": "uploads/thumbs/TIB_Pikto_B1_Zwei-Haeuser-zwei-Mitten_acryl_v1_2.png.webp",
    "hp": true,
    "section": "Hängeplan"
+  },
+  {
+   "id": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_v1.png",
+   "kind": "image",
+   "title": "TIB Pikto D1 Die-Mittelspur riso v1",
+   "ext": "png",
+   "size": 3036282,
+   "dl": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_v1.png",
+   "raw": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_v1.png",
+   "url": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_v1.png",
+   "x": 24001.25747136703,
+   "y": 1168.5039652874448,
+   "w": 450,
+   "moved": true,
+   "upload": true,
+   "ar": 1.5,
+   "thumb": "uploads/thumbs/TIB_Pikto_D1_Die-Mittelspur_riso_v1.png.webp",
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
