@@ -1,6 +1,76 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-01T04:12:38+01:00",
+   "time": "2026-12-01T04:12:38+01:00",
+   "who": "luca",
+   "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
+   "files": [
+    {
+     "name": "TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v2.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-01_0412/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v2.pdf",
+     "size": 20114357,
+     "kind": "pdf",
+     "key": "tib_eg_bodenbelaege_mit_schraffur_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ece89f95108f46b2a306/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/ece89f95108f46b2a306/?dl=1",
+     "thumb": "thumbs/up/e510f4529bd74f23.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_EG_Bodenbelaege_Schraffur-Reet_M1-200_v2.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-01_0412/TIB_EG_Bodenbelaege_Schraffur-Reet_M1-200_v2.pdf",
+     "size": 14671144,
+     "kind": "pdf",
+     "key": "tib_eg_bodenbelaege_schraffur-reet_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fe20213108f7429bbad0/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/fe20213108f7429bbad0/?dl=1",
+     "thumb": "thumbs/up/6accaf1ed8538a66.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_EG_Bodenbelaege_ohne-Schraffur_M1-200_v2.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-01_0412/TIB_EG_Bodenbelaege_ohne-Schraffur_M1-200_v2.pdf",
+     "size": 5440936,
+     "kind": "pdf",
+     "key": "tib_eg_bodenbelaege_ohne-schraffur_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a4e29ad6ff6a47b0b852/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a4e29ad6ff6a47b0b852/?dl=1",
+     "thumb": "thumbs/up/3709118b096dd408.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_EG_Bodenbelaege_M1-200_v2.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-01_0412/TIB_EG_Bodenbelaege_M1-200_v2.dxf",
+     "size": 108054758,
+     "kind": "file",
+     "key": "tib_eg_bodenbelaege_m1-200.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9b813a08639c412685a2/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/9b813a08639c412685a2/?dl=1"
+    },
+    {
+     "name": "TIB_EG_Bodenbelaege_Vorschau_v2.png",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-01_0412/TIB_EG_Bodenbelaege_Vorschau_v2.png",
+     "size": 698687,
+     "kind": "image",
+     "key": "tib_eg_bodenbelaege_vorschau.png",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/391ad79a11c24f96a97f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/391ad79a11c24f96a97f/?dl=1",
+     "thumb": "thumbs/up/12beb6dc96eb8aa7.webp",
+     "ar": 0.7778
+    },
+    {
+     "name": "TIB_EG_Reet-Schraffur_Einstellungen_v2.json",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-01_0412/TIB_EG_Reet-Schraffur_Einstellungen_v2.json",
+     "size": 1071062,
+     "kind": "file",
+     "key": "tib_eg_reet-schraffur_einstellungen.json",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0b0cd55681344899bccc/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0b0cd55681344899bccc/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-01T01:16:52+01:00",
    "time": "2026-12-01T01:16:52+01:00",
    "who": "luca",
