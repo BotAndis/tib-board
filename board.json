@@ -41092,13 +41092,14 @@
     }
    ],
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bd648a1cc7ef4c859430/",
-   "x": 23205,
-   "y": 1383,
-   "w": 349,
+   "x": 23170,
+   "y": 1333,
+   "w": 420,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "req": "p5"
+   "req": "p5",
+   "fmt": "A2"
   },
   {
    "id": "kopie-mx247olw0/ph:mx20lytx",
