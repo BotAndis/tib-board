@@ -40583,14 +40583,14 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-420x911_v2.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-420x911_v2.pdf&raw=1",
    "thumb": "thumbs/30e32531f72258bf.webp",
-   "ar": 0.6822,
+   "ar": 0.4864,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b8ea99d69fe3448e959e/",
-   "x": 18636,
+   "x": 18700,
    "y": 650,
-   "w": 466,
+   "w": 332,
    "req": "d2",
    "crop": {
-    "x": 84,
+    "x": 20,
     "y": -9,
     "w": 306,
     "ar": 0.4618
