@@ -40609,15 +40609,15 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v6.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v6.pdf&raw=1",
    "thumb": "thumbs/c9becffe94ec5f17.webp",
-   "ar": 1.7742,
+   "ar": 1.6655,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/be38546e54754c2bb180/",
    "x": 21210,
-   "y": 1168,
+   "y": 1120,
    "w": 1305,
    "req": "v3",
    "crop": {
     "x": 0,
-    "y": -1,
+    "y": 47,
     "w": 1339,
     "ar": 1.7742
    },
