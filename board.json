@@ -43360,6 +43360,25 @@
    "thumb": "uploads/thumbs/TIB_Pikto_A5_Verbinden_riso_v2.png.webp",
    "hp": true,
    "section": "Hängeplan"
+  },
+  {
+   "id": "uploads/TIB_Pikto_C2a_Vorher-Nachher_papier_v1.png",
+   "kind": "image",
+   "title": "TIB Pikto C2a Vorher-Nachher papier v1",
+   "ext": "png",
+   "size": 2081485,
+   "dl": "uploads/TIB_Pikto_C2a_Vorher-Nachher_papier_v1.png",
+   "raw": "uploads/TIB_Pikto_C2a_Vorher-Nachher_papier_v1.png",
+   "url": "uploads/TIB_Pikto_C2a_Vorher-Nachher_papier_v1.png",
+   "x": 24005,
+   "y": 1053,
+   "w": 450,
+   "moved": true,
+   "upload": true,
+   "ar": 1.5,
+   "thumb": "uploads/thumbs/TIB_Pikto_C2a_Vorher-Nachher_papier_v1.png.webp",
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
