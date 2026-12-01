@@ -41084,7 +41084,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Oberlicht_Tragwerk%2BFusspunkt_M1-100_1-10_v3.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Oberlicht_Tragwerk%2BFusspunkt_M1-100_1-10_v3.pdf&raw=1",
    "thumb": "thumbs/82b8fbbc2f2623e6.webp",
-   "ar": 0.7064,
+   "ar": 0.7071,
    "dxf": [
     {
      "label": "DXF für Archicad",
@@ -41093,13 +41093,14 @@
     }
    ],
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bd648a1cc7ef4c859430/",
-   "x": 23855,
-   "y": 1063,
-   "w": 594,
+   "x": 23942,
+   "y": 1186,
+   "w": 420,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "req": "p5"
+   "req": "p5",
+   "fmt": "A2"
   },
   {
    "id": "kopie-mx247olw0/ph:mx20lytx",
