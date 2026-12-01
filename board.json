@@ -43265,6 +43265,25 @@
    "hp": true,
    "section": "Hängeplan",
    "upload": true
+  },
+  {
+   "id": "uploads/TIB_Pikto_B1_Zwei-Haeuser-zwei-Mitten_acryl_v1_2.png",
+   "kind": "image",
+   "title": "TIB Pikto B1 Zwei-Haeuser-zwei-Mitten acryl v1",
+   "ext": "png",
+   "size": 1660207,
+   "dl": "uploads/TIB_Pikto_B1_Zwei-Haeuser-zwei-Mitten_acryl_v1_2.png",
+   "raw": "uploads/TIB_Pikto_B1_Zwei-Haeuser-zwei-Mitten_acryl_v1_2.png",
+   "url": "uploads/TIB_Pikto_B1_Zwei-Haeuser-zwei-Mitten_acryl_v1_2.png",
+   "x": 23615,
+   "y": 980,
+   "w": 450,
+   "moved": true,
+   "upload": true,
+   "ar": 1.5,
+   "thumb": "uploads/thumbs/TIB_Pikto_B1_Zwei-Haeuser-zwei-Mitten_acryl_v1_2.png.webp",
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
