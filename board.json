@@ -43379,6 +43379,25 @@
    "thumb": "uploads/thumbs/TIB_Pikto_C2a_Vorher-Nachher_papier_v1.png.webp",
    "hp": true,
    "section": "Hängeplan"
+  },
+  {
+   "id": "uploads/TIB_Pikto_B4_Zwei-Fronten-ein-Hof_base_v2.png",
+   "kind": "image",
+   "title": "TIB Pikto B4 Zwei-Fronten-ein-Hof base v2",
+   "ext": "png",
+   "size": 262436,
+   "dl": "uploads/TIB_Pikto_B4_Zwei-Fronten-ein-Hof_base_v2.png",
+   "raw": "uploads/TIB_Pikto_B4_Zwei-Fronten-ein-Hof_base_v2.png",
+   "url": "uploads/TIB_Pikto_B4_Zwei-Fronten-ein-Hof_base_v2.png",
+   "x": 23968,
+   "y": 1330,
+   "w": 450,
+   "moved": true,
+   "upload": true,
+   "ar": 1.5,
+   "thumb": "uploads/thumbs/TIB_Pikto_B4_Zwei-Fronten-ein-Hof_base_v2.png.webp",
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
