@@ -204,21 +204,21 @@
    "id": "label:Upload · Luca",
    "text": "Upload · Luca",
    "x": 0,
-   "y": -37320,
+   "y": -28150,
    "inbox": true
   },
   {
    "id": "label:Upload · Andis",
    "text": "Upload · Andis",
    "x": 9200,
-   "y": -37320,
+   "y": -28150,
    "inbox": true
   },
   {
    "id": "label:Changelog",
    "text": "Changelog",
    "x": 5600,
-   "y": -37320,
+   "y": -28150,
    "inbox": true
   }
  ],
@@ -41403,7 +41403,7 @@
    "section": "Upload · Luca",
    "msg": "3D-Modell v104 (Rhino 8), aktueller Stand mit der Gegenseite Wilhelm-Busch-Straße (Fahrbahn, Gehweg, Parkstreifen Granit, Bordstein, Backsteinmauer, Zaun, Ausstattung) und Haltestelle Schneiderberg/W.-Busch-Museum; dazu Sitzring/Sitzmauer auf Pflaster eingebunden (v102), Betonstufe Innenhof geschlossen (v103), Hofbänke 0,63 tief bündig mit der Innenecke (v104), Datei gepurgt",
    "x": 0,
-   "y": -37070,
+   "y": -27900,
    "w": 1200
   },
   {
@@ -41420,7 +41420,7 @@
    "section": "Upload · Luca",
    "msg": "3D-Modell v104 (Rhino 8), aktueller Stand mit der Gegenseite Wilhelm-Busch-Straße (Fahrbahn, Gehweg, Parkstreifen Granit, Bordstein, Backsteinmauer, Zaun, Ausstattung) und Haltestelle Schneiderberg/W.-Busch-Museum; dazu Sitzring/Sitzmauer auf Pflaster eingebunden (v102), Betonstufe Innenhof geschlossen (v103), Hofbänke 0,63 tief bündig mit der Innenecke (v104), Datei gepurgt",
    "x": 1260,
-   "y": -37070,
+   "y": -27900,
    "w": 1200
   },
   {
@@ -41439,7 +41439,7 @@
    "ar": 0.7782,
    "msg": "EG Bodenbeläge v4: neue Bäume aus Umgebungsplan, Bordstein hinter Sitzmauer entfernt, Weg 3,5 m parallel, Pflaster links + Ecke getauscht, Schraffur heller, Achsknöpfe weiß hinterlegt",
    "x": 2520,
-   "y": -37070,
+   "y": -27900,
    "w": 934
   },
   {
@@ -41456,7 +41456,7 @@
    "section": "Upload · Luca",
    "msg": "EG Bodenbeläge v4: neue Bäume aus Umgebungsplan, Bordstein hinter Sitzmauer entfernt, Weg 3,5 m parallel, Pflaster links + Ecke getauscht, Schraffur heller, Achsknöpfe weiß hinterlegt",
    "x": 3514,
-   "y": -37070,
+   "y": -27900,
    "w": 1200
   },
   {
@@ -41475,7 +41475,7 @@
    "ar": 0.7782,
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 0,
-   "y": -35760,
+   "y": -26590,
    "w": 934
   },
   {
@@ -41494,7 +41494,7 @@
    "ar": 0.7782,
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 994,
-   "y": -35760,
+   "y": -26590,
    "w": 934
   },
   {
@@ -41513,7 +41513,7 @@
    "ar": 0.7778,
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 1988,
-   "y": -35760,
+   "y": -26590,
    "w": 933
   },
   {
@@ -41530,7 +41530,7 @@
    "section": "Upload · Luca",
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 2981,
-   "y": -35760,
+   "y": -26590,
    "w": 1200
   },
   {
@@ -41549,7 +41549,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 0,
-   "y": -34450,
+   "y": -25280,
    "w": 2134
   },
   {
@@ -41568,7 +41568,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 2194,
-   "y": -34450,
+   "y": -25280,
    "w": 2134
   },
   {
@@ -41587,7 +41587,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 0,
-   "y": -33140,
+   "y": -23970,
    "w": 2134
   },
   {
@@ -41606,7 +41606,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 2194,
-   "y": -33140,
+   "y": -23970,
    "w": 2134
   },
   {
@@ -41625,7 +41625,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 0,
-   "y": -31830,
+   "y": -22660,
    "w": 2134
   },
   {
@@ -41644,7 +41644,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 2194,
-   "y": -31830,
+   "y": -22660,
    "w": 2134
   },
   {
@@ -41661,7 +41661,7 @@
    "section": "Upload · Luca",
    "msg": "EG Rot-Schwarz möbliert v10 als DXF (M 1:200, Master v90): Bäume als Kreise, Bänke im Innenhof symmetrisch; nur dieser Plan, keine überlagerten Layer",
    "x": 0,
-   "y": -30520,
+   "y": -21350,
    "w": 1200
   },
   {
@@ -41678,7 +41678,7 @@
    "section": "Upload · Luca",
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 1260,
-   "y": -30520,
+   "y": -21350,
    "w": 1200
   },
   {
@@ -41697,7 +41697,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 2520,
-   "y": -30520,
+   "y": -21350,
    "w": 2134
   },
   {
@@ -41716,7 +41716,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 0,
-   "y": -29210,
+   "y": -20040,
    "w": 2134
   },
   {
@@ -41735,7 +41735,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 2194,
-   "y": -29210,
+   "y": -20040,
    "w": 2134
   },
   {
@@ -41754,7 +41754,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 0,
-   "y": -27900,
+   "y": -18730,
    "w": 2134
   },
   {
@@ -41773,7 +41773,7 @@
    "ar": 1.0,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 2194,
-   "y": -27900,
+   "y": -18730,
    "w": 1200
   },
   {
@@ -41790,7 +41790,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 3454,
-   "y": -27900,
+   "y": -18730,
    "w": 1200
   },
   {
@@ -41807,7 +41807,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 0,
-   "y": -26590,
+   "y": -17420,
    "w": 1200
   },
   {
@@ -41824,7 +41824,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 1260,
-   "y": -26590,
+   "y": -17420,
    "w": 1200
   },
   {
@@ -41841,7 +41841,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 2520,
-   "y": -26590,
+   "y": -17420,
    "w": 1200
   },
   {
@@ -41860,7 +41860,7 @@
    "ar": 0.7782,
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 3780,
-   "y": -26590,
+   "y": -17420,
    "w": 934
   },
   {
@@ -41879,7 +41879,7 @@
    "ar": 0.7064,
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 0,
-   "y": -25280,
+   "y": -16110,
    "w": 848
   },
   {
@@ -41896,7 +41896,7 @@
    "section": "Upload · Luca",
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 908,
-   "y": -25280,
+   "y": -16110,
    "w": 1200
   },
   {
@@ -41913,7 +41913,7 @@
    "section": "Upload · Luca",
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 2168,
-   "y": -25280,
+   "y": -16110,
    "w": 1200
   },
   {
@@ -41932,7 +41932,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 3428,
-   "y": -25280,
+   "y": -16110,
    "w": 848
   },
   {
@@ -41951,7 +41951,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 4336,
-   "y": -25280,
+   "y": -16110,
    "w": 848
   },
   {
@@ -41970,7 +41970,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 0,
-   "y": -23970,
+   "y": -14800,
    "w": 848
   },
   {
@@ -41989,7 +41989,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 908,
-   "y": -23970,
+   "y": -14800,
    "w": 848
   },
   {
@@ -42008,7 +42008,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 1816,
-   "y": -23970,
+   "y": -14800,
    "w": 848
   },
   {
@@ -42027,7 +42027,7 @@
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
    "x": 2724,
-   "y": -23970,
+   "y": -14800,
    "w": 934
   },
   {
@@ -42046,7 +42046,7 @@
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
    "x": 3718,
-   "y": -23970,
+   "y": -14800,
    "w": 934
   },
   {
@@ -42065,7 +42065,7 @@
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
    "x": 0,
-   "y": -22660,
+   "y": -13490,
    "w": 934
   },
   {
@@ -42084,7 +42084,7 @@
    "ar": 1.4986,
    "msg": "Lageplan Dachaufsicht M 1:500 v1: Innenhof mit Bauminsel, Pflaster auf der ganzen Fläche, Rasen nach Punktschraffur, Westpark mit Sitzring und 5 neuen Bäumen",
    "x": 994,
-   "y": -22660,
+   "y": -13490,
    "w": 1798
   },
   {
@@ -42103,7 +42103,7 @@
    "ar": 0.7064,
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
    "x": 2852,
-   "y": -22660,
+   "y": -13490,
    "w": 848
   },
   {
@@ -42617,7 +42617,7 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "x": 3760,
-   "y": -22660,
+   "y": -13490,
    "w": 1200
   },
   {
@@ -42636,7 +42636,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 9200,
-   "y": -37070,
+   "y": -27900,
    "w": 1699
   },
   {
@@ -42655,7 +42655,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 10959,
-   "y": -37070,
+   "y": -27900,
    "w": 1699
   },
   {
@@ -42674,7 +42674,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 9200,
-   "y": -35760,
+   "y": -26590,
    "w": 1699
   },
   {
@@ -42693,7 +42693,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 10959,
-   "y": -35760,
+   "y": -26590,
    "w": 1699
   },
   {
@@ -42712,7 +42712,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 9200,
-   "y": -34450,
+   "y": -25280,
    "w": 1699
   },
   {
@@ -42731,7 +42731,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 10959,
-   "y": -34450,
+   "y": -25280,
    "w": 1699
   },
   {
@@ -42750,7 +42750,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 9200,
-   "y": -33140,
+   "y": -23970,
    "w": 1699
   },
   {
@@ -42769,7 +42769,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 10959,
-   "y": -33140,
+   "y": -23970,
    "w": 1699
   },
   {
@@ -42788,7 +42788,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 9200,
-   "y": -31830,
+   "y": -22660,
    "w": 1699
   },
   {
@@ -42807,7 +42807,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 10959,
-   "y": -31830,
+   "y": -22660,
    "w": 1699
   },
   {
@@ -42826,7 +42826,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 9200,
-   "y": -30520,
+   "y": -21350,
    "w": 1699
   },
   {
@@ -42845,7 +42845,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 10959,
-   "y": -30520,
+   "y": -21350,
    "w": 1699
   },
   {
@@ -42864,7 +42864,7 @@
    "ar": 0.7064,
    "msg": "Fassadenschnitt M 1:50 v17 mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas wirft keinen Schatten; zusätzlich zur Fassung ohne Schatten",
    "x": 12718,
-   "y": -30520,
+   "y": -21350,
    "w": 848
   },
   {
@@ -42883,7 +42883,7 @@
    "ar": 0.7064,
    "msg": "Fassadenschnitt M 1:50 v17 mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas wirft keinen Schatten; zusätzlich zur Fassung ohne Schatten",
    "x": 9200,
-   "y": -29210,
+   "y": -20040,
    "w": 848
   },
   {
@@ -42900,7 +42900,7 @@
    "section": "Upload · Andis",
    "msg": "3D-Modell v109 (Rhino 9): Glasvorhang Süd oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens +4,135 / +9,725, Druckmuster mitgeführt (v109); dazu seit v101: Gebäudefuge mit Doppelpfosten, Vorhang-Stoß und Raster Anbau, Konsolen und Glasdicke, Dämmung Magazin, Aufstockung Boden/Dach, Heizbank 1.OG; Ersetztes auf 06_Ersetzt",
    "x": 10108,
-   "y": -29210,
+   "y": -20040,
    "w": 1200
   },
   {
@@ -42917,365 +42917,61 @@
    "section": "Upload · Andis",
    "msg": "3D-Modell v109 (Rhino 9): Glasvorhang Süd oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens +4,135 / +9,725, Druckmuster mitgeführt (v109); dazu seit v101: Gebäudefuge mit Doppelpfosten, Vorhang-Stoß und Raster Anbau, Konsolen und Glasdicke, Dämmung Magazin, Aufstockung Boden/Dach, Heizbank 1.OG; Ersetztes auf 06_Ersetzt",
    "x": 11368,
-   "y": -29210,
+   "y": -20040,
    "w": 1200
   },
   {
-   "id": "up:Andis/2026-12-02_1641/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v61.pdf",
+   "id": "up:Andis/2026-12-01_1241/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v14.pdf",
    "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte M1-200 RotSchwarz v61",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v14",
    "ext": "pdf",
-   "size": 252461,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/e899f70c1d26494bbb72/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e899f70c1d26494bbb72/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e899f70c1d26494bbb72/",
+   "size": 2037647,
+   "date": "01.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/3ba5737deb2643b5a7c1/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ba5737deb2643b5a7c1/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ba5737deb2643b5a7c1/",
    "inbox": "andis",
    "section": "Upload · Andis",
-   "thumb": "thumbs/up/608ec41585176e88.webp",
-   "ar": 1.4157,
-   "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
+   "thumb": "thumbs/up/4bd4895e4baf004e.webp",
+   "ar": 0.7064,
+   "msg": "Fassadenschnitt M 1:50 v14 (A1 hoch): Südfassade an der Naht Bestand/Anbau – Schnitt Bestand X 49,65, Ansicht Süd, Schnitt Anbau X 55,30, Horizontalschnitt 1.OG, Lupe Fuge 1:10, Legende; RotSchwarz + SW + DXF",
    "x": 12628,
-   "y": -29210,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1641/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v61s.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte M1-200 RotSchwarz v61s",
-   "ext": "pdf",
-   "size": 252461,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/13733170e54f490c9631/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/13733170e54f490c9631/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/13733170e54f490c9631/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/5447597252c59440.webp",
-   "ar": 1.4157,
-   "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 9200,
-   "y": -27900,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1641/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v61.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte schematisch M1-200 RotSchwarz v61",
-   "ext": "pdf",
-   "size": 49778,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/0a463e88b09e48da9935/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0a463e88b09e48da9935/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0a463e88b09e48da9935/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/c1f374e2eadecb7b.webp",
-   "ar": 1.4157,
-   "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 10959,
-   "y": -27900,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1641/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v61s.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte schematisch M1-200 RotSchwarz v61s",
-   "ext": "pdf",
-   "size": 49778,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/2e2a8a2818c74a1ba8ab/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2e2a8a2818c74a1ba8ab/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2e2a8a2818c74a1ba8ab/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/43951026a9c13518.webp",
-   "ar": 1.4157,
-   "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 9200,
-   "y": -26590,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1641/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v61.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v61",
-   "ext": "pdf",
-   "size": 166914,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/3c2b494d5c2e437faff2/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3c2b494d5c2e437faff2/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3c2b494d5c2e437faff2/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/ad76f25121f9cd81.webp",
-   "ar": 1.4157,
-   "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 10959,
-   "y": -26590,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1641/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v61s.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v61s",
-   "ext": "pdf",
-   "size": 248480,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/266ea0f26367411288ec/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/266ea0f26367411288ec/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/266ea0f26367411288ec/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/32d2848556a6dcfe.webp",
-   "ar": 1.4157,
-   "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 9200,
-   "y": -25280,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1641/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_RotSchwarz_v61b.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt-Ost Zweitafel M1-200 Umgebung RotSchwarz v61b",
-   "ext": "pdf",
-   "size": 806839,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/bbab049212a54dea8b47/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bbab049212a54dea8b47/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bbab049212a54dea8b47/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/146f7739f2387a88.webp",
-   "ar": 1.4157,
-   "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 10959,
-   "y": -25280,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1641/TIB_Schnitt_West+Mitte_M1-200_Umgebung_RotSchwarz_v61b.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte M1-200 Umgebung RotSchwarz v61b",
-   "ext": "pdf",
-   "size": 2887107,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/eb65c54e0555447c838d/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/eb65c54e0555447c838d/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/eb65c54e0555447c838d/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/b7059b1c149bf879.webp",
-   "ar": 1.4157,
-   "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 9200,
-   "y": -23970,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1641/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_RotSchwarz_v61sb.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt-Ost Zweitafel M1-200 Umgebung RotSchwarz v61sb",
-   "ext": "pdf",
-   "size": 888166,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/6c90813478354c1e8ad4/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6c90813478354c1e8ad4/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6c90813478354c1e8ad4/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/9aac1c9d4ee3e1b5.webp",
-   "ar": 1.4157,
-   "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 10959,
-   "y": -23970,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1641/TIB_Schnitt_West+Mitte_M1-200_Umgebung_RotSchwarz_v61sb.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte M1-200 Umgebung RotSchwarz v61sb",
-   "ext": "pdf",
-   "size": 2887107,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/11c948eacfe841f68af0/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/11c948eacfe841f68af0/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/11c948eacfe841f68af0/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/b050a2d44eb03ced.webp",
-   "ar": 1.4157,
-   "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 9200,
-   "y": -22660,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1640-2/TIB_Ansichten_M1-200_Baeume-transparent_v35.pdf",
-   "kind": "pdf",
-   "title": "TIB Ansichten M1-200 Baeume-transparent v35",
-   "ext": "pdf",
-   "size": 4223522,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/7acc93184c924f74b78e/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7acc93184c924f74b78e/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7acc93184c924f74b78e/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/770223f5b89ca19d.webp",
-   "ar": 1.4157,
-   "msg": "Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108",
-   "x": 10959,
-   "y": -22660,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1640-2/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35.pdf",
-   "kind": "pdf",
-   "title": "TIB Ansichten M1-200 Baeume-transparent RotSchwarz v35",
-   "ext": "pdf",
-   "size": 4225770,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/c80e2b94141f4e378af0/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c80e2b94141f4e378af0/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c80e2b94141f4e378af0/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/f03a709a976c0e2d.webp",
-   "ar": 1.4157,
-   "msg": "Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108",
-   "x": 9200,
-   "y": -21350,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1640-2/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_2_Brekzie.pdf",
-   "kind": "pdf",
-   "title": "TIB Ansichten M1-200 Baeume-transparent RotSchwarz v35 2 Brekzie",
-   "ext": "pdf",
-   "size": 8401184,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/6599b86279224476b09d/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6599b86279224476b09d/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6599b86279224476b09d/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/e085ea9f7f428e10.webp",
-   "ar": 1.4157,
-   "msg": "Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108",
-   "x": 10959,
-   "y": -21350,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1640-2/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_2_Fassadencollage.pdf",
-   "kind": "pdf",
-   "title": "TIB Ansichten M1-200 Baeume-transparent RotSchwarz v35 2 Fassadencollage",
-   "ext": "pdf",
-   "size": 9985872,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/d75e5fa017a14e7ab592/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d75e5fa017a14e7ab592/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d75e5fa017a14e7ab592/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/70d8e7de0f644cd3.webp",
-   "ar": 1.4157,
-   "msg": "Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108",
-   "x": 9200,
    "y": -20040,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1640-2/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_2_Marmorierung.pdf",
-   "kind": "pdf",
-   "title": "TIB Ansichten M1-200 Baeume-transparent RotSchwarz v35 2 Marmorierung",
-   "ext": "pdf",
-   "size": 9985868,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/ea206187d34948129f15/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ea206187d34948129f15/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ea206187d34948129f15/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/811c6c669e8e006d.webp",
-   "ar": 1.4157,
-   "msg": "Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108",
-   "x": 10959,
-   "y": -20040,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1640-2/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_2_Marmormuster.pdf",
-   "kind": "pdf",
-   "title": "TIB Ansichten M1-200 Baeume-transparent RotSchwarz v35 2 Marmormuster",
-   "ext": "pdf",
-   "size": 9985873,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/b11dd2f9dc2043bb95c7/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b11dd2f9dc2043bb95c7/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b11dd2f9dc2043bb95c7/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/133553efa3328a8e.webp",
-   "ar": 1.4157,
-   "msg": "Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108",
-   "x": 9200,
-   "y": -18730,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1640/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v17.pdf",
-   "kind": "pdf",
-   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v17",
-   "ext": "pdf",
-   "size": 2103005,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/f691b8bf337345ec9555/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f691b8bf337345ec9555/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f691b8bf337345ec9555/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/fb195ecd9ed55322.webp",
-   "ar": 0.7064,
-   "msg": "Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF",
-   "x": 10959,
-   "y": -18730,
    "w": 848
   },
   {
-   "id": "up:Andis/2026-12-02_1640/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v17.pdf",
+   "id": "up:Andis/2026-12-01_1241/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v14.pdf",
    "kind": "pdf",
-   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v17",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v14",
    "ext": "pdf",
-   "size": 2099537,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/5594be64df65435a9dff/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5594be64df65435a9dff/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5594be64df65435a9dff/",
+   "size": 2034166,
+   "date": "01.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/4fd49d9c14874771b626/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4fd49d9c14874771b626/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4fd49d9c14874771b626/",
    "inbox": "andis",
    "section": "Upload · Andis",
-   "thumb": "thumbs/up/a054cc76cd21aa4f.webp",
+   "thumb": "thumbs/up/8cef3a9398642003.webp",
    "ar": 0.7064,
-   "msg": "Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF",
-   "x": 11867,
-   "y": -18730,
+   "msg": "Fassadenschnitt M 1:50 v14 (A1 hoch): Südfassade an der Naht Bestand/Anbau – Schnitt Bestand X 49,65, Ansicht Süd, Schnitt Anbau X 55,30, Horizontalschnitt 1.OG, Lupe Fuge 1:10, Legende; RotSchwarz + SW + DXF",
+   "x": 13536,
+   "y": -20040,
    "w": 848
   },
   {
-   "id": "up:Andis/2026-12-02_1640/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v17.dxf",
+   "id": "up:Andis/2026-12-01_1241/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v14.dxf",
    "kind": "file",
-   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht v17",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht v14",
    "ext": "dxf",
-   "size": 8802734,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/6856afe700d14a6990e7/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6856afe700d14a6990e7/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6856afe700d14a6990e7/",
+   "size": 8418109,
+   "date": "01.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/d0e19910ab7e480d891a/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d0e19910ab7e480d891a/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d0e19910ab7e480d891a/",
    "inbox": "andis",
    "section": "Upload · Andis",
-   "msg": "Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF",
-   "x": 12775,
+   "msg": "Fassadenschnitt M 1:50 v14 (A1 hoch): Südfassade an der Naht Bestand/Anbau – Schnitt Bestand X 49,65, Ansicht Süd, Schnitt Anbau X 55,30, Horizontalschnitt 1.OG, Lupe Fuge 1:10, Legende; RotSchwarz + SW + DXF",
+   "x": 9200,
    "y": -18730,
    "w": 1200
   },
@@ -43292,8 +42988,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 9200,
-   "y": -17420,
+   "x": 10460,
+   "y": -18730,
    "w": 1200
   },
   {
@@ -43309,9 +43005,28 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 10460,
-   "y": -17420,
+   "x": 11720,
+   "y": -18730,
    "w": 1200
+  },
+  {
+   "id": "up:Andis/2026-11-30_1435/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v34.pdf",
+   "kind": "pdf",
+   "title": "TIB Ansichten M1-200 Baeume-transparent RotSchwarz v34",
+   "ext": "pdf",
+   "size": 4243328,
+   "date": "30.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/ac80e3bc34904c1c914a/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ac80e3bc34904c1c914a/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ac80e3bc34904c1c914a/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/aab38df6b2fe4296.webp",
+   "ar": 1.4157,
+   "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
+   "x": 9200,
+   "y": -17420,
+   "w": 1699
   },
   {
    "id": "up:Andis/2026-11-30_1435/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v34_Brekzie.pdf",
@@ -43328,7 +43043,7 @@
    "thumb": "thumbs/up/bd2bc04339a2f54c.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 11720,
+   "x": 10959,
    "y": -17420,
    "w": 1699
   },
@@ -43390,6 +43105,25 @@
    "w": 1699
   },
   {
+   "id": "up:Andis/2026-11-30_1435/TIB_Ansichten_M1-200_Baeume-transparent_v34.pdf",
+   "kind": "pdf",
+   "title": "TIB Ansichten M1-200 Baeume-transparent v34",
+   "ext": "pdf",
+   "size": 4240915,
+   "date": "30.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/41dd6244e2444c5891df/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/41dd6244e2444c5891df/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/41dd6244e2444c5891df/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/e41c6b89ca51683a.webp",
+   "ar": 1.4157,
+   "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
+   "x": 10959,
+   "y": -14800,
+   "w": 1699
+  },
+  {
    "id": "up:Andis/2026-11-30_1433/TIB_Schnitt-Ost_Zweitafel_M1-200_Archicad_v59.dxf",
    "kind": "file",
    "title": "TIB Schnitt-Ost Zweitafel M1-200 Archicad v59",
@@ -43402,7 +43136,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12718,
    "y": -14800,
    "w": 1200
   },
@@ -43419,8 +43153,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -14800,
+   "x": 9200,
+   "y": -13490,
    "w": 1200
   },
   {
@@ -43438,7 +43172,7 @@
    "thumb": "thumbs/up/fefd2e5b7f3ec5d1.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10460,
    "y": -13490,
    "w": 1699
   },
@@ -43455,7 +43189,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12219,
    "y": -13490,
    "w": 1200
   },
@@ -43474,8 +43208,8 @@
    "thumb": "thumbs/up/5376b8795200347c.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -13490,
+   "x": 9200,
+   "y": -12180,
    "w": 1699
   },
   {
@@ -43491,9 +43225,28 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -12180,
    "w": 1200
+  },
+  {
+   "id": "up:Andis/2026-11-30_1433/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v59.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v59",
+   "ext": "pdf",
+   "size": 171797,
+   "date": "30.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/23cc927795ab41c78e5c/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/23cc927795ab41c78e5c/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/23cc927795ab41c78e5c/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/b5410c8157aef8ef.webp",
+   "ar": 1.4157,
+   "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
+   "x": 12219,
+   "y": -12180,
+   "w": 1699
   },
   {
    "id": "up:Andis/2026-11-30_1433/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_Archicad_v59b.dxf",
@@ -43508,8 +43261,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10460,
-   "y": -12180,
+   "x": 9200,
+   "y": -10870,
    "w": 1200
   },
   {
@@ -43525,8 +43278,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 11720,
-   "y": -12180,
+   "x": 10460,
+   "y": -10870,
    "w": 1200
   },
   {
@@ -43544,7 +43297,7 @@
    "thumb": "thumbs/up/dd0174b99d23ccb1.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 11720,
    "y": -10870,
    "w": 1699
   },
@@ -43563,8 +43316,8 @@
    "thumb": "thumbs/up/1fff98d95bce21b6.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
-   "y": -10870,
+   "x": 9200,
+   "y": -9560,
    "w": 1699
   },
   {
@@ -43582,7 +43335,7 @@
    "thumb": "thumbs/up/45f4dc94c3b2d265.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -9560,
    "w": 1699
   },
@@ -43599,7 +43352,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12718,
    "y": -9560,
    "w": 1200
   },
@@ -43616,8 +43369,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -9560,
+   "x": 9200,
+   "y": -8250,
    "w": 1200
   },
   {
@@ -43635,7 +43388,7 @@
    "thumb": "thumbs/up/5d6bb30a14f19a34.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10460,
    "y": -8250,
    "w": 1699
   },
@@ -43652,7 +43405,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12219,
    "y": -8250,
    "w": 1200
   },
@@ -43671,8 +43424,8 @@
    "thumb": "thumbs/up/74eabb7b75b681ff.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -8250,
+   "x": 9200,
+   "y": -6940,
    "w": 1699
   },
   {
@@ -43688,9 +43441,28 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -6940,
    "w": 1200
+  },
+  {
+   "id": "up:Andis/2026-11-30_1433/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v59.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt West+Mitte M1-200 RotSchwarz v59",
+   "ext": "pdf",
+   "size": 251912,
+   "date": "30.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/d3c8050210de4900acdf/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d3c8050210de4900acdf/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d3c8050210de4900acdf/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/b94879d1f05ed6c8.webp",
+   "ar": 1.4157,
+   "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
+   "x": 12219,
+   "y": -6940,
+   "w": 1699
   },
   {
    "id": "up:Andis/2026-11-30_1433/TIB_Schnitt_West+Mitte_M1-200_Umgebung_Archicad_v59b.dxf",
@@ -43705,8 +43477,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10460,
-   "y": -6940,
+   "x": 9200,
+   "y": -5630,
    "w": 1200
   },
   {
@@ -43722,8 +43494,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 11720,
-   "y": -6940,
+   "x": 10460,
+   "y": -5630,
    "w": 1200
   },
   {
@@ -43741,7 +43513,7 @@
    "thumb": "thumbs/up/07978c5d5bcd7694.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 11720,
    "y": -5630,
    "w": 1699
   },
@@ -43760,8 +43532,8 @@
    "thumb": "thumbs/up/8950e0ca88198d38.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
-   "y": -5630,
+   "x": 9200,
+   "y": -4320,
    "w": 1699
   },
   {
@@ -43779,7 +43551,7 @@
    "thumb": "thumbs/up/95bc0efbb709b2cd.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -4320,
    "w": 1699
   },
@@ -43796,7 +43568,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12718,
    "y": -4320,
    "w": 1200
   },
@@ -43813,8 +43585,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -4320,
+   "x": 9200,
+   "y": -3010,
    "w": 1200
   },
   {
@@ -43832,7 +43604,7 @@
    "thumb": "thumbs/up/26236b2cf052e8c9.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10460,
    "y": -3010,
    "w": 1699
   },
@@ -43849,9 +43621,28 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12219,
    "y": -3010,
    "w": 1200
+  },
+  {
+   "id": "up:Andis/2026-11-30_1433/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v59.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt West+Mitte schematisch M1-200 RotSchwarz v59",
+   "ext": "pdf",
+   "size": 48241,
+   "date": "30.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/b471c58e28294fa4bb5d/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b471c58e28294fa4bb5d/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b471c58e28294fa4bb5d/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/ba32850c544fe83f.webp",
+   "ar": 1.4157,
+   "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
+   "x": 9200,
+   "y": -1700,
+   "w": 1699
   },
   {
    "id": "up:Andis/2026-11-30_1433/TIB_Schnitt_West+Mitte_schematisch_M1-200_v59.pdf",
@@ -43868,8 +43659,8 @@
    "thumb": "thumbs/up/01d0a10e77373b22.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -3010,
+   "x": 10959,
+   "y": -1700,
    "w": 1699
   },
   {
@@ -43976,132 +43767,6 @@
      "msg": "3D-Modell v109 (Rhino 9): Glasvorhang Süd oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens +4,135 / +9,725, Druckmuster mitgeführt (v109); dazu seit v101: Gebäudefuge mit Doppelpfosten, Vorhang-Stoß und Raster Anbau, Konsolen und Glasdicke, Dämmung Magazin, Aufstockung Boden/Dach, Heizbank 1.OG; Ersetztes auf 06_Ersetzt"
     },
     {
-     "id": "up:Andis/2026-12-01_1241/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v14.pdf",
-     "kind": "pdf",
-     "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v14",
-     "ext": "pdf",
-     "size": 2037647,
-     "date": "01.12.2026",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/3ba5737deb2643b5a7c1/?dl=1",
-     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ba5737deb2643b5a7c1/",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ba5737deb2643b5a7c1/",
-     "inbox": "andis",
-     "section": "Upload · Andis",
-     "thumb": "thumbs/up/4bd4895e4baf004e.webp",
-     "ar": 0.7064,
-     "msg": "Fassadenschnitt M 1:50 v14 (A1 hoch): Südfassade an der Naht Bestand/Anbau – Schnitt Bestand X 49,65, Ansicht Süd, Schnitt Anbau X 55,30, Horizontalschnitt 1.OG, Lupe Fuge 1:10, Legende; RotSchwarz + SW + DXF"
-    },
-    {
-     "id": "up:Andis/2026-12-01_1241/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v14.pdf",
-     "kind": "pdf",
-     "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v14",
-     "ext": "pdf",
-     "size": 2034166,
-     "date": "01.12.2026",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/4fd49d9c14874771b626/?dl=1",
-     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4fd49d9c14874771b626/",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4fd49d9c14874771b626/",
-     "inbox": "andis",
-     "section": "Upload · Andis",
-     "thumb": "thumbs/up/8cef3a9398642003.webp",
-     "ar": 0.7064,
-     "msg": "Fassadenschnitt M 1:50 v14 (A1 hoch): Südfassade an der Naht Bestand/Anbau – Schnitt Bestand X 49,65, Ansicht Süd, Schnitt Anbau X 55,30, Horizontalschnitt 1.OG, Lupe Fuge 1:10, Legende; RotSchwarz + SW + DXF"
-    },
-    {
-     "id": "up:Andis/2026-12-01_1241/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v14.dxf",
-     "kind": "file",
-     "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht v14",
-     "ext": "dxf",
-     "size": 8418109,
-     "date": "01.12.2026",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/d0e19910ab7e480d891a/?dl=1",
-     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d0e19910ab7e480d891a/",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d0e19910ab7e480d891a/",
-     "inbox": "andis",
-     "section": "Upload · Andis",
-     "msg": "Fassadenschnitt M 1:50 v14 (A1 hoch): Südfassade an der Naht Bestand/Anbau – Schnitt Bestand X 49,65, Ansicht Süd, Schnitt Anbau X 55,30, Horizontalschnitt 1.OG, Lupe Fuge 1:10, Legende; RotSchwarz + SW + DXF"
-    },
-    {
-     "id": "up:Andis/2026-11-30_1435/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v34.pdf",
-     "kind": "pdf",
-     "title": "TIB Ansichten M1-200 Baeume-transparent RotSchwarz v34",
-     "ext": "pdf",
-     "size": 4243328,
-     "date": "30.11.2026",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/ac80e3bc34904c1c914a/?dl=1",
-     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ac80e3bc34904c1c914a/",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ac80e3bc34904c1c914a/",
-     "inbox": "andis",
-     "section": "Upload · Andis",
-     "thumb": "thumbs/up/aab38df6b2fe4296.webp",
-     "ar": 1.4157,
-     "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs"
-    },
-    {
-     "id": "up:Andis/2026-11-30_1435/TIB_Ansichten_M1-200_Baeume-transparent_v34.pdf",
-     "kind": "pdf",
-     "title": "TIB Ansichten M1-200 Baeume-transparent v34",
-     "ext": "pdf",
-     "size": 4240915,
-     "date": "30.11.2026",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/41dd6244e2444c5891df/?dl=1",
-     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/41dd6244e2444c5891df/",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/41dd6244e2444c5891df/",
-     "inbox": "andis",
-     "section": "Upload · Andis",
-     "thumb": "thumbs/up/e41c6b89ca51683a.webp",
-     "ar": 1.4157,
-     "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs"
-    },
-    {
-     "id": "up:Andis/2026-11-30_1433/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v59.pdf",
-     "kind": "pdf",
-     "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v59",
-     "ext": "pdf",
-     "size": 171797,
-     "date": "30.11.2026",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/23cc927795ab41c78e5c/?dl=1",
-     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/23cc927795ab41c78e5c/",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/23cc927795ab41c78e5c/",
-     "inbox": "andis",
-     "section": "Upload · Andis",
-     "thumb": "thumbs/up/b5410c8157aef8ef.webp",
-     "ar": 1.4157,
-     "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs"
-    },
-    {
-     "id": "up:Andis/2026-11-30_1433/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v59.pdf",
-     "kind": "pdf",
-     "title": "TIB Schnitt West+Mitte M1-200 RotSchwarz v59",
-     "ext": "pdf",
-     "size": 251912,
-     "date": "30.11.2026",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/d3c8050210de4900acdf/?dl=1",
-     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d3c8050210de4900acdf/",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d3c8050210de4900acdf/",
-     "inbox": "andis",
-     "section": "Upload · Andis",
-     "thumb": "thumbs/up/b94879d1f05ed6c8.webp",
-     "ar": 1.4157,
-     "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs"
-    },
-    {
-     "id": "up:Andis/2026-11-30_1433/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v59.pdf",
-     "kind": "pdf",
-     "title": "TIB Schnitt West+Mitte schematisch M1-200 RotSchwarz v59",
-     "ext": "pdf",
-     "size": 48241,
-     "date": "30.11.2026",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/b471c58e28294fa4bb5d/?dl=1",
-     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b471c58e28294fa4bb5d/",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b471c58e28294fa4bb5d/",
-     "inbox": "andis",
-     "section": "Upload · Andis",
-     "thumb": "thumbs/up/ba32850c544fe83f.webp",
-     "ar": 1.4157,
-     "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs"
-    },
-    {
      "id": "up:Andis/2026-11-30_1428/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v101.3dm",
      "kind": "file",
      "title": "TIB Entwurf Detailmodell Anbau-Aufstockung-Fassade-v40 v101",
@@ -44160,7 +43825,7 @@
    ],
    "inbox": "andis",
    "section": "Upload · Andis",
-   "x": 9200,
+   "x": 12718,
    "y": -1700,
    "w": 1200
   },
@@ -44172,11 +43837,11 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=259",
+   "url": "html/changelog.html?n=256",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
-   "y": -37070,
+   "y": -27900,
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
