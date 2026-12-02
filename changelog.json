@@ -1,6 +1,95 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-02T16:42:20+01:00",
+   "time": "2026-12-02T16:42:20+01:00",
+   "who": "andis",
+   "msg": "3D-Modell v109 (Rhino 9): Glasvorhang Süd oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens +4,135 / +9,725, Druckmuster mitgeführt (v109); dazu seit v101: Gebäudefuge mit Doppelpfosten, Vorhang-Stoß und Raster Anbau, Konsolen und Glasdicke, Dämmung Magazin, Aufstockung Boden/Dach, Heizbank 1.OG; Ersetztes auf 06_Ersetzt",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v109.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1642/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v109.3dm",
+     "size": 2870058282,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/45793bccb33e4954a7e5/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/45793bccb33e4954a7e5/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v102.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1642/Aenderungen_v102.md",
+     "size": 5504,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0ed9db52774c4c0d97ae/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0ed9db52774c4c0d97ae/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v103.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1642/Aenderungen_v103.md",
+     "size": 7278,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0c4d00fa1ff042efa5ca/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0c4d00fa1ff042efa5ca/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v104.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1642/Aenderungen_v104.md",
+     "size": 9207,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9b67dd47b59b40169908/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/9b67dd47b59b40169908/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v105.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1642/Aenderungen_v105.md",
+     "size": 8897,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2d6cf5428fe548e4a984/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/2d6cf5428fe548e4a984/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v106.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1642/Aenderungen_v106.md",
+     "size": 7896,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e1bbbaaad8944bbd8b28/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e1bbbaaad8944bbd8b28/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v107.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1642/Aenderungen_v107.md",
+     "size": 12329,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/08f06cf42cad462d8c71/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/08f06cf42cad462d8c71/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v108.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1642/Aenderungen_v108.md",
+     "size": 2287,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/77c53948a1d64b8dbf08/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/77c53948a1d64b8dbf08/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v109.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1642/Aenderungen_v109.md",
+     "size": 3581,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c25d2d5c630540fe9f4b/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/c25d2d5c630540fe9f4b/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-02T16:41:35+01:00",
    "time": "2026-12-02T16:41:35+01:00",
    "who": "andis",
