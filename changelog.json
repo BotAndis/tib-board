@@ -1,6 +1,63 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-02T18:36:36+01:00",
+   "time": "2026-12-02T18:36:36+01:00",
+   "who": "luca",
+   "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
+   "files": [
+    {
+     "name": "TIB_Fassadenschnitt_Ausschnitt3D_v1.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-02_1836/TIB_Fassadenschnitt_Ausschnitt3D_v1.3dm",
+     "size": 20158230,
+     "kind": "file",
+     "key": "tib_fassadenschnitt_ausschnitt3d.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2f571346c4e1482d8379/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/2f571346c4e1482d8379/?dl=1"
+    },
+    {
+     "name": "ausschnitt_v1.json",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-02_1836/ausschnitt_v1.json",
+     "size": 53502,
+     "kind": "file",
+     "key": "ausschnitt.json",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/275b33ffef7341d79549/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/275b33ffef7341d79549/?dl=1"
+    },
+    {
+     "name": "TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-02_1836/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.pdf",
+     "size": 179556,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_schnittaxo_m1-50.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/26862bae02d747f2a2f2/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/26862bae02d747f2a2f2/?dl=1",
+     "thumb": "thumbs/up/26a5f81b79676f7e.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v1.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-02_1836/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v1.pdf",
+     "size": 180203,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_schnittaxo_m1-50_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ba6e4808a05b416696a5/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/ba6e4808a05b416696a5/?dl=1",
+     "thumb": "thumbs/up/e461c8c9e1182137.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-02_1836/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.dxf",
+     "size": 1153881,
+     "kind": "file",
+     "key": "tib_fassadenschnitt_schnittaxo_m1-50.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/41c849ae6f3d477ead75/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/41c849ae6f3d477ead75/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-02T17:08:25+01:00",
    "time": "2026-12-02T17:08:25+01:00",
    "who": "andis",
