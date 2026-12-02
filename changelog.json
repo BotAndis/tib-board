@@ -1,6 +1,23 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-02T17:00:43+01:00",
+   "time": "2026-12-02T17:00:43+01:00",
+   "who": "andis",
+   "msg": "Paket für Schnittaxo + Detailmodell-Druck (Teil A/B): Plan, Start-Prompts, Rohauszug v9_blatt, Schichten (fslib, aufbauten), Knoten, Modellstand v109, Linienstil. Modell v109 und Fassadenschnitt v17 liegen schon oben.",
+   "files": [
+    {
+     "name": "TIB_Fassadenschnitt_Paket_Schnittaxo_v1.zip",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1700/TIB_Fassadenschnitt_Paket_Schnittaxo_v1.zip",
+     "size": 883087,
+     "kind": "file",
+     "key": "tib_fassadenschnitt_paket_schnittaxo.zip",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/943b8d2a2f13496eb0b5/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/943b8d2a2f13496eb0b5/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-02T16:51:38+01:00",
    "time": "2026-12-02T16:51:38+01:00",
    "who": "andis",
