@@ -1,6 +1,23 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-02T17:08:25+01:00",
+   "time": "2026-12-02T17:08:25+01:00",
+   "who": "andis",
+   "msg": "3D-Modell v109 als Rhino-8-Kopie (gleicher Inhalt wie v109, nur Dateiformat Rhino 8) für Rhino 8",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v109_R8.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1708/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v109_R8.3dm",
+     "size": 2870109309,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40_v109_r8.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1ec6020a5fef44e9993d/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/1ec6020a5fef44e9993d/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-02T17:00:43+01:00",
    "time": "2026-12-02T17:00:43+01:00",
    "who": "andis",

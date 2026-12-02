@@ -42621,6 +42621,23 @@
    "w": 1200
   },
   {
+   "id": "up:Andis/2026-12-02_1708/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v109_R8.3dm",
+   "kind": "file",
+   "title": "TIB Entwurf Detailmodell Anbau-Aufstockung-Fassade-v40 v109 R8",
+   "ext": "3dm",
+   "size": 2870109309,
+   "date": "02.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/1ec6020a5fef44e9993d/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1ec6020a5fef44e9993d/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1ec6020a5fef44e9993d/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "msg": "3D-Modell v109 als Rhino-8-Kopie (gleicher Inhalt wie v109, nur Dateiformat Rhino 8) für Rhino 8",
+   "x": 9200,
+   "y": -37070,
+   "w": 1200
+  },
+  {
    "id": "up:Andis/2026-12-02_1700/TIB_Fassadenschnitt_Paket_Schnittaxo_v1.zip",
    "kind": "file",
    "title": "TIB Fassadenschnitt Paket Schnittaxo v1",
@@ -42633,7 +42650,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Paket für Schnittaxo + Detailmodell-Druck (Teil A/B): Plan, Start-Prompts, Rohauszug v9_blatt, Schichten (fslib, aufbauten), Knoten, Modellstand v109, Linienstil. Modell v109 und Fassadenschnitt v17 liegen schon oben.",
-   "x": 9200,
+   "x": 10460,
    "y": -37070,
    "w": 1200
   },
@@ -42652,7 +42669,7 @@
    "thumb": "thumbs/up/ba4a3a3667897c2c.webp",
    "ar": 0.7064,
    "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
-   "x": 10460,
+   "x": 11720,
    "y": -37070,
    "w": 848
   },
@@ -42671,7 +42688,7 @@
    "thumb": "thumbs/up/582e2f2c175ca9f1.webp",
    "ar": 0.7064,
    "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
-   "x": 11368,
+   "x": 12628,
    "y": -37070,
    "w": 848
   },
@@ -42688,8 +42705,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
-   "x": 12276,
-   "y": -37070,
+   "x": 9200,
+   "y": -35760,
    "w": 1200
   },
   {
@@ -42707,7 +42724,7 @@
    "thumb": "thumbs/up/23fe4f3ab4cbcb83.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108. Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
+   "x": 10460,
    "y": -35760,
    "w": 1699
   },
@@ -42726,7 +42743,7 @@
    "thumb": "thumbs/up/85df4bb64abd288e.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108. Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
+   "x": 12219,
    "y": -35760,
    "w": 1699
   },
@@ -44189,7 +44206,7 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=260",
+   "url": "html/changelog.html?n=261",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
