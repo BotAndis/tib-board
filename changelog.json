@@ -1,6 +1,50 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-02T15:00:18+01:00",
+   "time": "2026-12-02T15:00:18+01:00",
+   "who": "luca",
+   "msg": "3D-Modell v104 (Rhino 8), aktueller Stand mit der Gegenseite Wilhelm-Busch-Straße (Fahrbahn, Gehweg, Parkstreifen Granit, Bordstein, Backsteinmauer, Zaun, Ausstattung) und Haltestelle Schneiderberg/W.-Busch-Museum; dazu Sitzring/Sitzmauer auf Pflaster eingebunden (v102), Betonstufe Innenhof geschlossen (v103), Hofbänke 0,63 tief bündig mit der Innenecke (v104), Datei gepurgt",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v104.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-02_1500/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v104.3dm",
+     "size": 1724920011,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e2934bdde47e499f8c37/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e2934bdde47e499f8c37/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v102.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-02_1500/Aenderungen_v102.md",
+     "size": 1114,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0486d06c0c64412b8ff7/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0486d06c0c64412b8ff7/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v103.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-02_1500/Aenderungen_v103.md",
+     "size": 949,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6aa0c0f692f74eefb68b/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/6aa0c0f692f74eefb68b/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v104.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-02_1500/Aenderungen_v104.md",
+     "size": 1443,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9b17aa625aa040e49686/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/9b17aa625aa040e49686/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-01T14:20:38+01:00",
    "time": "2026-12-01T14:20:38+01:00",
    "who": "luca",
