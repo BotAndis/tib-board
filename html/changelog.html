@@ -25,6 +25,10 @@ h1{margin:0;font-size:4.4rem;line-height:1;font-weight:600;letter-spacing:-.025e
 .f a:hover{border-color:var(--ink)}
 .f small{color:var(--mute);margin-left:.4rem}
 .none{color:var(--mute);font-size:1.3rem}
+.share{margin:0 0 2.2rem}
+.bar{display:flex;height:2.6rem;border-radius:.3rem;overflow:hidden}
+.bar span{display:flex;align-items:center;padding:0 .8rem;color:#fff;font-weight:600;font-size:1.3rem;white-space:nowrap}
+.legend{display:flex;justify-content:space-between;margin-top:.5rem;color:var(--mute);font-size:1.05rem}
 </style>
 </head>
 <body>
@@ -43,7 +47,12 @@ const day = d => d.toLocaleDateString("de-DE", { weekday: "long", day: "2-digit"
   catch { box.innerHTML = `<p class="none">Noch keine Einträge.</p>`; return; }
   const es = log.entries || [];
   if (!es.length) { box.innerHTML = `<p class="none">Noch keine Einträge.</p>`; return; }
-  let last = "", html = "";
+  const n = { luca: 0, andis: 0 };
+  for (const e of es) if (e.who in n) n[e.who]++;
+  const all = n.luca + n.andis || 1, pc = w => Math.round(100 * n[w] / all);
+  let last = "", html = `<section class="share"><div class="bar">`
+    + ["luca", "andis"].filter(w => n[w]).map(w => `<span style="width:${100 * n[w] / all}%;background:var(--${w})">${NAME[w]} ${pc(w)} %</span>`).join("")
+    + `</div><div class="legend"><span>Luca: ${n.luca} Uploads</span><span>Andis: ${n.andis} Uploads</span></div></section>`;
   for (const e of es) {
     const d = new Date(e.time), k = day(d);
     if (k !== last) { html += `<div class="day">${esc(k)}</div>`; last = k; }

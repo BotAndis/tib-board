@@ -45,6 +45,94 @@
    ]
   },
   {
+   "id": "luca:2026-12-01T15:58:23+01:00",
+   "time": "2026-12-01T15:58:23+01:00",
+   "who": "luca",
+   "msg": "Hochgeladen: TIB_Pikto_B4_Zwei-Fronten-ein-Hof_base_v2.png",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "luca:2026-12-01T15:57:14+01:00",
+   "time": "2026-12-01T15:57:14+01:00",
+   "who": "luca",
+   "msg": "Hochgeladen: TIB_Pikto_C2a_Vorher-Nachher_papier_v1.png",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "luca:2026-12-01T15:56:21+01:00",
+   "time": "2026-12-01T15:56:21+01:00",
+   "who": "luca",
+   "msg": "Hochgeladen: TIB_Pikto_A5_Verbinden_riso_v2.png",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "luca:2026-12-01T15:55:56+01:00",
+   "time": "2026-12-01T15:55:56+01:00",
+   "who": "luca",
+   "msg": "Hochgeladen: TIB_Pikto_B2_Nach-oben-ruhiger_papier_v1.png",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "luca:2026-12-01T15:55:32+01:00",
+   "time": "2026-12-01T15:55:32+01:00",
+   "who": "luca",
+   "msg": "Hochgeladen: TIB_Pikto_D6_Schnitt-durch-die-Mitte_riso_v1.png",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "luca:2026-12-01T15:54:58+01:00",
+   "time": "2026-12-01T15:54:58+01:00",
+   "who": "luca",
+   "msg": "Hochgeladen: TIB_Pikto_D1_Die-Mittelspur_riso_v1.png",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "luca:2026-12-01T15:54:27+01:00",
+   "time": "2026-12-01T15:54:27+01:00",
+   "who": "luca",
+   "msg": "Hochgeladen: TIB_Pikto_B1_Zwei-Haeuser-zwei-Mitten_acryl_v1_2.png",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "luca:2026-12-01T15:53:57+01:00",
+   "time": "2026-12-01T15:53:57+01:00",
+   "who": "luca",
+   "msg": "Hochgeladen: TIB_Pikto_B1_Zwei-Haeuser-zwei-Mitten_acryl_v1.png",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-12-01T15:11:58+01:00",
+   "time": "2026-12-01T15:11:58+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: Final-Wand rechts neu geordnet, keine Überlappungen",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-12-01T15:08:43+01:00",
+   "time": "2026-12-01T15:08:43+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: Fassadenschnitt v14 + Oberlicht-Detail v3 auf die Final-Wand",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-12-01T14:39:56+01:00",
+   "time": "2026-12-01T14:39:56+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: Final-Wand auf neuste Layout-Blätter (v9-v11)",
+   "files": [],
+   "hist": true
+  },
+  {
    "id": "luca:2026-12-01T14:20:38+01:00",
    "time": "2026-12-01T14:20:38+01:00",
    "who": "luca",
@@ -180,6 +268,14 @@
      "dl": "https://seafile.cloud.uni-hannover.de/f/0b0cd55681344899bccc/?dl=1"
     }
    ]
+  },
+  {
+   "id": "luca:2026-12-01T01:17:53+01:00",
+   "time": "2026-12-01T01:17:53+01:00",
+   "who": "luca",
+   "msg": "Hängeplan Kompakt: vier Perspektiven (Stand 2026-12-01) an den Platzhaltern, A3 quer – außen Ecke Neubau + Westpark, innen Atrium + Innenhof",
+   "files": [],
+   "hist": true
   },
   {
    "id": "luca:2026-12-01T01:16:52+01:00",
@@ -875,6 +971,14 @@
    "files": []
   },
   {
+   "id": "andis:2026-11-29T18:47:06+01:00",
+   "time": "2026-11-29T18:47:06+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Rand zugeordneter Pläne als Ebene über dem Plan, Checkliste passt sich in die Wandhöhe ein",
+   "files": [],
+   "hist": true
+  },
+  {
    "id": "luca:2026-11-29T18:44:15+01:00",
    "time": "2026-11-29T18:44:15+01:00",
    "who": "luca",
@@ -882,11 +986,35 @@
    "files": []
   },
   {
+   "id": "luca:2026-11-29T18:44:09+01:00",
+   "time": "2026-11-29T18:44:09+01:00",
+   "who": "luca",
+   "msg": "Konzept: Planstand 2026-11-29 (Master v89, Staffage EG v17 / 1.OG v24 / 2.OG v12 / 3.OG v9)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "luca:2026-11-29T18:43:47+01:00",
+   "time": "2026-11-29T18:43:47+01:00",
+   "who": "luca",
+   "msg": "Entwurf-Grundrisse: Master v89 (A3-Satz M 1:300 + Flächenbilanz + Archicad-DXF) und Staffage EG v17 / 1.OG v24 / 2.OG v12 / 3.OG v9; v87/v15–v8 nach Ältere Versionen",
+   "files": [],
+   "hist": true
+  },
+  {
    "id": "andis:2026-11-29T18:37:53+01:00",
    "time": "2026-11-29T18:37:53+01:00",
    "who": "andis",
    "msg": "Board-Editor: farbiger Rand der zugeordneten Pläne ist jetzt dünner (6 mm statt 10 mm), liegt innen auf dem Plan und hat 50 % Deckkraft.",
    "files": []
+  },
+  {
+   "id": "andis:2026-11-29T18:37:46+01:00",
+   "time": "2026-11-29T18:37:46+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Rand zugeordneter Pläne dünner, nach innen, 50 % Deckkraft",
+   "files": [],
+   "hist": true
   },
   {
    "id": "luca:2026-11-29T18:35:03+01:00",
@@ -922,6 +1050,14 @@
    "files": []
   },
   {
+   "id": "andis:2026-11-29T18:26:46+01:00",
+   "time": "2026-11-29T18:26:46+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Checkliste trennt 'Plan zugeordnet' (hell) von 'fertig' (abgehakt)",
+   "files": [],
+   "hist": true
+  },
+  {
    "id": "andis:2026-11-29T18:16:45+01:00",
    "time": "2026-11-29T18:16:45+01:00",
    "who": "andis",
@@ -929,11 +1065,27 @@
    "files": []
   },
   {
+   "id": "andis:2026-11-29T18:16:42+01:00",
+   "time": "2026-11-29T18:16:42+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Checkliste genau so hoch wie die Wand, skaliert mit, aufgeräumtes Layout",
+   "files": [],
+   "hist": true
+  },
+  {
    "id": "andis:2026-11-29T18:15:14+01:00",
    "time": "2026-11-29T18:15:14+01:00",
    "who": "andis",
    "msg": "Board-Editor: Checkliste 'Abgabeleistungen' rechts neben der Final-Wand – jede Kategorie in eigener Farbe, pro Punkt so viele Kästchen wie verlangt. Kästchen anklicken hakt ab; Pläne auswählen und auf einen Punkt klicken ordnet sie zu (farbiger Umriss, zählt als Haken; nochmal klicken nimmt die Zuordnung weg).",
    "files": []
+  },
+  {
+   "id": "andis:2026-11-29T18:15:10+01:00",
+   "time": "2026-11-29T18:15:10+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Checkliste Abgabeleistungen rechts der Final-Wand, Pläne zuordnen",
+   "files": [],
+   "hist": true
   },
   {
    "id": "luca:2026-11-29T18:13:10+01:00",
@@ -1026,11 +1178,27 @@
    "files": []
   },
   {
+   "id": "andis:2026-11-29T17:46:37+01:00",
+   "time": "2026-11-29T17:46:37+01:00",
+   "who": "andis",
+   "msg": "Board: 4 doppelte Kopien von grafik_2 von der Final-Wand entfernt (Folge des Kopier-Bugs)",
+   "files": [],
+   "hist": true
+  },
+  {
    "id": "andis:2026-11-29T17:45:40+01:00",
    "time": "2026-11-29T17:45:40+01:00",
    "who": "andis",
    "msg": "Board-Editor: Fehler behoben – eingefügte Bilder (z. B. 'grafik') auf einer Hängeplan-Wand erzeugten bei jedem Ziehen eine neue Kopie. Außerdem: ausgewählte Pläne lassen sich mit Entf löschen (Strg+Z holt sie zurück).",
    "files": []
+  },
+  {
+   "id": "andis:2026-11-29T17:45:36+01:00",
+   "time": "2026-11-29T17:45:36+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: hochgeladene Dateien auf der Wand nicht mehr endlos kopieren, Entf löscht Pläne",
+   "files": [],
+   "hist": true
   },
   {
    "id": "andis:2026-11-29T17:00:01+01:00",
@@ -1040,6 +1208,22 @@
    "files": []
   },
   {
+   "id": "andis:2026-11-29T16:59:57+01:00",
+   "time": "2026-11-29T16:59:57+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: mehrere Pläne skalieren, Abstände bleiben gleich",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-29T16:57:56+01:00",
+   "time": "2026-11-29T16:57:56+01:00",
+   "who": "andis",
+   "msg": "Hochgeladen: grafik_2.png",
+   "files": [],
+   "hist": true
+  },
+  {
    "id": "andis:2026-11-29T16:55:42+01:00",
    "time": "2026-11-29T16:55:42+01:00",
    "who": "andis",
@@ -1047,11 +1231,42 @@
    "files": []
   },
   {
+   "id": "andis:2026-11-29T16:55:38+01:00",
+   "time": "2026-11-29T16:55:38+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Snapping beim Skalieren nur an direkten Nachbarn, mehrere Pläne zusammen skalieren",
+   "files": [],
+   "hist": true
+  },
+  {
    "id": "andis:2026-11-29T16:48:14+01:00",
    "time": "2026-11-29T16:48:14+01:00",
    "who": "andis",
    "msg": "Board-Editor: Hängeplan-Wände lassen sich größer/kleiner machen – an der rechten oder unteren Wandkante bzw. der Ecke ziehen (10-mm-Schritte) oder oben in der Wandleiste auf 'Wand' klicken und Breite × Höhe in m eingeben.",
    "files": []
+  },
+  {
+   "id": "andis:2026-11-29T16:48:10+01:00",
+   "time": "2026-11-29T16:48:10+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Wandgröße ändern (Ziehen an rechter/unterer Kante, Knopf 'Wand' in der Leiste)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-29T16:42:13+01:00",
+   "time": "2026-11-29T16:42:13+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Skalieren (Ecken, Shift+Seite) und Zuschneiden/Verlängern (Seiten) rasten jetzt auch ein – an Kanten anderer Pläne, am festen Abstand der Wand und am Wandrand, nie in einen Nachbarn hinein. Alt gedrückt = frei ziehen.",
+   "files": []
+  },
+  {
+   "id": "andis:2026-11-29T16:42:07+01:00",
+   "time": "2026-11-29T16:42:07+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Snapping auch beim Skalieren und Zuschneiden/Verlängern",
+   "files": [],
+   "hist": true
   },
   {
    "id": "luca:2026-11-29T16:41:10+01:00",
@@ -1080,18 +1295,19 @@
    ]
   },
   {
-   "id": "andis:2026-11-29T16:42:13+01:00",
-   "time": "2026-11-29T16:42:13+01:00",
-   "who": "andis",
-   "msg": "Board-Editor: Skalieren (Ecken, Shift+Seite) und Zuschneiden/Verlängern (Seiten) rasten jetzt auch ein – an Kanten anderer Pläne, am festen Abstand der Wand und am Wandrand, nie in einen Nachbarn hinein. Alt gedrückt = frei ziehen.",
-   "files": []
-  },
-  {
    "id": "andis:2026-11-29T16:32:54+01:00",
    "time": "2026-11-29T16:32:54+01:00",
    "who": "andis",
    "msg": "Board-Editor: Final-Wand auf 7,09 m verbreitert. Hängeplan-Wände haben links eine Leiste: Abstand (fester Abstand in mm zwischen den Plänen), + Blatt (leerer Platzhalter, Doppelklick benennt ihn), A0–A4, Hoch/Quer, Zuschnitt zurück. Pläne haben Griffe wie ein Zuschnittrahmen: Ecken skalieren 1:1, Seiten schneiden ab, Shift+Seite skaliert 1:1. Shift+Ziehen zieht einen Auswahlrahmen, ausgewählte Pläne verschieben sich zusammen. Snapping: Wandrand, keine Überlappung, Gruppen snappen mit.",
    "files": []
+  },
+  {
+   "id": "andis:2026-11-29T16:32:37+01:00",
+   "time": "2026-11-29T16:32:37+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: fester Abstand pro Hängeplan-Wand, besseres Snapping",
+   "files": [],
+   "hist": true
   },
   {
    "id": "luca:2026-11-29T16:31:58+01:00",
@@ -1238,11 +1454,51 @@
    ]
   },
   {
+   "id": "andis:2026-11-29T16:22:41+01:00",
+   "time": "2026-11-29T16:22:41+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Griffe wie Zuschnittrahmen (Ecken skalieren 1:1, Seiten schneiden, Shift+Seite skaliert 1:1)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-29T16:19:02+01:00",
+   "time": "2026-11-29T16:19:02+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Wand-Werkzeugleiste links neben jeder Hängeplan-Wand (Blatt, A0-A4, Hoch/Quer, Zuschnitt)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-29T16:13:42+01:00",
+   "time": "2026-11-29T16:13:42+01:00",
+   "who": "andis",
+   "msg": "Board-Editor: Platzhalter, DIN-Formate, Seiten-Zuschnitt, Namen, Auswahlrahmen",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-29T16:07:11+01:00",
+   "time": "2026-11-29T16:07:11+01:00",
+   "who": "andis",
+   "msg": "Final-Wand Hängeplan Kompakt: 5,09 -> 7,09 m breit (mehr Platz)",
+   "files": [],
+   "hist": true
+  },
+  {
    "id": "luca:2026-11-29T12:45:50+01:00",
    "time": "2026-11-29T12:45:50+01:00",
    "who": "luca",
    "msg": "Entwurf · Grundrisse auf Master v87 gebracht: A3-Satz M 1:300 (2.UG–3.OG je Grundriss, Nutzung, Rot-Gelb, Rot-Gelb-Nutzung, Rot-Schwarz, mit DXF für Archicad) + Flächenbilanz v87; Staffage EG v15, 1.OG v23, 2.OG v11, 3.OG v8 (+ Rot-Schwarz). Vorgänger v84 liegen unter Ältere Versionen",
    "files": []
+  },
+  {
+   "id": "luca:2026-11-29T12:38:28+01:00",
+   "time": "2026-11-29T12:38:28+01:00",
+   "who": "luca",
+   "msg": "Entwurf-Grundrisse: Master v87 (A3-Satz M 1:300 + Flächenbilanz) und Staffage EG v15 / 1.OG v23 / 2.OG v11 / 3.OG v8",
+   "files": [],
+   "hist": true
   },
   {
    "id": "luca:2026-11-29T12:24:45+01:00",
@@ -1290,6 +1546,21 @@
    ]
   },
   {
+   "id": "andis:2026-11-28T19:59:10+01:00",
+   "time": "2026-11-28T19:59:10+01:00",
+   "who": "andis",
+   "msg": "Andis-Rechner eingerichtet",
+   "files": []
+  },
+  {
+   "id": "andis:2026-11-28T19:58:54+01:00",
+   "time": "2026-11-28T19:58:54+01:00",
+   "who": "andis",
+   "msg": "upload.py: git add thumbs, not thumbs/up (missing when no previews are left)",
+   "files": [],
+   "hist": true
+  },
+  {
    "id": "luca:2026-11-28T19:58:33+01:00",
    "time": "2026-11-28T19:58:33+01:00",
    "who": "luca",
@@ -1314,13 +1585,6 @@
      "dl": "https://seafile.cloud.uni-hannover.de/f/f1a1d24994614448aa0c/?dl=1"
     }
    ]
-  },
-  {
-   "id": "andis:2026-11-28T19:59:10+01:00",
-   "time": "2026-11-28T19:59:10+01:00",
-   "who": "andis",
-   "msg": "Andis-Rechner eingerichtet",
-   "files": []
   },
   {
    "id": "luca:2026-11-28T19:58:07+01:00",
@@ -1478,11 +1742,1459 @@
    ]
   },
   {
+   "id": "luca:2026-11-28T19:27:56+01:00",
+   "time": "2026-11-28T19:27:56+01:00",
+   "who": "luca",
+   "msg": "Upload-Sektionen neu gelegt",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "luca:2026-11-28T19:27:33+01:00",
+   "time": "2026-11-28T19:27:33+01:00",
+   "who": "luca",
+   "msg": "upload.py: Vorschauen entfernter Einträge mit aufräumen",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "luca:2026-11-28T19:22:23+01:00",
+   "time": "2026-11-28T19:22:23+01:00",
+   "who": "luca",
+   "msg": "upload.py: remove (Eintrag vom Board nehmen), TIB_SYNC für einen zweiten Klon",
+   "files": [],
+   "hist": true
+  },
+  {
    "id": "luca:2026-11-28T19:10:38+01:00",
    "time": "2026-11-28T19:10:38+01:00",
    "who": "luca",
    "msg": "TIB-Board: Sektionen Upload · Luca und Upload · Andis + Changelog eingerichtet. Hochladen: tools/upload.py up",
    "files": []
+  },
+  {
+   "id": "luca:2026-11-28T19:10:30+01:00",
+   "time": "2026-11-28T19:10:30+01:00",
+   "who": "luca",
+   "msg": "Board: Upload · Luca / Upload · Andis + Changelog",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-28T18:28:04+01:00",
+   "time": "2026-11-28T18:28:04+01:00",
+   "who": "andis",
+   "msg": "Stand: DXF-Links der Staffage-Grundrisse auf die neuen Versionen",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-28T18:27:52+01:00",
+   "time": "2026-11-28T18:27:52+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: Master v84 (A3, Archicad-DXF) + Staffage EG v14 / 1.OG v22 / 2.OG v10 / 3.OG v7",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-28T12:26:18+01:00",
+   "time": "2026-11-28T12:26:18+01:00",
+   "who": "andis",
+   "msg": "Fink: aktuelle Pläne v6-5 (2026-11-25), Stand v3 ins Archiv",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-28T02:11:28+01:00",
+   "time": "2026-11-28T02:11:28+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: Lesetreppe Nord + Süd in Staffage 1.OG (v19) und 2.OG (v7)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-27T16:52:49+01:00",
+   "time": "2026-11-27T16:52:49+01:00",
+   "who": "andis",
+   "msg": "Board aufräumen: 15 alternative Hängeplan-Wände raus (Final + Zwischenkolloquium bleiben, neben dem Entwurf), Layout nur noch der gehängte Satz (Alternativen + Perspektiven gestapelt), Freiraum-Optionen gestapelt, Archiv in einer Zeile",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-27T16:50:07+01:00",
+   "time": "2026-11-27T16:50:07+01:00",
+   "who": "andis",
+   "msg": "3D-Modelle: Entwurf-Detailmodell v88 (27.11.2026)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-27T13:36:29+01:00",
+   "time": "2026-11-27T13:36:29+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: Staffage-Pläne auf Stand 3D v88 (EG v12, 1.OG v18, 2.OG v6, 3.OG v6, 1.UG v6, 2.UG v7)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-27T13:31:34+01:00",
+   "time": "2026-11-27T13:31:34+01:00",
+   "who": "andis",
+   "msg": "Board aufräumen: 1398 ungenutzte Vorschaubilder entfernt (62 MB)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-27T13:28:15+01:00",
+   "time": "2026-11-27T13:28:15+01:00",
+   "who": "andis",
+   "msg": "Board aufräumen: 212 alte Einzelblätter in Ältere Versionen, Zoom rendert PDFs nur bei Bedarf neu",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-26T08:53:19+01:00",
+   "time": "2026-11-26T08:53:19+01:00",
+   "who": "andis",
+   "msg": "Board aufräumen: alte Lageplan-Versionen (DXF v9/v11, TIB_07 v4) in Ältere Versionen",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-26T07:53:09+01:00",
+   "time": "2026-11-26T07:53:09+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Layout: Präsentation Zwischenstand 2026-11-26 (Vektor + gerastert 400 dpi)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-26T06:57:47+01:00",
+   "time": "2026-11-26T06:57:47+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: Verkehr im Anbau ohne Personal-Kreuz, Master v77, TIB_03 Nutzung v11",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-26T03:49:35+01:00",
+   "time": "2026-11-26T03:49:35+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Westflügel-Auditorien auch im Modell (v74), Schnitte v55/v55b, TIB_01/02/13/15, Schnitte 841, Einzelblätter v14, A3-Set v12",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-26T02:21:20+01:00",
+   "time": "2026-11-26T02:21:20+01:00",
+   "who": "andis",
+   "msg": "Entwurf: alle Pläne auf Stand Master v76 / Modell v73 – Ansichten v29 mit Vorhang (Stab in der Fuge, gerade Stäbe am Ende) + drei Musteroptionen, Axos neu (v20/v21, Geschosse v18, explodiert v13), TIB_01/05/06/14, Einzelblätter v13, A3-Set v11",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-26T01:25:01+01:00",
+   "time": "2026-11-26T01:25:01+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Ansichten: Vorhang im Bestand auf den Lisenen (Modell v71), Ansichten v27 + drei Musteroptionen (Marmorierung, Marmormuster, Fassadencollage), TIB_01/14, Einzelblätter, A3-Set v10",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-26T00:51:20+01:00",
+   "time": "2026-11-26T00:51:20+01:00",
+   "who": "andis",
+   "msg": "Entwurf: Fassade Anbau aufs Stützenraster (Modell v70), Westflügel 1.OG/2.OG Auditorien (Master v76), Staffage neu, Schnitte v54, Ansichten v26, Layouts + A3-Set neu (2026-11-26)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-25T21:22:35+01:00",
+   "time": "2026-11-25T21:22:35+01:00",
+   "who": "andis",
+   "msg": "Entwurf: Pläne auf Master v74 (neue Eingänge, Stützen A-10 weg, Planprüfung), Modell v68, Schnitte v52, Ansichten v24 mit Vorhang-Halterung, Layoutblätter neu (2026-11-25)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-25T18:56:16+01:00",
+   "time": "2026-11-25T18:56:16+01:00",
+   "who": "andis",
+   "msg": "Entwurf: alle Pläne auf Master v70, Schnitte v50, Ansichten v21 mit Vorhang-Flächen, Layoutblätter neu (2026-11-25)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T17:36:19+01:00",
+   "time": "2026-11-24T17:36:19+01:00",
+   "who": "andis",
+   "msg": "Stand: Link A3-Set v6",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T17:35:59+01:00",
+   "time": "2026-11-24T17:35:59+01:00",
+   "who": "andis",
+   "msg": "Axo SW Rot-Schwarz v20 + Rot-Gelb v19: Atrium 50 % Deckkraft, Axo-Blatt RS v5, A3-Set v6",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T16:11:11+01:00",
+   "time": "2026-11-24T16:11:11+01:00",
+   "who": "andis",
+   "msg": "Axos SW/SO/SO-Neubau v19: Atrium (Kuppelglas) 50 % Deckkraft, Axo-Blätter neu",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T16:00:57+01:00",
+   "time": "2026-11-24T16:00:57+01:00",
+   "who": "andis",
+   "msg": "Hängeplan Final: 10 Perspektiven-A3 als bündiges Raster",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T15:42:59+01:00",
+   "time": "2026-11-24T15:42:59+01:00",
+   "who": "andis",
+   "msg": "Hängeplan Final: Schnitte West/Mitte/Ost als 841er-Spalte unter den Ansichten, 8 Perspektiven, Axo SW neben Explo",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T15:41:47+01:00",
+   "time": "2026-11-24T15:41:47+01:00",
+   "who": "andis",
+   "msg": "Board: Perspektiven-Blätter 4-8, Layout-Kacheln aktualisiert",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T15:37:56+01:00",
+   "time": "2026-11-24T15:37:56+01:00",
+   "who": "andis",
+   "msg": "Hängeplan Final: Explo-Axo als Sondermaß 420 x 911",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T15:20:31+01:00",
+   "time": "2026-11-24T15:20:31+01:00",
+   "who": "andis",
+   "msg": "Hängeplan Final: Explo-Axo neben Nutzung, Schnitt Ost + Grundriss, Perspektive 3 nach rechts",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T15:19:36+01:00",
+   "time": "2026-11-24T15:19:36+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: Layoutblätter neu (Grundrisse A0 mit Staffage v6, Schnitte/Ansichten ohne Aufbau, Nutzung v65 neu gerechnet)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T15:01:54+01:00",
+   "time": "2026-11-24T15:01:54+01:00",
+   "who": "andis",
+   "msg": "Entwurf: Schnitte aus Modell v61 (Glaswände Atrium, Schnitt Ost v45), Ansichten v18, A3-Set v5",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T14:40:10+01:00",
+   "time": "2026-11-24T14:40:10+01:00",
+   "who": "andis",
+   "msg": "Entwurf: Axos ohne Geländer am Anbau (SW Rot-Schwarz v19), A3-Set v4",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T14:36:02+01:00",
+   "time": "2026-11-24T14:36:02+01:00",
+   "who": "andis",
+   "msg": "Entwurf: A3-Set v3, Schnitte/Ansichten ohne Aufbau (Schnitt Ost v44), Axos aus Modell v61, Explo-Axo v12 mit Glaswänden",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T14:02:10+01:00",
+   "time": "2026-11-24T14:02:10+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: Staffage auf Rot-Schwarz je Geschoss (v1)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T13:44:13+01:00",
+   "time": "2026-11-24T13:44:13+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: Planset v65, Staffage-Pläne neben den Plänen je Geschoss, Axos v16 ohne Aufbau auf dem Anbau",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T13:32:15+01:00",
+   "time": "2026-11-24T13:32:15+01:00",
+   "who": "andis",
+   "msg": "Revert \"Zugriffstest (wird zurückgenommen)\"",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T13:29:32+01:00",
+   "time": "2026-11-24T13:29:32+01:00",
+   "who": "andis",
+   "msg": "Zugriffstest (wird zurückgenommen)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-24T03:51:28+01:00",
+   "time": "2026-11-24T03:51:28+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: Plansatz v64 + Staffage alle Geschosse inkl. 1./2.UG als PDF + DXF für Archicad (2026-11-24)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-23T23:07:26+01:00",
+   "time": "2026-11-23T23:07:26+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: Staffage EG, 1.OG, 2.OG, 3.OG als PDF + DXF für Archicad (2026-11-23)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-23T15:53:51+01:00",
+   "time": "2026-11-23T15:53:51+01:00",
+   "who": "andis",
+   "msg": "Vorschaubilder Grundrisse v63",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-23T15:53:39+01:00",
+   "time": "2026-11-23T15:53:39+01:00",
+   "who": "andis",
+   "msg": "Grundrisse v63 (Nutzung durch Abbruchwände, weiße Treppen), Lageplan-DXFs mit Masken, Skizze + Ausschnitt als DXF",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-23T14:38:30+01:00",
+   "time": "2026-11-23T14:38:30+01:00",
+   "who": "andis",
+   "msg": "DXF für Archicad an allen Plan-PDFs (Grundrisse, Schnitte, Ansichten, Lageplan, Details)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-20T05:38:44+01:00",
+   "time": "2026-11-20T05:38:44+01:00",
+   "who": "andis",
+   "msg": "Fink: eigene Seite mit Modellplänen (v3)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-19T21:07:07+01:00",
+   "time": "2026-11-19T21:07:07+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: Atrium-Glaswand im Raster mit Stahlstützen, Türen, K3, Attika (v62)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-19T16:59:00+01:00",
+   "time": "2026-11-19T16:59:00+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: Glaswände Atrium, Kasten SW weg, Aufbau 3.OG weg (v61)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T09:05:55+01:00",
+   "time": "2026-11-17T09:05:55+01:00",
+   "who": "andis",
+   "msg": "Final-Wand: Lageplan Dachaufsicht v14 (TIB_07 v5)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T08:46:21+01:00",
+   "time": "2026-11-17T08:46:21+01:00",
+   "who": "andis",
+   "msg": "Final-Wand: Lageplan v13 (TIB_07 v4)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T08:36:41+01:00",
+   "time": "2026-11-17T08:36:41+01:00",
+   "who": "andis",
+   "msg": "Final-Wand: Grundrisse v60 (TIB_11/12/02/03 v5), Axo v16 (TIB_05 v3)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T03:16:47+01:00",
+   "time": "2026-11-17T03:16:47+01:00",
+   "who": "andis",
+   "msg": "Konzept: Plantabelle Final ZK – Grundrisse v59, Axos v15, Schnitte v42 (+ Rot-Schwarz/Rot-Gelb-Schwarz), Ansichten Rot-Schwarz v16, Lageplan v12",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T03:13:01+01:00",
+   "time": "2026-11-17T03:13:01+01:00",
+   "who": "andis",
+   "msg": "Layout final: Grundrisse v59 (Rot-Schwarz, Rot-Gelb-Schwarz), Nutzung v59, Lageplan v12 mit Schnittlinien",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T02:33:23+01:00",
+   "time": "2026-11-17T02:33:23+01:00",
+   "who": "andis",
+   "msg": "Layout final: Final-Wand oben (Rot-Schwarz Mitte, Rot-Gelb-Schwarz rechts), Plankopf Andis Boehm · Luca Ingui, Schnitte v42b, Referenzen mit Plankopf",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T02:03:12+01:00",
+   "time": "2026-11-17T02:03:12+01:00",
+   "who": "andis",
+   "msg": "Hängeplan Variante 5: Schnitt Ost (Sondermaß 860 x 751) in der Lücke unter Lageplan, Referenzen und Perspektiven",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T01:58:50+01:00",
+   "time": "2026-11-17T01:58:50+01:00",
+   "who": "andis",
+   "msg": "Hängeplan Variante 4: Rot-Gelb-Blatt 420 x 771 mit großen Schnitten, Spalte bündig mit der Axo",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T01:55:14+01:00",
+   "time": "2026-11-17T01:55:14+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: Variante 4 ohne Lageplan gesamt; Rot-Gelb-Blatt in Übergröße mit Schnitten West/Mitte",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T01:53:15+01:00",
+   "time": "2026-11-17T01:53:15+01:00",
+   "who": "andis",
+   "msg": "Layout: Name im Plankopf Boehm statt Böhm (alle Layoutblätter, Planstand v56)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T01:31:01+01:00",
+   "time": "2026-11-17T01:31:01+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: Kopie Schnitte mittig mit Titelstreifen „Die TIB“ und Lageplan gesamt rechtsbündig",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T01:23:30+01:00",
+   "time": "2026-11-17T01:23:30+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: Jans Anordnung als Variante 2, Variante 3 nach Gruppen (Ort + Rot-Gelb, Grundrisse, Schnitte/Ansichten/Axo, Bestand + Nutzung, Perspektiven + Referenzen)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T01:13:28+01:00",
+   "time": "2026-11-17T01:13:28+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: leere A3-Perspektiven auch auf den Einfach-Wänden",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T01:12:03+01:00",
+   "time": "2026-11-17T01:12:03+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: drei leere A3-Blätter für die Handperspektiven; Schnitte neben den Ansichten; Axo im Sondermaß 841 x 474 auf der Wand Schnitte mittig",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T01:09:13+01:00",
+   "time": "2026-11-17T01:09:13+01:00",
+   "who": "andis",
+   "msg": "Entwurf: Grundrisse v57 (+ Rot-Schwarz), Axos v14, Lageplan-Entwurf v11",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T01:02:48+01:00",
+   "time": "2026-11-17T01:02:48+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: drei dichte Wände (Übergröße-Einzelblätter; A0+A1 mit Schnitten mittig / wie Ansichten); Axo SW mittig (v2), Schnitte v2",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T01:01:23+01:00",
+   "time": "2026-11-17T01:01:23+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: drei dichte Wände (Übergröße-Einzelblätter; A0+A1 mit Schnitten mittig / wie Ansichten); Axo SW mittig (v2)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T00:24:28+01:00",
+   "time": "2026-11-17T00:24:28+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: zwei einfache Wände nur mit den geforderten Blättern (Einzelblätter DIN, A0-Sammelblatt)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T00:16:31+01:00",
+   "time": "2026-11-17T00:16:31+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: Wände in mehreren Reihen, zwei Wände Einzelblätter (DIN, Übergröße); Lageplan v10 (gesamt 1:2500, Vorplatz 1:500)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T00:14:53+01:00",
+   "time": "2026-11-17T00:14:53+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: Wände in mehreren Reihen, zwei Wände Einzelblätter (DIN, Übergröße); Lageplan v10 (gesamt 1:2500, Vorplatz 1:500)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T00:09:16+01:00",
+   "time": "2026-11-17T00:09:16+01:00",
+   "who": "andis",
+   "msg": "Konzept: Einzelblätter 1:200 in der Plantabelle",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-17T00:08:52+01:00",
+   "time": "2026-11-17T00:08:52+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Layout: Einzelblätter 1:200, jeder Plan ein Blatt (DIN + Übergröße)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-16T23:57:48+01:00",
+   "time": "2026-11-16T23:57:48+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Layout: Geschosse EG zuerst, UGs zuletzt; Axo explodiert raus; Referenzen v3 als zwei A3-Blätter; Wände neu gehängt",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-16T23:51:48+01:00",
+   "time": "2026-11-16T23:51:48+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Layout: Einzelblätter 1:200 (Grundrisse A0, Schnitte A1, Ansichten A1), Bestand/Bedarf A3, Lageplan 1:1000 hoch; vierte Hängeplan-Wand",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-16T23:16:03+01:00",
+   "time": "2026-11-16T23:16:03+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: drei Wände (Übergröße, A0, A1) mit den Layout-Blättern",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-16T23:05:34+01:00",
+   "time": "2026-11-16T23:05:34+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Layout: Planlayout Zwischenkolloquium (Grundrisse/Schnitte/Ansichten 3 Formate, Rot-Gelb, Nutzung, Axos, Lageplaene, Referenzen)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-16T21:14:12+01:00",
+   "time": "2026-11-16T21:14:12+01:00",
+   "who": "andis",
+   "msg": "Board: Ansichten v16, Schnitte mit Umgebung v41b, Lageplan-Entwurf v9",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-16T20:46:51+01:00",
+   "time": "2026-11-16T20:46:51+01:00",
+   "who": "andis",
+   "msg": "Board: axos v12 (basements light grey, dome interior greyed)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-16T20:09:33+01:00",
+   "time": "2026-11-16T20:09:33+01:00",
+   "who": "andis",
+   "msg": "Board: axos v11 (ground plate, vestibules not black)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-16T19:42:57+01:00",
+   "time": "2026-11-16T19:42:57+01:00",
+   "who": "andis",
+   "msg": "Board: plans v54 (Windfänge), sections v41, axos v10 from model v55",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-16T12:41:13+01:00",
+   "time": "2026-11-16T12:41:13+01:00",
+   "who": "andis",
+   "msg": "Entwurf: Grundrisse v52, Schnitte v37, Axonometrien v9",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-16T11:48:50+01:00",
+   "time": "2026-11-16T11:48:50+01:00",
+   "who": "andis",
+   "msg": "Entwurf: Grundrisse v51, Schnitte v36, Axonometrien v8",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-16T03:20:17+01:00",
+   "time": "2026-11-16T03:20:17+01:00",
+   "who": "andis",
+   "msg": "Entwurf: Grundrisse v50, Schnitte v35, Axonometrien v7",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-15T21:25:34+01:00",
+   "time": "2026-11-15T21:25:34+01:00",
+   "who": "andis",
+   "msg": "Entwurf: Grundrisse v48, Schnitte v33, Axonometrien v5",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-15T13:46:35+01:00",
+   "time": "2026-11-15T13:46:35+01:00",
+   "who": "andis",
+   "msg": "Entwurf: Grundrisse v47, Schnitte v31, Axonometrien v4",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T21:42:40+01:00",
+   "time": "2026-11-14T21:42:40+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Modell v32, Master v47 (v30)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T20:29:18+01:00",
+   "time": "2026-11-14T20:29:18+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Modell v30, Abhangdecken an der Glaswand gekürzt (v29)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T20:24:59+01:00",
+   "time": "2026-11-14T20:24:59+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Modell v29, Glaswände Anbau-Luftraum bis UK Rohdecke (v28)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T20:19:00+01:00",
+   "time": "2026-11-14T20:19:00+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Modell v28, minimale abgehängte Decken (v27)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T19:58:08+01:00",
+   "time": "2026-11-14T19:58:08+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Modell v27, Glaswand am Anbau-Luftraum, Rampe West mit Tür am Fuß (v26)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T19:35:30+01:00",
+   "time": "2026-11-14T19:35:30+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Modell v26, Einheitsgeländer, Rampe West, Stützen 35×35 (v25)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T18:25:08+01:00",
+   "time": "2026-11-14T18:25:08+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Modell v25, abgehängte Decken überall, Türen mit Feld und Oberlicht (v24)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T18:05:37+01:00",
+   "time": "2026-11-14T18:05:37+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: abgehängte Decken, Unterzüge in Ansicht verdeckt (v23)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T17:59:45+01:00",
+   "time": "2026-11-14T17:59:45+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: alle Treppen mit sichtbaren Stufen, Geländer nur als Umriss (v22)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T17:53:26+01:00",
+   "time": "2026-11-14T17:53:26+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Modell v23, Anbaudach bündig an Attika und 3.OG (v21)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T17:42:15+01:00",
+   "time": "2026-11-14T17:42:15+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Modell v22, Schnitt West x 7,2, keine Ansicht im Erdreich (v20)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T17:10:49+01:00",
+   "time": "2026-11-14T17:10:49+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Modell v21, Glasgeländer transparent (v18)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T16:52:43+01:00",
+   "time": "2026-11-14T16:52:43+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: West, Mitte, Ost aus dem Rhino-Modell, Master v45 (v16)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T16:23:23+01:00",
+   "time": "2026-11-14T16:23:23+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Lageplan: Freiraum Option 7 Gesprächsgrube, Lageplan-Entwurf DXF = PDF (v2)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T15:00:04+01:00",
+   "time": "2026-11-14T15:00:04+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Glaskuppel Atrium (v15); Details: Oberlicht Tragwerk und Kuppelrand (v3)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T14:56:57+01:00",
+   "time": "2026-11-14T14:56:57+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: Galerie-Plattform, Tür, WC statt Aufzug (v45)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T14:43:53+01:00",
+   "time": "2026-11-14T14:43:53+01:00",
+   "who": "andis",
+   "msg": "Freiraum: DXF = PDF, one DXF per page (Lageplan 1:500, Vorplatz 1:200, Innenhof 1:100) in the download menu",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T14:26:59+01:00",
+   "time": "2026-11-14T14:26:59+01:00",
+   "who": "andis",
+   "msg": "Board: DXF hangs on its PDF, Download menu PDF / DXF; Freiraum + Lageplan-Entwurf DXF",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T14:21:22+01:00",
+   "time": "2026-11-14T14:21:22+01:00",
+   "who": "andis",
+   "msg": "Vorlagen: CX-NEA Archicad-Vorlage + DXF-Übersetzer (2026-11-14)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T14:14:16+01:00",
+   "time": "2026-11-14T14:14:16+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Lageplan: Freiraum/Vorplatz Optionen 1-6 + Vergleich (v2)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T13:46:48+01:00",
+   "time": "2026-11-14T13:46:48+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: 1.UG Magazin West offen, Vierendeel-Stützen im Raster (v44)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T13:23:12+01:00",
+   "time": "2026-11-14T13:23:12+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: Hofansicht Schnitt Mitte, 1.UG-Rest Süd entfernt (v12)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T12:13:50+01:00",
+   "time": "2026-11-14T12:13:50+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Axonometrie: Umbau explodiert v10, Axos SO/SO-Neubau/SW/Geschosse A1 (v3)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-14T12:11:51+01:00",
+   "time": "2026-11-14T12:11:51+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Schnitte: West+Mitte, schematisch, Ost Zweitafel aus Master v41 (v11)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-13T20:52:00+01:00",
+   "time": "2026-11-13T20:52:00+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Lageplan: Freiraum Vorplatz + Innenhof, Analyse und drei Optionen (v1)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-13T19:54:19+01:00",
+   "time": "2026-11-13T19:54:19+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: 2D-Master v40 (Raumtexte, Flächenwerte, Brücke Variante B, Galerietreppe J)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-13T17:03:35+01:00",
+   "time": "2026-11-13T17:03:35+01:00",
+   "who": "andis",
+   "msg": "Board pen: Fläche tool - click a polygon, area in m² from the plan scale (same 1:N / calibration as Messen)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-13T11:34:05+01:00",
+   "time": "2026-11-13T11:34:05+01:00",
+   "who": "andis",
+   "msg": "Entwurf: Schnitte v9, Axo explodiert v7, Lageplan-Entwurf v2; überholte Pläne archiviert",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-13T09:38:15+01:00",
+   "time": "2026-11-13T09:38:15+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: 2D-Master v35 (Atriumtreppen EG-1.OG 22 Stg)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-13T08:55:57+01:00",
+   "time": "2026-11-13T08:55:57+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: 2D-Master v34 (Nordkerne Steigungen je Geschoss)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-12T20:06:26+01:00",
+   "time": "2026-11-12T20:06:26+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: 2D-Master v33 (Aufbau bis K3, Rampenumrisse)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-12T19:36:17+01:00",
+   "time": "2026-11-12T19:36:17+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: 2D-Master v32 (Höhen, Aufstockung eingerückt, Aufbau Anbau, Fugen 2.OG)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-12T18:45:42+01:00",
+   "time": "2026-11-12T18:45:42+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: 2D-Master v31 (Nordkerne offen, Magazin-Glasturm, WC 2.OG/3.OG, Westflügel 2.OG)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-12T18:05:19+01:00",
+   "time": "2026-11-12T18:05:19+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: 2D-Master v30 (EG Süd, WC 2.OG, Atriumtreppen 3.OG)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-12T17:17:02+01:00",
+   "time": "2026-11-12T17:17:02+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: 2D-Master v29 (WC-Block OG, 3.OG Atrium)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-12T16:22:04+01:00",
+   "time": "2026-11-12T16:22:04+01:00",
+   "who": "andis",
+   "msg": "Board: Achsen toggle next to Zeichnen in the fullscreen PDF view (hides the PDF layer Achsraster)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-12T16:15:06+01:00",
+   "time": "2026-11-12T16:15:06+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: 2D-Master v27 (Aufzüge an den offenen Treppen)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-12T15:49:34+01:00",
+   "time": "2026-11-12T15:49:34+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: 2D-Master v26 (Kern K3 wie v22, Lichthof-Nordkante y 39,2)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-12T15:27:23+01:00",
+   "time": "2026-11-12T15:27:23+01:00",
+   "who": "andis",
+   "msg": "Board pen: Messen tool - dimension line with length from the plan scale (1:N field, read from M1-xxx in the file name, or calibrated on a known dimension)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-12T15:21:00+01:00",
+   "time": "2026-11-12T15:21:00+01:00",
+   "who": "andis",
+   "msg": "Board pen: layers (show/hide, order, rename), selection (click, frame, move, restyle, delete), undo for every change; a new shape stays selected so fill/colour/width still apply",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-12T14:43:42+01:00",
+   "time": "2026-11-12T14:43:42+01:00",
+   "who": "andis",
+   "msg": "Board: pen in fullscreen view - draw lines and filled rectangles on plans, save as PNG",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-12T14:40:43+01:00",
+   "time": "2026-11-12T14:40:43+01:00",
+   "who": "andis",
+   "msg": "Entwurf-Grundrisse: 2D-Master v24 (A3, M 1:300) statt v8; Stand 2026-11-12",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-11T20:39:56+01:00",
+   "time": "2026-11-11T20:39:56+01:00",
+   "who": "andis",
+   "msg": "Vorplatz und Hof: 20 green forecourts and park-edge buildings, a plan or top view for every reference",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-11T20:10:09+01:00",
+   "time": "2026-11-11T20:10:09+01:00",
+   "who": "andis",
+   "msg": "Add library forecourt and courtyard references (Vorplatz und Hof)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-11T20:01:07+01:00",
+   "time": "2026-11-11T20:01:07+01:00",
+   "who": "andis",
+   "msg": "Board: Raumpilot Wohnen im Raumpilot-Stapel",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-11T19:55:05+01:00",
+   "time": "2026-11-11T19:55:05+01:00",
+   "who": "andis",
+   "msg": "Board: Raumpilot (Grundlagen, Lernen, Arbeiten) als Stapel in Referenzen",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-11T16:11:27+01:00",
+   "time": "2026-11-11T16:11:27+01:00",
+   "who": "andis",
+   "msg": "Board: Entwurf-Grundrisse eine Reihe pro Geschoss, Geschoss-Labels links",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-11T16:02:06+01:00",
+   "time": "2026-11-11T16:02:06+01:00",
+   "who": "andis",
+   "msg": "Hängeplan: Zwischenkolloquium 17.11., 12 Platzhalter-Blätter (A2/A1) auf der Wand",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-11T14:36:52+01:00",
+   "time": "2026-11-11T14:36:52+01:00",
+   "who": "andis",
+   "msg": "Board: Skalier-Griff an der Bildecke, bei jedem Zoom gleich groß, bei Auswahl sichtbar",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-11T14:36:03+01:00",
+   "time": "2026-11-11T14:36:03+01:00",
+   "who": "andis",
+   "msg": "Board: Hängeplan-Wand (Snapping, echte Papiergröße), Rechtsklick ersetzt Datei",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-11T14:34:52+01:00",
+   "time": "2026-11-11T14:34:52+01:00",
+   "who": "andis",
+   "msg": "Hochgeladen: grafik.png",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-11T14:33:49+01:00",
+   "time": "2026-11-11T14:33:49+01:00",
+   "who": "andis",
+   "msg": "Board: Karten auswählen, mit Strg+C/V kopieren",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-11T14:31:45+01:00",
+   "time": "2026-11-11T14:31:45+01:00",
+   "who": "andis",
+   "msg": "Board: Dateien per Strg+V und +-Button hochladen",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-10T15:13:56+01:00",
+   "time": "2026-11-10T15:13:56+01:00",
+   "who": "andis",
+   "msg": "Board: Lageplan Entwurf (Skizze, Ausschnitt A3, Zoom TIB 1:100 A0), 2026-11-10",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-10T14:35:24+01:00",
+   "time": "2026-11-10T14:35:24+01:00",
+   "who": "andis",
+   "msg": "Board: Grundrisse A3 neu (2.OG Fuge geschlossen, Luftraum als eine Fläche, Nutzungsflächen ohne Nähte)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-10T14:03:10+01:00",
+   "time": "2026-11-10T14:03:10+01:00",
+   "who": "andis",
+   "msg": "Board: Schnitt Ost Verbindung Bestand/Anbau M 1:200 (2026-11-10), Stand ergänzt",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-10T13:16:25+01:00",
+   "time": "2026-11-10T13:16:25+01:00",
+   "who": "andis",
+   "msg": "Board: Grundrisse 2.UG-3.OG A3 1:300 (Planstand 2026-11-10), Extrusion Anbau STL; Umbau 2026-11-03 archiviert",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-09T22:32:43+01:00",
+   "time": "2026-11-09T22:32:43+01:00",
+   "who": "andis",
+   "msg": "Add five practical building-connection references",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-09T21:17:33+01:00",
+   "time": "2026-11-09T21:17:33+01:00",
+   "who": "andis",
+   "msg": "Add ten direct-extension references with project photos and drawings",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-09T20:44:25+01:00",
+   "time": "2026-11-09T20:44:25+01:00",
+   "who": "andis",
+   "msg": "Add illustrated floor-level connection precedents to TIB board",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-09T15:28:10+01:00",
+   "time": "2026-11-09T15:28:10+01:00",
+   "who": "andis",
+   "msg": "Kempe-Thill-Seite auf main: eigene Kachel links vom Zeitplan, lädt erst beim Klick",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-09T15:20:05+01:00",
+   "time": "2026-11-09T15:20:05+01:00",
+   "who": "andis",
+   "msg": "Board: Download auch in Stapeln, Dateiname + Datum in der Großansicht, Titelleiste fixiert",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-09T15:13:09+01:00",
+   "time": "2026-11-09T15:13:09+01:00",
+   "who": "andis",
+   "msg": "Bearbeitung: Jan Andis Böhm, Luca Ingui",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-09T15:11:26+01:00",
+   "time": "2026-11-09T15:11:26+01:00",
+   "who": "andis",
+   "msg": "Wissensbasis: llms.txt, README, konzept/stand.md; Volumenstudie ins Archiv",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-09T14:53:03+01:00",
+   "time": "2026-11-09T14:53:03+01:00",
+   "who": "andis",
+   "msg": "Board: Download-Link unter jeder Kachel",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-03T14:51:08+01:00",
+   "time": "2026-11-03T14:51:08+01:00",
+   "who": "andis",
+   "msg": "Referenzen: 6 Bibliotheken + Hospital San Pedro (Arkowall) als A3-Blätter groß neben der Referenzseite",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-03T14:42:52+01:00",
+   "time": "2026-11-03T14:42:52+01:00",
+   "who": "andis",
+   "msg": "Planstand 03.11.: Entwurf Grundrisse, Lageplan, Erweiterung, Axo + Möbelbestand v5 groß auf dem Board",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-02T18:21:20+01:00",
+   "time": "2026-11-02T18:21:20+01:00",
+   "who": "andis",
+   "msg": "Referenzen: filter by stars (unrated, 1-5)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-02T17:50:39+01:00",
+   "time": "2026-11-02T17:50:39+01:00",
+   "who": "andis",
+   "msg": "Referenzen: 91 projects - 13 left-out ones now with plans, 24 new (Kempe Thill, As Found, TIB questions), Divisare/BauNetz link per project",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-02T17:32:55+01:00",
+   "time": "2026-11-02T17:32:55+01:00",
+   "who": "andis",
+   "msg": "Möbelbestand: furniture inventory A3 sheet, furnished plans (UG2-OG2), CAD + item list on the board",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-02T12:03:07+01:00",
+   "time": "2026-11-02T12:03:07+01:00",
+   "who": "andis",
+   "msg": "Lageplan v4, Schnitt v5 + Schnitt-B v2 on the board; cards and stacks sorted newest first",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-02T11:54:55+01:00",
+   "time": "2026-11-02T11:54:55+01:00",
+   "who": "andis",
+   "msg": "3D-Modelle: final Tragwerk Rhino model (tib_rv_190_tragwerk_final.3dm)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-02T11:31:55+01:00",
+   "time": "2026-11-02T11:31:55+01:00",
+   "who": "andis",
+   "msg": "Photo stacks: WhatsApp photos placed next to the same-spot photo (DINOv2 match), unmatched ones stay last",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-02T11:12:16+01:00",
+   "time": "2026-11-02T11:12:16+01:00",
+   "who": "andis",
+   "msg": "Photo stacks sorted by capture time (EXIF, else date in the name, else file date)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-02T10:54:46+01:00",
+   "time": "2026-11-02T10:54:46+01:00",
+   "who": "andis",
+   "msg": "Fotos: 63 Pixel photos (21./27.10.) and the 4 remaining WhatsApp photos, duplicates removed",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-02T10:32:39+01:00",
+   "time": "2026-11-02T10:32:39+01:00",
+   "who": "andis",
+   "msg": "Fotos: 85 photos from the 2026-11-02 WhatsApp upload, sorted into Innen, Details, Innenhöfe, Fassade",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-02T10:31:22+01:00",
+   "time": "2026-11-02T10:31:22+01:00",
+   "who": "andis",
+   "msg": "Pan the board with middle-mouse drag",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-01T12:17:32+01:00",
+   "time": "2026-11-01T12:17:32+01:00",
+   "who": "andis",
+   "msg": "Referenzen: 15 more libraries with an atrium (4 with architecture awards), 54 in total",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-11-01T12:00:22+01:00",
+   "time": "2026-11-01T12:00:22+01:00",
+   "who": "andis",
+   "msg": "Referenzen: stars + notes per project, shared via ratings.json in the repo",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T23:15:19+01:00",
+   "time": "2026-10-31T23:15:19+01:00",
+   "who": "andis",
+   "msg": "Board: lock button instead of ?edit; Uni plans back in one box, plain section names",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T23:09:53+01:00",
+   "time": "2026-10-31T23:09:53+01:00",
+   "who": "andis",
+   "msg": "Board edit mode: Strg+Z undoes moves, resizes, renames and uploads",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T22:56:05+01:00",
+   "time": "2026-10-31T22:56:05+01:00",
+   "who": "andis",
+   "msg": "Board follows the new folder structure: 7 chapters, Grundlagen left, Entwurf right",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T22:29:50+01:00",
+   "time": "2026-10-31T22:29:50+01:00",
+   "who": "andis",
+   "msg": "Board: live editing for several people (?edit) with drag-and-drop upload",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T22:22:14+01:00",
+   "time": "2026-10-31T22:22:14+01:00",
+   "who": "andis",
+   "msg": "Board: 3D-Druck split into Bestand and Entwurf; Zeitplan with equal day cells and red X",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T22:03:03+01:00",
+   "time": "2026-10-31T22:03:03+01:00",
+   "who": "andis",
+   "msg": "Board: Zeitplan as a big live calendar left of everything; stack previews show whole images",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T15:50:09+01:00",
+   "time": "2026-10-31T15:50:09+01:00",
+   "who": "andis",
+   "msg": "Board: Schnitte main image is the v4 Skizze section (lighter small trees)",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T15:36:09+01:00",
+   "time": "2026-10-31T15:36:09+01:00",
+   "who": "andis",
+   "msg": "Board: Schnitte leads with the Skizze urban section, other styles in one box",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T14:07:45+01:00",
+   "time": "2026-10-31T14:07:45+01:00",
+   "who": "andis",
+   "msg": "Board: Lageplan shows only the Skizze style, other styles in one box; one Ältere-Versionen stack per section",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T13:26:52+01:00",
+   "time": "2026-10-31T13:26:52+01:00",
+   "who": "andis",
+   "msg": "Board: Bestand · Pläne Uni as one box in Aufgabenstellung",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T13:18:30+01:00",
+   "time": "2026-10-31T13:18:30+01:00",
+   "who": "andis",
+   "msg": "Board order per Andis: Aufgabenstellung, Pläne, Ansichten, Details, 3D, Analyse, Fotos, Referenzen; Entwurf · Volumenstudien and Bestand in side columns",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T13:10:18+01:00",
+   "time": "2026-10-31T13:10:18+01:00",
+   "who": "andis",
+   "msg": "Board order: Analyse on top, Bestand plans in a side column next to Grundrisse, Referenzen last",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T12:59:30+01:00",
+   "time": "2026-10-31T12:59:30+01:00",
+   "who": "andis",
+   "msg": "Referenzen tile: content-hashed preview name so browsers drop the cached old tile",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T12:54:32+01:00",
+   "time": "2026-10-31T12:54:32+01:00",
+   "who": "andis",
+   "msg": "Referenzen tile: page layout preview, 4x larger on the board",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-31T12:50:01+01:00",
+   "time": "2026-10-31T12:50:01+01:00",
+   "who": "andis",
+   "msg": "Referenzen page: 39 library references (EG, Regelgeschoss, Schnitt, 3 photos) aligned for comparison",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-30T18:16:47+01:00",
+   "time": "2026-10-30T18:16:47+01:00",
+   "who": "andis",
+   "msg": "Historic plan archive 1960-2013 added to Bestand",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-30T18:05:00+01:00",
+   "time": "2026-10-30T18:05:00+01:00",
+   "who": "andis",
+   "msg": "Plans and analysis split, 1961 furniture plan added",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-30T17:32:01+01:00",
+   "time": "2026-10-30T17:32:01+01:00",
+   "who": "andis",
+   "msg": "Board layout: bigger section titles, bigger photo stacks",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-30T16:33:07+01:00",
+   "time": "2026-10-30T16:33:07+01:00",
+   "who": "andis",
+   "msg": "Photos: one day + one night view per perspective",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-30T16:20:58+01:00",
+   "time": "2026-10-30T16:20:58+01:00",
+   "who": "andis",
+   "msg": "Photos sorted by topic, model reference photos added",
+   "files": [],
+   "hist": true
+  },
+  {
+   "id": "andis:2026-10-30T15:00:17+01:00",
+   "time": "2026-10-30T15:00:17+01:00",
+   "who": "andis",
+   "msg": "TIB board: whiteboard of all thesis plans, models and photos",
+   "files": [],
+   "hist": true
   }
  ]
 }
