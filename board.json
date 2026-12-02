@@ -42621,6 +42621,44 @@
    "w": 1200
   },
   {
+   "id": "up:Andis/2026-12-02_1648/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v17_Schatten.pdf",
+   "kind": "pdf",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v17 Schatten",
+   "ext": "pdf",
+   "size": 2114840,
+   "date": "02.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/cf5e7ceb5f764f9fb11e/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cf5e7ceb5f764f9fb11e/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cf5e7ceb5f764f9fb11e/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/ec2c6adcb95d3dd0.webp",
+   "ar": 0.7064,
+   "msg": "Fassadenschnitt M 1:50 v17 mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas wirft keinen Schatten; zusätzlich zur Fassung ohne Schatten",
+   "x": 9200,
+   "y": -29210,
+   "w": 848
+  },
+  {
+   "id": "up:Andis/2026-12-02_1648/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v17_Schatten.pdf",
+   "kind": "pdf",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v17 Schatten",
+   "ext": "pdf",
+   "size": 2112366,
+   "date": "02.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/dcfc00290add4329b306/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dcfc00290add4329b306/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dcfc00290add4329b306/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/b20798d6e4e4d554.webp",
+   "ar": 0.7064,
+   "msg": "Fassadenschnitt M 1:50 v17 mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas wirft keinen Schatten; zusätzlich zur Fassung ohne Schatten",
+   "x": 10108,
+   "y": -29210,
+   "w": 848
+  },
+  {
    "id": "up:Andis/2026-12-02_1642/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v109.3dm",
    "kind": "file",
    "title": "TIB Entwurf Detailmodell Anbau-Aufstockung-Fassade-v40 v109",
@@ -42633,7 +42671,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "3D-Modell v109 (Rhino 9): Glasvorhang Süd oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens +4,135 / +9,725, Druckmuster mitgeführt (v109); dazu seit v101: Gebäudefuge mit Doppelpfosten, Vorhang-Stoß und Raster Anbau, Konsolen und Glasdicke, Dämmung Magazin, Aufstockung Boden/Dach, Heizbank 1.OG; Ersetztes auf 06_Ersetzt",
-   "x": 9200,
+   "x": 11016,
    "y": -29210,
    "w": 1200
   },
@@ -42650,7 +42688,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "3D-Modell v109 (Rhino 9): Glasvorhang Süd oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens +4,135 / +9,725, Druckmuster mitgeführt (v109); dazu seit v101: Gebäudefuge mit Doppelpfosten, Vorhang-Stoß und Raster Anbau, Konsolen und Glasdicke, Dämmung Magazin, Aufstockung Boden/Dach, Heizbank 1.OG; Ersetztes auf 06_Ersetzt",
-   "x": 10460,
+   "x": 12276,
    "y": -29210,
    "w": 1200
   },
@@ -42669,8 +42707,8 @@
    "thumb": "thumbs/up/608ec41585176e88.webp",
    "ar": 1.4157,
    "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 11720,
-   "y": -29210,
+   "x": 9200,
+   "y": -27900,
    "w": 1699
   },
   {
@@ -42688,7 +42726,7 @@
    "thumb": "thumbs/up/5447597252c59440.webp",
    "ar": 1.4157,
    "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 9200,
+   "x": 10959,
    "y": -27900,
    "w": 1699
   },
@@ -42707,8 +42745,8 @@
    "thumb": "thumbs/up/c1f374e2eadecb7b.webp",
    "ar": 1.4157,
    "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 10959,
-   "y": -27900,
+   "x": 9200,
+   "y": -26590,
    "w": 1699
   },
   {
@@ -42726,7 +42764,7 @@
    "thumb": "thumbs/up/43951026a9c13518.webp",
    "ar": 1.4157,
    "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 9200,
+   "x": 10959,
    "y": -26590,
    "w": 1699
   },
@@ -42745,8 +42783,8 @@
    "thumb": "thumbs/up/ad76f25121f9cd81.webp",
    "ar": 1.4157,
    "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 10959,
-   "y": -26590,
+   "x": 9200,
+   "y": -25280,
    "w": 1699
   },
   {
@@ -42764,7 +42802,7 @@
    "thumb": "thumbs/up/32d2848556a6dcfe.webp",
    "ar": 1.4157,
    "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 9200,
+   "x": 10959,
    "y": -25280,
    "w": 1699
   },
@@ -42783,8 +42821,8 @@
    "thumb": "thumbs/up/146f7739f2387a88.webp",
    "ar": 1.4157,
    "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 10959,
-   "y": -25280,
+   "x": 9200,
+   "y": -23970,
    "w": 1699
   },
   {
@@ -42802,7 +42840,7 @@
    "thumb": "thumbs/up/b7059b1c149bf879.webp",
    "ar": 1.4157,
    "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 9200,
+   "x": 10959,
    "y": -23970,
    "w": 1699
   },
@@ -42821,8 +42859,8 @@
    "thumb": "thumbs/up/9aac1c9d4ee3e1b5.webp",
    "ar": 1.4157,
    "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 10959,
-   "y": -23970,
+   "x": 9200,
+   "y": -22660,
    "w": 1699
   },
   {
@@ -42840,7 +42878,7 @@
    "thumb": "thumbs/up/b050a2d44eb03ced.webp",
    "ar": 1.4157,
    "msg": "Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer)",
-   "x": 9200,
+   "x": 10959,
    "y": -22660,
    "w": 1699
   },
@@ -42859,8 +42897,8 @@
    "thumb": "thumbs/up/770223f5b89ca19d.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108",
-   "x": 10959,
-   "y": -22660,
+   "x": 9200,
+   "y": -21350,
    "w": 1699
   },
   {
@@ -42878,7 +42916,7 @@
    "thumb": "thumbs/up/f03a709a976c0e2d.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108",
-   "x": 9200,
+   "x": 10959,
    "y": -21350,
    "w": 1699
   },
@@ -42897,8 +42935,8 @@
    "thumb": "thumbs/up/e085ea9f7f428e10.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108",
-   "x": 10959,
-   "y": -21350,
+   "x": 9200,
+   "y": -20040,
    "w": 1699
   },
   {
@@ -42916,7 +42954,7 @@
    "thumb": "thumbs/up/70d8e7de0f644cd3.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108",
-   "x": 9200,
+   "x": 10959,
    "y": -20040,
    "w": 1699
   },
@@ -42935,8 +42973,8 @@
    "thumb": "thumbs/up/811c6c669e8e006d.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108",
-   "x": 10959,
-   "y": -20040,
+   "x": 9200,
+   "y": -18730,
    "w": 1699
   },
   {
@@ -42954,7 +42992,7 @@
    "thumb": "thumbs/up/133553efa3328a8e.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108",
-   "x": 9200,
+   "x": 10959,
    "y": -18730,
    "w": 1699
   },
@@ -42973,7 +43011,7 @@
    "thumb": "thumbs/up/fb195ecd9ed55322.webp",
    "ar": 0.7064,
    "msg": "Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF",
-   "x": 10959,
+   "x": 12718,
    "y": -18730,
    "w": 848
   },
@@ -42992,8 +43030,8 @@
    "thumb": "thumbs/up/a054cc76cd21aa4f.webp",
    "ar": 0.7064,
    "msg": "Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF",
-   "x": 11867,
-   "y": -18730,
+   "x": 9200,
+   "y": -17420,
    "w": 848
   },
   {
@@ -43009,8 +43047,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF",
-   "x": 12775,
-   "y": -18730,
+   "x": 10108,
+   "y": -17420,
    "w": 1200
   },
   {
@@ -43026,7 +43064,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 9200,
+   "x": 11368,
    "y": -17420,
    "w": 1200
   },
@@ -43043,7 +43081,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 10460,
+   "x": 12628,
    "y": -17420,
    "w": 1200
   },
@@ -43062,8 +43100,8 @@
    "thumb": "thumbs/up/bd2bc04339a2f54c.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 11720,
-   "y": -17420,
+   "x": 9200,
+   "y": -16110,
    "w": 1699
   },
   {
@@ -43081,7 +43119,7 @@
    "thumb": "thumbs/up/bedb5e7cac3fcadb.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -16110,
    "w": 1699
   },
@@ -43100,8 +43138,8 @@
    "thumb": "thumbs/up/14322949f7614892.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 10959,
-   "y": -16110,
+   "x": 9200,
+   "y": -14800,
    "w": 1699
   },
   {
@@ -43119,7 +43157,7 @@
    "thumb": "thumbs/up/fab0e325d081cc0c.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -14800,
    "w": 1699
   },
@@ -43136,7 +43174,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12718,
    "y": -14800,
    "w": 1200
   },
@@ -43153,8 +43191,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -14800,
+   "x": 9200,
+   "y": -13490,
    "w": 1200
   },
   {
@@ -43172,7 +43210,7 @@
    "thumb": "thumbs/up/fefd2e5b7f3ec5d1.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10460,
    "y": -13490,
    "w": 1699
   },
@@ -43189,7 +43227,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12219,
    "y": -13490,
    "w": 1200
   },
@@ -43208,8 +43246,8 @@
    "thumb": "thumbs/up/5376b8795200347c.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -13490,
+   "x": 9200,
+   "y": -12180,
    "w": 1699
   },
   {
@@ -43225,7 +43263,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -12180,
    "w": 1200
   },
@@ -43242,7 +43280,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10460,
+   "x": 12219,
    "y": -12180,
    "w": 1200
   },
@@ -43259,8 +43297,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 11720,
-   "y": -12180,
+   "x": 9200,
+   "y": -10870,
    "w": 1200
   },
   {
@@ -43278,7 +43316,7 @@
    "thumb": "thumbs/up/dd0174b99d23ccb1.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10460,
    "y": -10870,
    "w": 1699
   },
@@ -43297,7 +43335,7 @@
    "thumb": "thumbs/up/1fff98d95bce21b6.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12219,
    "y": -10870,
    "w": 1699
   },
@@ -43906,7 +43944,7 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=257",
+   "url": "html/changelog.html?n=258",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
