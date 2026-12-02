@@ -1,6 +1,45 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-02T16:40:31+01:00",
+   "time": "2026-12-02T16:40:31+01:00",
+   "who": "andis",
+   "msg": "Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF",
+   "files": [
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v17.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1640/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v17.pdf",
+     "size": 2103005,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f691b8bf337345ec9555/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/f691b8bf337345ec9555/?dl=1",
+     "thumb": "thumbs/up/fb195ecd9ed55322.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v17.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1640/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v17.pdf",
+     "size": 2099537,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht_sw.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5594be64df65435a9dff/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/5594be64df65435a9dff/?dl=1",
+     "thumb": "thumbs/up/a054cc76cd21aa4f.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v17.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1640/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v17.dxf",
+     "size": 8802734,
+     "kind": "file",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6856afe700d14a6990e7/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/6856afe700d14a6990e7/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-02T15:00:18+01:00",
    "time": "2026-12-02T15:00:18+01:00",
    "who": "luca",
