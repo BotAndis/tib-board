@@ -1,6 +1,80 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-02T16:51:02+01:00",
+   "time": "2026-12-02T16:51:02+01:00",
+   "who": "andis",
+   "msg": "BASIS ohne Schatten – Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108. Schattenfassungen darunter als Zusatz.",
+   "files": [
+    {
+     "name": "TIB_Ansichten_M1-200_Baeume-transparent_v35.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1651/TIB_Ansichten_M1-200_Baeume-transparent_v35.pdf",
+     "size": 4223522,
+     "kind": "pdf",
+     "key": "tib_ansichten_m1-200_baeume-transparent.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8f293b6dc8dd43389a19/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/8f293b6dc8dd43389a19/?dl=1",
+     "thumb": "thumbs/up/23fe4f3ab4cbcb83.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1651/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35.pdf",
+     "size": 4225770,
+     "kind": "pdf",
+     "key": "tib_ansichten_m1-200_baeume-transparent_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e9cbac2b5624425e903c/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e9cbac2b5624425e903c/?dl=1",
+     "thumb": "thumbs/up/85df4bb64abd288e.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_2_Brekzie.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1651/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_2_Brekzie.pdf",
+     "size": 8401184,
+     "kind": "pdf",
+     "key": "tib_ansichten_m1-200_baeume-transparent_rotschwarz_v35_2_brekzie.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/99d3b9ff5c3543239355/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/99d3b9ff5c3543239355/?dl=1",
+     "thumb": "thumbs/up/3c9ac9f36ff7f456.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_2_Fassadencollage.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1651/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_2_Fassadencollage.pdf",
+     "size": 9985872,
+     "kind": "pdf",
+     "key": "tib_ansichten_m1-200_baeume-transparent_rotschwarz_v35_2_fassadencollage.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/21bc01655f424f5e96da/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/21bc01655f424f5e96da/?dl=1",
+     "thumb": "thumbs/up/fca4be6b610c14a9.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_2_Marmorierung.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1651/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_2_Marmorierung.pdf",
+     "size": 9985868,
+     "kind": "pdf",
+     "key": "tib_ansichten_m1-200_baeume-transparent_rotschwarz_v35_2_marmorierung.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5ab05b06713d449eb71d/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/5ab05b06713d449eb71d/?dl=1",
+     "thumb": "thumbs/up/f265a53a50fac158.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_2_Marmormuster.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1651/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_2_Marmormuster.pdf",
+     "size": 9985873,
+     "kind": "pdf",
+     "key": "tib_ansichten_m1-200_baeume-transparent_rotschwarz_v35_2_marmormuster.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0673db24c3b14dd187e2/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0673db24c3b14dd187e2/?dl=1",
+     "thumb": "thumbs/up/b772d04e9fdd8099.webp",
+     "ar": 1.4157
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-02T16:50:21+01:00",
    "time": "2026-12-02T16:50:21+01:00",
    "who": "andis",
