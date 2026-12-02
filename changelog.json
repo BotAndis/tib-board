@@ -1,6 +1,146 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-02T16:48:48+01:00",
+   "time": "2026-12-02T16:48:48+01:00",
+   "who": "andis",
+   "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
+   "files": [
+    {
+     "name": "TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_Schatten.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1648-2/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v35_Schatten.pdf",
+     "size": 4257898,
+     "kind": "pdf",
+     "key": "tib_ansichten_m1-200_baeume-transparent_rotschwarz_v35_schatten.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3a3b68c767694941bdfb/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3a3b68c767694941bdfb/?dl=1",
+     "thumb": "thumbs/up/6a02b5a4f13bf259.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Ansichten_M1-200_Baeume-transparent_v35_Schatten.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1648-2/TIB_Ansichten_M1-200_Baeume-transparent_v35_Schatten.pdf",
+     "size": 4255650,
+     "kind": "pdf",
+     "key": "tib_ansichten_m1-200_baeume-transparent_v35_schatten.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f6da904464164e9ab3ae/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/f6da904464164e9ab3ae/?dl=1",
+     "thumb": "thumbs/up/ea60152b8fe21669.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v61_Schatten.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1648-2/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v61_Schatten.pdf",
+     "size": 176345,
+     "kind": "pdf",
+     "key": "tib_schnitt-ost_zweitafel_m1-200_rotschwarz_v61_schatten.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ab6a69b678164cfcbc0e/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/ab6a69b678164cfcbc0e/?dl=1",
+     "thumb": "thumbs/up/e4056dd65f495509.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v61s_Schatten.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1648-2/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v61s_Schatten.pdf",
+     "size": 257911,
+     "kind": "pdf",
+     "key": "tib_schnitt-ost_zweitafel_m1-200_rotschwarz_v61s_schatten.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/60ae2cead1f940e89395/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/60ae2cead1f940e89395/?dl=1",
+     "thumb": "thumbs/up/06c2f971e14e8ca5.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_RotSchwarz_v61b_Schatten.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1648-2/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_RotSchwarz_v61b_Schatten.pdf",
+     "size": 815654,
+     "kind": "pdf",
+     "key": "tib_schnitt-ost_zweitafel_m1-200_umgebung_rotschwarz_v61b_schatten.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e0adc06fc5094ecf859b/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e0adc06fc5094ecf859b/?dl=1",
+     "thumb": "thumbs/up/442cb5765da9890d.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_RotSchwarz_v61sb_Schatten.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1648-2/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_RotSchwarz_v61sb_Schatten.pdf",
+     "size": 896981,
+     "kind": "pdf",
+     "key": "tib_schnitt-ost_zweitafel_m1-200_umgebung_rotschwarz_v61sb_schatten.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cfc661cc67724c7482fe/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/cfc661cc67724c7482fe/?dl=1",
+     "thumb": "thumbs/up/ef64a39114c20c8b.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v61_Schatten.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1648-2/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v61_Schatten.pdf",
+     "size": 277724,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_m1-200_rotschwarz_v61_schatten.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3028e870ef054af689d9/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3028e870ef054af689d9/?dl=1",
+     "thumb": "thumbs/up/fa089704a13e7b1c.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v61s_Schatten.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1648-2/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v61s_Schatten.pdf",
+     "size": 277724,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_m1-200_rotschwarz_v61s_schatten.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/925b7f7f0e1a43239d8d/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/925b7f7f0e1a43239d8d/?dl=1",
+     "thumb": "thumbs/up/7088ebab7a09c626.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_M1-200_Umgebung_RotSchwarz_v61b_Schatten.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1648-2/TIB_Schnitt_West+Mitte_M1-200_Umgebung_RotSchwarz_v61b_Schatten.pdf",
+     "size": 2911501,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_m1-200_umgebung_rotschwarz_v61b_schatten.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a459abd82277450cb088/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a459abd82277450cb088/?dl=1",
+     "thumb": "thumbs/up/da6432e04e218ece.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_M1-200_Umgebung_RotSchwarz_v61sb_Schatten.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1648-2/TIB_Schnitt_West+Mitte_M1-200_Umgebung_RotSchwarz_v61sb_Schatten.pdf",
+     "size": 2911501,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_m1-200_umgebung_rotschwarz_v61sb_schatten.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0f1837b1483a431d9da3/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0f1837b1483a431d9da3/?dl=1",
+     "thumb": "thumbs/up/cc7d5cbe5a29c888.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v61_Schatten.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1648-2/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v61_Schatten.pdf",
+     "size": 75067,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_schematisch_m1-200_rotschwarz_v61_schatten.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e7d191b580134955a5bb/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e7d191b580134955a5bb/?dl=1",
+     "thumb": "thumbs/up/cc4578c31562de9b.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v61s_Schatten.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-02_1648-2/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v61s_Schatten.pdf",
+     "size": 75067,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_schematisch_m1-200_rotschwarz_v61s_schatten.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/950b7d8b67ca4f329e07/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/950b7d8b67ca4f329e07/?dl=1",
+     "thumb": "thumbs/up/19f2c53f15d59074.webp",
+     "ar": 1.4157
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-02T16:48:30+01:00",
    "time": "2026-12-02T16:48:30+01:00",
    "who": "andis",
