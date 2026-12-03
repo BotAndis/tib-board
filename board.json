@@ -41390,6 +41390,91 @@
    "section": "Hängeplan"
   },
   {
+   "id": "up:Luca/2026-12-03_1501/TIB_Fassadenschnitt_Druckmodell_M1-25_v1.3dm",
+   "kind": "file",
+   "title": "TIB Fassadenschnitt Druckmodell M1-25 v1",
+   "ext": "3dm",
+   "size": 754311,
+   "date": "03.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/860f4dc000ad44de9c50/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/860f4dc000ad44de9c50/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/860f4dc000ad44de9c50/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
+   "x": 0,
+   "y": -37070,
+   "w": 1200
+  },
+  {
+   "id": "up:Luca/2026-12-03_1501/plate_01.3mf",
+   "kind": "file",
+   "title": "plate 01",
+   "ext": "3mf",
+   "size": 261468,
+   "date": "03.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/01966eae53f840abadfc/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/01966eae53f840abadfc/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/01966eae53f840abadfc/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
+   "x": 1260,
+   "y": -37070,
+   "w": 1200
+  },
+  {
+   "id": "up:Luca/2026-12-03_1501/ACR-1_TIB_Fassadenschnitt_Glas_M1-25_v1.dxf",
+   "kind": "file",
+   "title": "ACR-1 TIB Fassadenschnitt Glas M1-25 v1",
+   "ext": "dxf",
+   "size": 4508754,
+   "date": "03.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/0d2dc5fad63c46bb92f5/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0d2dc5fad63c46bb92f5/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0d2dc5fad63c46bb92f5/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
+   "x": 2520,
+   "y": -37070,
+   "w": 1200
+  },
+  {
+   "id": "up:Luca/2026-12-03_1501/ACR-1_TIB_Fassadenschnitt_Glas-Fenster_M1-25_v1.dxf",
+   "kind": "file",
+   "title": "ACR-1 TIB Fassadenschnitt Glas-Fenster M1-25 v1",
+   "ext": "dxf",
+   "size": 30567,
+   "date": "03.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/cf1c630a09e945a1b468/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cf1c630a09e945a1b468/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cf1c630a09e945a1b468/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
+   "x": 3780,
+   "y": -37070,
+   "w": 1200
+  },
+  {
+   "id": "up:Luca/2026-12-03_1501/Druckplan_v1.md",
+   "kind": "file",
+   "title": "Druckplan v1",
+   "ext": "md",
+   "size": 7556,
+   "date": "03.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/70ad2be64e5041c08b18/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/70ad2be64e5041c08b18/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/70ad2be64e5041c08b18/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
+   "x": 0,
+   "y": -35760,
+   "w": 1200
+  },
+  {
    "id": "up:Luca/2026-12-02_1836/TIB_Fassadenschnitt_Ausschnitt3D_v1.3dm",
    "kind": "file",
    "title": "TIB Fassadenschnitt Ausschnitt3D v1",
@@ -41402,8 +41487,8 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
-   "x": 0,
-   "y": -37070,
+   "x": 1260,
+   "y": -35760,
    "w": 1200
   },
   {
@@ -41419,8 +41504,8 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
-   "x": 1260,
-   "y": -37070,
+   "x": 2520,
+   "y": -35760,
    "w": 1200
   },
   {
@@ -41438,8 +41523,8 @@
    "thumb": "thumbs/up/26a5f81b79676f7e.webp",
    "ar": 0.7064,
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
-   "x": 2520,
-   "y": -37070,
+   "x": 3780,
+   "y": -35760,
    "w": 848
   },
   {
@@ -41457,8 +41542,8 @@
    "thumb": "thumbs/up/e461c8c9e1182137.webp",
    "ar": 0.7064,
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
-   "x": 3428,
-   "y": -37070,
+   "x": 0,
+   "y": -34450,
    "w": 848
   },
   {
@@ -41474,8 +41559,8 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
-   "x": 0,
-   "y": -35760,
+   "x": 908,
+   "y": -34450,
    "w": 1200
   },
   {
@@ -41491,8 +41576,8 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "msg": "3D-Modell v104 (Rhino 8), aktueller Stand mit der Gegenseite Wilhelm-Busch-Straße (Fahrbahn, Gehweg, Parkstreifen Granit, Bordstein, Backsteinmauer, Zaun, Ausstattung) und Haltestelle Schneiderberg/W.-Busch-Museum; dazu Sitzring/Sitzmauer auf Pflaster eingebunden (v102), Betonstufe Innenhof geschlossen (v103), Hofbänke 0,63 tief bündig mit der Innenecke (v104), Datei gepurgt",
-   "x": 1260,
-   "y": -35760,
+   "x": 2168,
+   "y": -34450,
    "w": 1200
   },
   {
@@ -41508,8 +41593,8 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "msg": "3D-Modell v104 (Rhino 8), aktueller Stand mit der Gegenseite Wilhelm-Busch-Straße (Fahrbahn, Gehweg, Parkstreifen Granit, Bordstein, Backsteinmauer, Zaun, Ausstattung) und Haltestelle Schneiderberg/W.-Busch-Museum; dazu Sitzring/Sitzmauer auf Pflaster eingebunden (v102), Betonstufe Innenhof geschlossen (v103), Hofbänke 0,63 tief bündig mit der Innenecke (v104), Datei gepurgt",
-   "x": 2520,
-   "y": -35760,
+   "x": 3428,
+   "y": -34450,
    "w": 1200
   },
   {
@@ -41527,8 +41612,8 @@
    "thumb": "thumbs/up/0bfc02d1e51b4538.webp",
    "ar": 0.7782,
    "msg": "EG Bodenbeläge v4: neue Bäume aus Umgebungsplan, Bordstein hinter Sitzmauer entfernt, Weg 3,5 m parallel, Pflaster links + Ecke getauscht, Schraffur heller, Achsknöpfe weiß hinterlegt",
-   "x": 3780,
-   "y": -35760,
+   "x": 0,
+   "y": -33140,
    "w": 934
   },
   {
@@ -41544,8 +41629,8 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "msg": "EG Bodenbeläge v4: neue Bäume aus Umgebungsplan, Bordstein hinter Sitzmauer entfernt, Weg 3,5 m parallel, Pflaster links + Ecke getauscht, Schraffur heller, Achsknöpfe weiß hinterlegt",
-   "x": 0,
-   "y": -34450,
+   "x": 994,
+   "y": -33140,
    "w": 1200
   },
   {
@@ -41563,8 +41648,8 @@
    "thumb": "thumbs/up/6accaf1ed8538a66.webp",
    "ar": 0.7782,
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
-   "x": 1260,
-   "y": -34450,
+   "x": 2254,
+   "y": -33140,
    "w": 934
   },
   {
@@ -41582,8 +41667,8 @@
    "thumb": "thumbs/up/3709118b096dd408.webp",
    "ar": 0.7782,
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
-   "x": 2254,
-   "y": -34450,
+   "x": 3248,
+   "y": -33140,
    "w": 934
   },
   {
@@ -41601,8 +41686,8 @@
    "thumb": "thumbs/up/12beb6dc96eb8aa7.webp",
    "ar": 0.7778,
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
-   "x": 3248,
-   "y": -34450,
+   "x": 4242,
+   "y": -33140,
    "w": 933
   },
   {
@@ -41619,7 +41704,7 @@
    "section": "Upload · Luca",
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 0,
-   "y": -33140,
+   "y": -31830,
    "w": 1200
   },
   {
@@ -41638,7 +41723,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 1260,
-   "y": -33140,
+   "y": -31830,
    "w": 2134
   },
   {
@@ -41657,7 +41742,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 0,
-   "y": -31830,
+   "y": -30520,
    "w": 2134
   },
   {
@@ -41676,7 +41761,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 2194,
-   "y": -31830,
+   "y": -30520,
    "w": 2134
   },
   {
@@ -41695,7 +41780,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 0,
-   "y": -30520,
+   "y": -29210,
    "w": 2134
   },
   {
@@ -41714,7 +41799,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 2194,
-   "y": -30520,
+   "y": -29210,
    "w": 2134
   },
   {
@@ -41733,7 +41818,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 0,
-   "y": -29210,
+   "y": -27900,
    "w": 2134
   },
   {
@@ -41750,7 +41835,7 @@
    "section": "Upload · Luca",
    "msg": "EG Rot-Schwarz möbliert v10 als DXF (M 1:200, Master v90): Bäume als Kreise, Bänke im Innenhof symmetrisch; nur dieser Plan, keine überlagerten Layer",
    "x": 2194,
-   "y": -29210,
+   "y": -27900,
    "w": 1200
   },
   {
@@ -41767,7 +41852,7 @@
    "section": "Upload · Luca",
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 3454,
-   "y": -29210,
+   "y": -27900,
    "w": 1200
   },
   {
@@ -41786,7 +41871,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 0,
-   "y": -27900,
+   "y": -26590,
    "w": 2134
   },
   {
@@ -41805,7 +41890,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 2194,
-   "y": -27900,
+   "y": -26590,
    "w": 2134
   },
   {
@@ -41824,7 +41909,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 0,
-   "y": -26590,
+   "y": -25280,
    "w": 2134
   },
   {
@@ -41843,7 +41928,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 2194,
-   "y": -26590,
+   "y": -25280,
    "w": 2134
   },
   {
@@ -41862,7 +41947,7 @@
    "ar": 1.0,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 0,
-   "y": -25280,
+   "y": -23970,
    "w": 1200
   },
   {
@@ -41879,7 +41964,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 1260,
-   "y": -25280,
+   "y": -23970,
    "w": 1200
   },
   {
@@ -41896,7 +41981,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 2520,
-   "y": -25280,
+   "y": -23970,
    "w": 1200
   },
   {
@@ -41913,7 +41998,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 3780,
-   "y": -25280,
+   "y": -23970,
    "w": 1200
   },
   {
@@ -41930,7 +42015,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 0,
-   "y": -23970,
+   "y": -22660,
    "w": 1200
   },
   {
@@ -41949,7 +42034,7 @@
    "ar": 0.7782,
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 1260,
-   "y": -23970,
+   "y": -22660,
    "w": 934
   },
   {
@@ -41968,7 +42053,7 @@
    "ar": 0.7064,
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 2254,
-   "y": -23970,
+   "y": -22660,
    "w": 848
   },
   {
@@ -41985,7 +42070,7 @@
    "section": "Upload · Luca",
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 3162,
-   "y": -23970,
+   "y": -22660,
    "w": 1200
   },
   {
@@ -42002,7 +42087,7 @@
    "section": "Upload · Luca",
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 0,
-   "y": -22660,
+   "y": -21350,
    "w": 1200
   },
   {
@@ -42021,7 +42106,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 1260,
-   "y": -22660,
+   "y": -21350,
    "w": 848
   },
   {
@@ -42040,7 +42125,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 2168,
-   "y": -22660,
+   "y": -21350,
    "w": 848
   },
   {
@@ -42059,7 +42144,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 3076,
-   "y": -22660,
+   "y": -21350,
    "w": 848
   },
   {
@@ -42078,7 +42163,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 3984,
-   "y": -22660,
+   "y": -21350,
    "w": 848
   },
   {
@@ -42097,7 +42182,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 0,
-   "y": -21350,
+   "y": -20040,
    "w": 848
   },
   {
@@ -42116,7 +42201,7 @@
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
    "x": 908,
-   "y": -21350,
+   "y": -20040,
    "w": 934
   },
   {
@@ -42135,7 +42220,7 @@
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
    "x": 1902,
-   "y": -21350,
+   "y": -20040,
    "w": 934
   },
   {
@@ -42154,7 +42239,7 @@
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
    "x": 2896,
-   "y": -21350,
+   "y": -20040,
    "w": 934
   },
   {
@@ -42173,7 +42258,7 @@
    "ar": 1.4986,
    "msg": "Lageplan Dachaufsicht M 1:500 v1: Innenhof mit Bauminsel, Pflaster auf der ganzen Fläche, Rasen nach Punktschraffur, Westpark mit Sitzring und 5 neuen Bäumen",
    "x": 0,
-   "y": -20040,
+   "y": -18730,
    "w": 1798
   },
   {
@@ -42192,7 +42277,7 @@
    "ar": 0.7064,
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
    "x": 1858,
-   "y": -20040,
+   "y": -18730,
    "w": 848
   },
   {
@@ -42200,6 +42285,230 @@
    "kind": "stack",
    "title": "Ältere Versionen",
    "items": [
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_02.3mf",
+     "kind": "file",
+     "title": "plate 02",
+     "ext": "3mf",
+     "size": 527185,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/47f7611d141c4d8fab09/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/47f7611d141c4d8fab09/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/47f7611d141c4d8fab09/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_03.3mf",
+     "kind": "file",
+     "title": "plate 03",
+     "ext": "3mf",
+     "size": 1259230,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/39c8387075724815ad86/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/39c8387075724815ad86/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/39c8387075724815ad86/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_04.3mf",
+     "kind": "file",
+     "title": "plate 04",
+     "ext": "3mf",
+     "size": 541824,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/5a88ab6cdb6b427289eb/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5a88ab6cdb6b427289eb/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5a88ab6cdb6b427289eb/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_05.3mf",
+     "kind": "file",
+     "title": "plate 05",
+     "ext": "3mf",
+     "size": 1058268,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/1bc9f6fb97ae45b8be3b/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1bc9f6fb97ae45b8be3b/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1bc9f6fb97ae45b8be3b/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_06.3mf",
+     "kind": "file",
+     "title": "plate 06",
+     "ext": "3mf",
+     "size": 484882,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/342920a1491b484795b3/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/342920a1491b484795b3/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/342920a1491b484795b3/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_07.3mf",
+     "kind": "file",
+     "title": "plate 07",
+     "ext": "3mf",
+     "size": 1193483,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3bad2b9aeacb4c56b6e4/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3bad2b9aeacb4c56b6e4/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3bad2b9aeacb4c56b6e4/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_08.3mf",
+     "kind": "file",
+     "title": "plate 08",
+     "ext": "3mf",
+     "size": 370064,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/8e51cb351b5e4163bf34/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8e51cb351b5e4163bf34/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8e51cb351b5e4163bf34/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_09.3mf",
+     "kind": "file",
+     "title": "plate 09",
+     "ext": "3mf",
+     "size": 569812,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/59d2684966c34551b1c2/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/59d2684966c34551b1c2/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/59d2684966c34551b1c2/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_10.3mf",
+     "kind": "file",
+     "title": "plate 10",
+     "ext": "3mf",
+     "size": 948980,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/01f3595a70f640a6a5fc/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/01f3595a70f640a6a5fc/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/01f3595a70f640a6a5fc/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_11.3mf",
+     "kind": "file",
+     "title": "plate 11",
+     "ext": "3mf",
+     "size": 669475,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/9d437f8399464bf397d2/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9d437f8399464bf397d2/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9d437f8399464bf397d2/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_12.3mf",
+     "kind": "file",
+     "title": "plate 12",
+     "ext": "3mf",
+     "size": 668022,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/7947a98a7b4a4c029dc0/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7947a98a7b4a4c029dc0/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7947a98a7b4a4c029dc0/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_13.3mf",
+     "kind": "file",
+     "title": "plate 13",
+     "ext": "3mf",
+     "size": 227561,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/32f75dae101d4ed5ac6b/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/32f75dae101d4ed5ac6b/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/32f75dae101d4ed5ac6b/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_14.3mf",
+     "kind": "file",
+     "title": "plate 14",
+     "ext": "3mf",
+     "size": 3217423,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e671c322cd3f426f9fdb/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e671c322cd3f426f9fdb/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e671c322cd3f426f9fdb/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_15.3mf",
+     "kind": "file",
+     "title": "plate 15",
+     "ext": "3mf",
+     "size": 937615,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/1cce0b2936044bb6b6be/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1cce0b2936044bb6b6be/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1cce0b2936044bb6b6be/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_16.3mf",
+     "kind": "file",
+     "title": "plate 16",
+     "ext": "3mf",
+     "size": 2442956,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/977fe5f552014f94b09f/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/977fe5f552014f94b09f/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/977fe5f552014f94b09f/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
+    {
+     "id": "up:Luca/2026-12-03_1501/plate_17.3mf",
+     "kind": "file",
+     "title": "plate 17",
+     "ext": "3mf",
+     "size": 736043,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/7f2bef67465c4f4a9506/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7f2bef67465c4f4a9506/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7f2bef67465c4f4a9506/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
     {
      "id": "up:Luca/2026-12-02_1500/Aenderungen_v103.md",
      "kind": "file",
@@ -42706,7 +43015,7 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "x": 2766,
-   "y": -20040,
+   "y": -18730,
    "w": 1200
   },
   {
@@ -44295,7 +44604,7 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=262",
+   "url": "html/changelog.html?n=263",
    "live": true,
    "ar": 1.3333,
    "x": 5600,

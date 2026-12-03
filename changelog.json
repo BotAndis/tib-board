@@ -1,6 +1,203 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-03T15:01:17+01:00",
+   "time": "2026-12-03T15:01:17+01:00",
+   "who": "luca",
+   "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
+   "files": [
+    {
+     "name": "TIB_Fassadenschnitt_Druckmodell_M1-25_v1.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/TIB_Fassadenschnitt_Druckmodell_M1-25_v1.3dm",
+     "size": 754311,
+     "kind": "file",
+     "key": "tib_fassadenschnitt_druckmodell_m1-25.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/860f4dc000ad44de9c50/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/860f4dc000ad44de9c50/?dl=1"
+    },
+    {
+     "name": "plate_01.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_01.3mf",
+     "size": 261468,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/01966eae53f840abadfc/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/01966eae53f840abadfc/?dl=1"
+    },
+    {
+     "name": "plate_02.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_02.3mf",
+     "size": 527185,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/47f7611d141c4d8fab09/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/47f7611d141c4d8fab09/?dl=1"
+    },
+    {
+     "name": "plate_03.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_03.3mf",
+     "size": 1259230,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/39c8387075724815ad86/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/39c8387075724815ad86/?dl=1"
+    },
+    {
+     "name": "plate_04.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_04.3mf",
+     "size": 541824,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5a88ab6cdb6b427289eb/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/5a88ab6cdb6b427289eb/?dl=1"
+    },
+    {
+     "name": "plate_05.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_05.3mf",
+     "size": 1058268,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1bc9f6fb97ae45b8be3b/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/1bc9f6fb97ae45b8be3b/?dl=1"
+    },
+    {
+     "name": "plate_06.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_06.3mf",
+     "size": 484882,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/342920a1491b484795b3/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/342920a1491b484795b3/?dl=1"
+    },
+    {
+     "name": "plate_07.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_07.3mf",
+     "size": 1193483,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3bad2b9aeacb4c56b6e4/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3bad2b9aeacb4c56b6e4/?dl=1"
+    },
+    {
+     "name": "plate_08.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_08.3mf",
+     "size": 370064,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8e51cb351b5e4163bf34/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/8e51cb351b5e4163bf34/?dl=1"
+    },
+    {
+     "name": "plate_09.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_09.3mf",
+     "size": 569812,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/59d2684966c34551b1c2/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/59d2684966c34551b1c2/?dl=1"
+    },
+    {
+     "name": "plate_10.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_10.3mf",
+     "size": 948980,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/01f3595a70f640a6a5fc/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/01f3595a70f640a6a5fc/?dl=1"
+    },
+    {
+     "name": "plate_11.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_11.3mf",
+     "size": 669475,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9d437f8399464bf397d2/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/9d437f8399464bf397d2/?dl=1"
+    },
+    {
+     "name": "plate_12.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_12.3mf",
+     "size": 668022,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7947a98a7b4a4c029dc0/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/7947a98a7b4a4c029dc0/?dl=1"
+    },
+    {
+     "name": "plate_13.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_13.3mf",
+     "size": 227561,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/32f75dae101d4ed5ac6b/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/32f75dae101d4ed5ac6b/?dl=1"
+    },
+    {
+     "name": "plate_14.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_14.3mf",
+     "size": 3217423,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e671c322cd3f426f9fdb/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e671c322cd3f426f9fdb/?dl=1"
+    },
+    {
+     "name": "plate_15.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_15.3mf",
+     "size": 937615,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1cce0b2936044bb6b6be/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/1cce0b2936044bb6b6be/?dl=1"
+    },
+    {
+     "name": "plate_16.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_16.3mf",
+     "size": 2442956,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/977fe5f552014f94b09f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/977fe5f552014f94b09f/?dl=1"
+    },
+    {
+     "name": "plate_17.3mf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/plate_17.3mf",
+     "size": 736043,
+     "kind": "file",
+     "key": "plate.3mf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7f2bef67465c4f4a9506/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/7f2bef67465c4f4a9506/?dl=1"
+    },
+    {
+     "name": "ACR-1_TIB_Fassadenschnitt_Glas_M1-25_v1.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/ACR-1_TIB_Fassadenschnitt_Glas_M1-25_v1.dxf",
+     "size": 4508754,
+     "kind": "file",
+     "key": "acr-1_tib_fassadenschnitt_glas_m1-25.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0d2dc5fad63c46bb92f5/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0d2dc5fad63c46bb92f5/?dl=1"
+    },
+    {
+     "name": "ACR-1_TIB_Fassadenschnitt_Glas-Fenster_M1-25_v1.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/ACR-1_TIB_Fassadenschnitt_Glas-Fenster_M1-25_v1.dxf",
+     "size": 30567,
+     "kind": "file",
+     "key": "acr-1_tib_fassadenschnitt_glas-fenster_m1-25.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cf1c630a09e945a1b468/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/cf1c630a09e945a1b468/?dl=1"
+    },
+    {
+     "name": "Druckplan_v1.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-03_1501/Druckplan_v1.md",
+     "size": 7556,
+     "kind": "file",
+     "key": "druckplan.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/70ad2be64e5041c08b18/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/70ad2be64e5041c08b18/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-02T18:36:36+01:00",
    "time": "2026-12-02T18:36:36+01:00",
    "who": "luca",
