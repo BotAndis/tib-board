@@ -41391,15 +41391,21 @@
    "dl": "uploads/TIB_Pikto_B4_Zwei-Fronten-ein-Hof_base_v2.png",
    "raw": "uploads/TIB_Pikto_B4_Zwei-Fronten-ein-Hof_base_v2.png",
    "url": "uploads/TIB_Pikto_B4_Zwei-Fronten-ein-Hof_base_v2.png",
-   "x": 23844,
-   "y": 1012,
-   "w": 450,
+   "x": 20632,
+   "y": 1150,
+   "w": 20,
    "moved": true,
    "upload": true,
-   "ar": 1.5,
+   "ar": 0.0667,
    "thumb": "uploads/thumbs/TIB_Pikto_B4_Zwei-Fronten-ein-Hof_base_v2.png.webp",
    "hp": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 450,
+    "ar": 1.5
+   }
   },
   {
    "id": "up:Luca/2026-12-03_1501/TIB_Fassadenschnitt_Druckmodell_M1-25_v1.3dm",
