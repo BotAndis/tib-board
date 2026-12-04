@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-04T03:07:23+01:00",
+   "time": "2026-12-04T03:07:23+01:00",
+   "who": "andis",
+   "msg": "3D-Modell v111 (Rhino-8-Format, öffnet in Rhino 8 und 9): Dachgeländer Bestand bis an die Attika Anbau verlängert (Nord und Süd), Attika Anbau auf +12,36 = OK Geländer, damit verschwindet der Höhensprung Bestand/Anbau dahinter; enthält v110 (Zusammenführung mit Lucas v104). Ersetztes auf 06_Ersetzt",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v111.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0307/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v111.3dm",
+     "size": 2881571226,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a2b68aa6408e44a6a14d/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a2b68aa6408e44a6a14d/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v110.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0307/Aenderungen_v110.md",
+     "size": 1851,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9f69bbee515f4d609521/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/9f69bbee515f4d609521/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v111.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0307/Aenderungen_v111.md",
+     "size": 1793,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4532845d0fc043fe9bee/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/4532845d0fc043fe9bee/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-04T03:08:27+01:00",
    "time": "2026-12-04T03:08:27+01:00",
    "who": "andis",
