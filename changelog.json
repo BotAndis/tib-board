@@ -1,6 +1,45 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-04T03:11:38+01:00",
+   "time": "2026-12-04T03:11:38+01:00",
+   "who": "andis",
+   "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v18 aus 3D v111: Attika Anbau +12,36 (Beton +12,23, Aufkantung 250), Glasgeländer läuft bis in die Attika und schließt bündig an; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
+   "files": [
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v18.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0311-2/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v18.pdf",
+     "size": 2103106,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/174e5c93ae3a49749447/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/174e5c93ae3a49749447/?dl=1",
+     "thumb": "thumbs/up/74a091c7c94f58b1.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v18.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0311-2/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v18.pdf",
+     "size": 2099641,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht_sw.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/110afa1338004e4da3a1/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/110afa1338004e4da3a1/?dl=1",
+     "thumb": "thumbs/up/5e2bcd3704bfe852.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v18.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0311-2/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v18.dxf",
+     "size": 8804180,
+     "kind": "file",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fd24bcc03a4b44b19c57/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/fd24bcc03a4b44b19c57/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-04T03:11:04+01:00",
    "time": "2026-12-04T03:11:04+01:00",
    "who": "andis",

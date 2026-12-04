@@ -43019,6 +43019,61 @@
    "w": 1200
   },
   {
+   "id": "up:Andis/2026-12-04_0311-2/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v18.pdf",
+   "kind": "pdf",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v18",
+   "ext": "pdf",
+   "size": 2103106,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/174e5c93ae3a49749447/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/174e5c93ae3a49749447/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/174e5c93ae3a49749447/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/74a091c7c94f58b1.webp",
+   "ar": 0.7064,
+   "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v18 aus 3D v111: Attika Anbau +12,36 (Beton +12,23, Aufkantung 250), Glasgeländer läuft bis in die Attika und schließt bündig an; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
+   "x": 9200,
+   "y": -54100,
+   "w": 848
+  },
+  {
+   "id": "up:Andis/2026-12-04_0311-2/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v18.pdf",
+   "kind": "pdf",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v18",
+   "ext": "pdf",
+   "size": 2099641,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/110afa1338004e4da3a1/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/110afa1338004e4da3a1/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/110afa1338004e4da3a1/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/5e2bcd3704bfe852.webp",
+   "ar": 0.7064,
+   "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v18 aus 3D v111: Attika Anbau +12,36 (Beton +12,23, Aufkantung 250), Glasgeländer läuft bis in die Attika und schließt bündig an; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
+   "x": 10108,
+   "y": -54100,
+   "w": 848
+  },
+  {
+   "id": "up:Andis/2026-12-04_0311-2/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v18.dxf",
+   "kind": "file",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht v18",
+   "ext": "dxf",
+   "size": 8804180,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/fd24bcc03a4b44b19c57/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fd24bcc03a4b44b19c57/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fd24bcc03a4b44b19c57/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v18 aus 3D v111: Attika Anbau +12,36 (Beton +12,23, Aufkantung 250), Glasgeländer läuft bis in die Attika und schließt bündig an; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
+   "x": 11016,
+   "y": -54100,
+   "w": 1200
+  },
+  {
    "id": "up:Andis/2026-12-04_0311/TIB_Ansichten_M1-200_Baeume-transparent_v36.pdf",
    "kind": "pdf",
    "title": "TIB Ansichten M1-200 Baeume-transparent v36",
@@ -43033,7 +43088,7 @@
    "thumb": "thumbs/up/428c155ff9811182.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v36 aus 3D v111 (vorher v35): Dachgeländer Bestand bis an die Attika Anbau verlängert, Attika Anbau bündig mit OK Geländer +12,36; Druckmuster (Marmorierung, Marmormuster, Fassadencollage, Brekzie) neu. Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
+   "x": 12276,
    "y": -54100,
    "w": 1699
   },
@@ -43052,8 +43107,8 @@
    "thumb": "thumbs/up/0ab37e4fe311e1cb.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v36 aus 3D v111 (vorher v35): Dachgeländer Bestand bis an die Attika Anbau verlängert, Attika Anbau bündig mit OK Geländer +12,36; Druckmuster (Marmorierung, Marmormuster, Fassadencollage, Brekzie) neu. Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
-   "y": -54100,
+   "x": 9200,
+   "y": -52790,
    "w": 1699
   },
   {
@@ -43071,7 +43126,7 @@
    "thumb": "thumbs/up/b923d78bace75f1c.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v36 aus 3D v111 (vorher v35): Dachgeländer Bestand bis an die Attika Anbau verlängert, Attika Anbau bündig mit OK Geländer +12,36; Druckmuster (Marmorierung, Marmormuster, Fassadencollage, Brekzie) neu. Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
+   "x": 10959,
    "y": -52790,
    "w": 1699
   },
@@ -43090,8 +43145,8 @@
    "thumb": "thumbs/up/9feae00c4f8be97f.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v36 aus 3D v111 (vorher v35): Dachgeländer Bestand bis an die Attika Anbau verlängert, Attika Anbau bündig mit OK Geländer +12,36; Druckmuster (Marmorierung, Marmormuster, Fassadencollage, Brekzie) neu. Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
-   "y": -52790,
+   "x": 9200,
+   "y": -51480,
    "w": 1699
   },
   {
@@ -43109,7 +43164,7 @@
    "thumb": "thumbs/up/f6ad7ef6cce7c02f.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v36 aus 3D v111 (vorher v35): Dachgeländer Bestand bis an die Attika Anbau verlängert, Attika Anbau bündig mit OK Geländer +12,36; Druckmuster (Marmorierung, Marmormuster, Fassadencollage, Brekzie) neu. Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
+   "x": 10959,
    "y": -51480,
    "w": 1699
   },
@@ -43128,8 +43183,8 @@
    "thumb": "thumbs/up/b94b2824ab1c81d5.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v36 aus 3D v111 (vorher v35): Dachgeländer Bestand bis an die Attika Anbau verlängert, Attika Anbau bündig mit OK Geländer +12,36; Druckmuster (Marmorierung, Marmormuster, Fassadencollage, Brekzie) neu. Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
-   "y": -51480,
+   "x": 9200,
+   "y": -50170,
    "w": 1699
   },
   {
@@ -43147,7 +43202,7 @@
    "thumb": "thumbs/up/651fda9262cce5a8.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
+   "x": 10959,
    "y": -50170,
    "w": 1699
   },
@@ -43166,8 +43221,8 @@
    "thumb": "thumbs/up/723f48bfe489159d.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
-   "y": -50170,
+   "x": 9200,
+   "y": -48860,
    "w": 1699
   },
   {
@@ -43185,7 +43240,7 @@
    "thumb": "thumbs/up/61c1efc1f356efba.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
+   "x": 10959,
    "y": -48860,
    "w": 1699
   },
@@ -43204,8 +43259,8 @@
    "thumb": "thumbs/up/a17c5768651bd41d.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
-   "y": -48860,
+   "x": 9200,
+   "y": -47550,
    "w": 1699
   },
   {
@@ -43223,7 +43278,7 @@
    "thumb": "thumbs/up/786638fd031559bb.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
+   "x": 10959,
    "y": -47550,
    "w": 1699
   },
@@ -43242,8 +43297,8 @@
    "thumb": "thumbs/up/dbe209ea6ed82b7f.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
-   "y": -47550,
+   "x": 9200,
+   "y": -46240,
    "w": 1699
   },
   {
@@ -43261,7 +43316,7 @@
    "thumb": "thumbs/up/a1436a805cef6e02.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
+   "x": 10959,
    "y": -46240,
    "w": 1699
   },
@@ -43280,8 +43335,8 @@
    "thumb": "thumbs/up/80ccea55f0883043.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
-   "y": -46240,
+   "x": 9200,
+   "y": -44930,
    "w": 1699
   },
   {
@@ -43299,7 +43354,7 @@
    "thumb": "thumbs/up/96efec408c225802.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
+   "x": 10959,
    "y": -44930,
    "w": 1699
   },
@@ -43318,8 +43373,8 @@
    "thumb": "thumbs/up/dae96aeaea909e67.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
-   "y": -44930,
+   "x": 9200,
+   "y": -43620,
    "w": 1699
   },
   {
@@ -43337,7 +43392,7 @@
    "thumb": "thumbs/up/3ea08008b6620c84.webp",
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 9200,
+   "x": 10959,
    "y": -43620,
    "w": 1699
   },
@@ -43356,8 +43411,8 @@
    "thumb": "thumbs/up/99ff1a56bbb3cc61.webp",
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 10959,
-   "y": -43620,
+   "x": 9200,
+   "y": -42310,
    "w": 1699
   },
   {
@@ -43375,7 +43430,7 @@
    "thumb": "thumbs/up/8defb20c038cd802.webp",
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 9200,
+   "x": 10959,
    "y": -42310,
    "w": 1699
   },
@@ -43394,8 +43449,8 @@
    "thumb": "thumbs/up/905736d8a2afb89a.webp",
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 10959,
-   "y": -42310,
+   "x": 9200,
+   "y": -41000,
    "w": 1699
   },
   {
@@ -43413,7 +43468,7 @@
    "thumb": "thumbs/up/8dcce8aa9cf283c6.webp",
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 9200,
+   "x": 10959,
    "y": -41000,
    "w": 1699
   },
@@ -43432,8 +43487,8 @@
    "thumb": "thumbs/up/dc4ce05c75ff48d1.webp",
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 10959,
-   "y": -41000,
+   "x": 9200,
+   "y": -39690,
    "w": 1699
   },
   {
@@ -43451,7 +43506,7 @@
    "thumb": "thumbs/up/a616dd00aaea1f72.webp",
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 9200,
+   "x": 10959,
    "y": -39690,
    "w": 1699
   },
@@ -43470,8 +43525,8 @@
    "thumb": "thumbs/up/5e5b17b2b7077066.webp",
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 10959,
-   "y": -39690,
+   "x": 9200,
+   "y": -38380,
    "w": 1699
   },
   {
@@ -43489,7 +43544,7 @@
    "thumb": "thumbs/up/bb1409fceb9ba7c0.webp",
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 9200,
+   "x": 10959,
    "y": -38380,
    "w": 1699
   },
@@ -43508,8 +43563,8 @@
    "thumb": "thumbs/up/c53a3057dfe274a7.webp",
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 10959,
-   "y": -38380,
+   "x": 9200,
+   "y": -37070,
    "w": 1699
   },
   {
@@ -43527,7 +43582,7 @@
    "thumb": "thumbs/up/666fa596d07ad496.webp",
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 9200,
+   "x": 10959,
    "y": -37070,
    "w": 1699
   },
@@ -43546,8 +43601,8 @@
    "thumb": "thumbs/up/186fbeaeb2318e54.webp",
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 10959,
-   "y": -37070,
+   "x": 9200,
+   "y": -35760,
    "w": 1699
   },
   {
@@ -43565,8 +43620,8 @@
    "thumb": "thumbs/up/5987562b579ec024.webp",
    "ar": 0.7064,
    "msg": "Fassadenschnitt M 1:50 v18 mit Schatten (Grauton 5 %, Licht 45° von links oben); zusätzlich zur Fassung ohne Schatten",
-   "x": 12718,
-   "y": -37070,
+   "x": 10959,
+   "y": -35760,
    "w": 848
   },
   {
@@ -43584,7 +43639,7 @@
    "thumb": "thumbs/up/e4eede08ebe05651.webp",
    "ar": 0.7064,
    "msg": "Fassadenschnitt M 1:50 v18 mit Schatten (Grauton 5 %, Licht 45° von links oben); zusätzlich zur Fassung ohne Schatten",
-   "x": 9200,
+   "x": 11867,
    "y": -35760,
    "w": 848
   },
@@ -43601,7 +43656,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "3D-Modell v111 (Rhino-8-Format, öffnet in Rhino 8 und 9): Dachgeländer Bestand bis an die Attika Anbau verlängert (Nord und Süd), Attika Anbau auf +12,36 = OK Geländer, damit verschwindet der Höhensprung Bestand/Anbau dahinter; enthält v110 (Zusammenführung mit Lucas v104). Ersetztes auf 06_Ersetzt",
-   "x": 10108,
+   "x": 12775,
    "y": -35760,
    "w": 1200
   },
@@ -43618,8 +43673,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "3D-Modell v111 (Rhino-8-Format, öffnet in Rhino 8 und 9): Dachgeländer Bestand bis an die Attika Anbau verlängert (Nord und Süd), Attika Anbau auf +12,36 = OK Geländer, damit verschwindet der Höhensprung Bestand/Anbau dahinter; enthält v110 (Zusammenführung mit Lucas v104). Ersetztes auf 06_Ersetzt",
-   "x": 11368,
-   "y": -35760,
+   "x": 9200,
+   "y": -34450,
    "w": 1200
   },
   {
@@ -43637,7 +43692,7 @@
    "thumb": "thumbs/up/174d300840162efe.webp",
    "ar": 1.7742,
    "msg": "Axo SW mit Umgebung v5: Gebäudeschatten, Rasenkanten durchgehend mit Doppellinie, Boden nach Skizzen korrigiert, mehr Staffage",
-   "x": 9200,
+   "x": 10460,
    "y": -34450,
    "w": 2129
   },
@@ -43656,8 +43711,8 @@
    "thumb": "thumbs/up/b848aae30c5aa448.webp",
    "ar": 1.7751,
    "msg": "Axo SW mit Umgebung v5: Gebäudeschatten, Rasenkanten durchgehend mit Doppellinie, Boden nach Skizzen korrigiert, mehr Staffage",
-   "x": 11389,
-   "y": -34450,
+   "x": 9200,
+   "y": -33140,
    "w": 2130
   },
   {
@@ -43673,7 +43728,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "3D-Modell v109 als Rhino-8-Kopie (gleicher Inhalt wie v109, nur Dateiformat Rhino 8) für Rhino 8",
-   "x": 9200,
+   "x": 11390,
    "y": -33140,
    "w": 1200
   },
@@ -43690,63 +43745,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Paket für Schnittaxo + Detailmodell-Druck (Teil A/B): Plan, Start-Prompts, Rohauszug v9_blatt, Schichten (fslib, aufbauten), Knoten, Modellstand v109, Linienstil. Modell v109 und Fassadenschnitt v17 liegen schon oben.",
-   "x": 10460,
+   "x": 12650,
    "y": -33140,
-   "w": 1200
-  },
-  {
-   "id": "up:Andis/2026-12-02_1651-2/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v17.pdf",
-   "kind": "pdf",
-   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v17",
-   "ext": "pdf",
-   "size": 2103005,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/b6bd21261c5948f19857/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b6bd21261c5948f19857/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b6bd21261c5948f19857/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/ba4a3a3667897c2c.webp",
-   "ar": 0.7064,
-   "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
-   "x": 11720,
-   "y": -33140,
-   "w": 848
-  },
-  {
-   "id": "up:Andis/2026-12-02_1651-2/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v17.pdf",
-   "kind": "pdf",
-   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v17",
-   "ext": "pdf",
-   "size": 2099537,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/07e22400bdb04ea193c6/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/07e22400bdb04ea193c6/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/07e22400bdb04ea193c6/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/582e2f2c175ca9f1.webp",
-   "ar": 0.7064,
-   "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
-   "x": 12628,
-   "y": -33140,
-   "w": 848
-  },
-  {
-   "id": "up:Andis/2026-12-02_1651-2/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v17.dxf",
-   "kind": "file",
-   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht v17",
-   "ext": "dxf",
-   "size": 8802734,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/91837bdf460040e79d3a/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/91837bdf460040e79d3a/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/91837bdf460040e79d3a/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
-   "x": 9200,
-   "y": -31830,
    "w": 1200
   },
   {
@@ -43764,7 +43764,7 @@
    "thumb": "thumbs/up/3c9ac9f36ff7f456.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108. Schattenfassungen darunter als Zusatz.",
-   "x": 10460,
+   "x": 9200,
    "y": -31830,
    "w": 1699
   },
@@ -43783,7 +43783,7 @@
    "thumb": "thumbs/up/fca4be6b610c14a9.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108. Schattenfassungen darunter als Zusatz.",
-   "x": 12219,
+   "x": 10959,
    "y": -31830,
    "w": 1699
   },
@@ -44837,6 +44837,52 @@
      "msg": "3D-Modell v111 (Rhino-8-Format, öffnet in Rhino 8 und 9): Dachgeländer Bestand bis an die Attika Anbau verlängert (Nord und Süd), Attika Anbau auf +12,36 = OK Geländer, damit verschwindet der Höhensprung Bestand/Anbau dahinter; enthält v110 (Zusammenführung mit Lucas v104). Ersetztes auf 06_Ersetzt"
     },
     {
+     "id": "up:Andis/2026-12-02_1651-2/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v17.pdf",
+     "kind": "pdf",
+     "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v17",
+     "ext": "pdf",
+     "size": 2103005,
+     "date": "02.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/b6bd21261c5948f19857/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b6bd21261c5948f19857/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b6bd21261c5948f19857/",
+     "inbox": "andis",
+     "section": "Upload · Andis",
+     "thumb": "thumbs/up/ba4a3a3667897c2c.webp",
+     "ar": 0.7064,
+     "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz."
+    },
+    {
+     "id": "up:Andis/2026-12-02_1651-2/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v17.pdf",
+     "kind": "pdf",
+     "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v17",
+     "ext": "pdf",
+     "size": 2099537,
+     "date": "02.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/07e22400bdb04ea193c6/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/07e22400bdb04ea193c6/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/07e22400bdb04ea193c6/",
+     "inbox": "andis",
+     "section": "Upload · Andis",
+     "thumb": "thumbs/up/582e2f2c175ca9f1.webp",
+     "ar": 0.7064,
+     "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz."
+    },
+    {
+     "id": "up:Andis/2026-12-02_1651-2/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v17.dxf",
+     "kind": "file",
+     "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht v17",
+     "ext": "dxf",
+     "size": 8802734,
+     "date": "02.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/91837bdf460040e79d3a/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/91837bdf460040e79d3a/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/91837bdf460040e79d3a/",
+     "inbox": "andis",
+     "section": "Upload · Andis",
+     "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz."
+    },
+    {
      "id": "up:Andis/2026-12-02_1651/TIB_Ansichten_M1-200_Baeume-transparent_v35.pdf",
      "kind": "pdf",
      "title": "TIB Ansichten M1-200 Baeume-transparent v35",
@@ -45239,7 +45285,7 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=269",
+   "url": "html/changelog.html?n=270",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
