@@ -41315,9 +41315,9 @@
    "dl": "uploads/TIB_Pikto_D6_Schnitt-durch-die-Mitte_riso_weiss_v2.png",
    "raw": "uploads/TIB_Pikto_D6_Schnitt-durch-die-Mitte_riso_weiss_v2.png",
    "url": "uploads/TIB_Pikto_D6_Schnitt-durch-die-Mitte_riso_weiss_v2.png",
-   "x": 23402,
-   "y": 881,
-   "w": 450,
+   "x": 23205,
+   "y": 1147,
+   "w": 280,
    "moved": true,
    "upload": true,
    "ar": 1.4911,
@@ -41327,7 +41327,7 @@
    "crop": {
     "x": 0,
     "y": 0,
-    "w": 450,
+    "w": 280,
     "ar": 1.5
    }
   },
