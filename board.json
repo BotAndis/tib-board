@@ -105,88 +105,100 @@
    "y": 19410
   },
   {
+   "id": "label:Entwurf · Schnitte:Schnitt_West+Mitte",
+   "text": "West + Mitte",
+   "x": 7850,
+   "y": 19660
+  },
+  {
+   "id": "label:Entwurf · Schnitte:Schnitt-Ost",
+   "text": "Ost",
+   "x": 8100,
+   "y": 20970
+  },
+  {
    "id": "label:Ansichten",
    "text": "Ansichten",
    "x": 0,
-   "y": 23860
+   "y": 22960
   },
   {
    "id": "label:Entwurf · Ansichten",
    "text": "Entwurf · Ansichten",
    "x": 9200,
-   "y": 23860
+   "y": 22960
   },
   {
    "id": "label:Lageplan",
    "text": "Lageplan",
    "x": 0,
-   "y": 27000
+   "y": 26100
   },
   {
    "id": "label:Entwurf · Lageplan",
    "text": "Entwurf · Lageplan",
    "x": 9200,
-   "y": 27000
+   "y": 26100
   },
   {
    "id": "label:Details",
    "text": "Details",
    "x": 0,
-   "y": 30140
+   "y": 29240
   },
   {
    "id": "label:Entwurf · Details",
    "text": "Entwurf · Details",
    "x": 9200,
-   "y": 30140
+   "y": 29240
   },
   {
    "id": "label:Möblierung + Nutzung",
    "text": "Möblierung + Nutzung",
    "x": 0,
-   "y": 31970
+   "y": 31070
   },
   {
    "id": "label:Möbelbestand",
    "text": "Möbelbestand",
    "x": 0,
-   "y": 32900
+   "y": 32000
   },
   {
    "id": "label:Raumprogramm",
    "text": "Raumprogramm",
    "x": 0,
-   "y": 34730
+   "y": 33830
   },
   {
    "id": "label:Fotos",
    "text": "Fotos",
    "x": 0,
-   "y": 35660
+   "y": 34760
   },
   {
    "id": "label:3D-Modelle",
    "text": "3D-Modelle",
    "x": 0,
-   "y": 36890
+   "y": 35990
   },
   {
    "id": "label:Vorlagen · Archicad",
    "text": "Vorlagen · Archicad",
    "x": 0,
-   "y": 37820
+   "y": 36920
   },
   {
    "id": "label:3D-Druck · Bestand",
    "text": "3D-Druck · Bestand",
    "x": 0,
-   "y": 38750
+   "y": 37850
   },
   {
    "id": "label:Entwurf · Volumenstudien",
    "text": "Archiv · Vorübung 2 · Volumenstudie",
    "x": 9200,
-   "y": 38750
+   "y": 37850
   },
   {
    "id": "label:Zeitplan",
@@ -27382,6 +27394,54 @@
    "w": 300
   },
   {
+   "id": "4_Entwurf/Schnitte/TIB_Schnitt_West+Mitte_M1-200_v55.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt West+Mitte M1-200 v55",
+   "ext": "pdf",
+   "size": 232372,
+   "date": "26.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_v55.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_v55.pdf&raw=1",
+   "thumb": "thumbs/74162d4a5cb2b5ed.webp",
+   "ar": 1.4157,
+   "dxf": [
+    {
+     "label": "DXF für Archicad",
+     "name": "TIB_Schnitt_West+Mitte_M1-200_Archicad_v55.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_Archicad_v55.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f1e7ba0db4d942f887cc/",
+   "section": "Entwurf · Schnitte",
+   "x": 9200,
+   "y": 19660,
+   "w": 1699
+  },
+  {
+   "id": "4_Entwurf/Schnitte/TIB_Schnitt_West+Mitte_schematisch_M1-200_v55.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt West+Mitte schematisch M1-200 v55",
+   "ext": "pdf",
+   "size": 45938,
+   "date": "26.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_v55.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_v55.pdf&raw=1",
+   "thumb": "thumbs/76d083e4a82e2eec.webp",
+   "ar": 1.4157,
+   "dxf": [
+    {
+     "label": "DXF für Archicad",
+     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_Archicad_v55.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_Archicad_v55.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8486bc8fc07048efb245/",
+   "section": "Entwurf · Schnitte",
+   "x": 10938.84,
+   "y": 19660,
+   "w": 1699
+  },
+  {
    "id": "4_Entwurf/Schnitte/TIB_Schnitt_West+Mitte_M1-200_RotGelbSchwarz_v55.pdf",
    "kind": "pdf",
    "title": "TIB Schnitt West+Mitte M1-200 RotGelbSchwarz v55",
@@ -27401,7 +27461,31 @@
    ],
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/24fe203c212b461898a7/",
    "section": "Entwurf · Schnitte",
-   "x": 9200,
+   "x": 12677.68,
+   "y": 19660,
+   "w": 1699
+  },
+  {
+   "id": "4_Entwurf/Schnitte/TIB_Schnitt_West+Mitte_M1-200_Umgebung_v55b.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt West+Mitte M1-200 Umgebung v55b",
+   "ext": "pdf",
+   "size": 2960759,
+   "date": "26.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_Umgebung_v55b.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_Umgebung_v55b.pdf&raw=1",
+   "thumb": "thumbs/7cb4d758f4f1a23c.webp",
+   "ar": 1.4157,
+   "dxf": [
+    {
+     "label": "DXF für Archicad",
+     "name": "TIB_Schnitt_West+Mitte_M1-200_Umgebung_Archicad_v55b.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_Umgebung_Archicad_v55b.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e5646358c7cc4435b439/",
+   "section": "Entwurf · Schnitte",
+   "x": 14416.52,
    "y": 19660,
    "w": 1699
   },
@@ -27430,31 +27514,7 @@
    ],
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8fcd209c92064be5a8be/",
    "section": "Entwurf · Schnitte",
-   "x": 10938.84,
-   "y": 19660,
-   "w": 1699
-  },
-  {
-   "id": "4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_v55b.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt-Ost Zweitafel M1-200 Umgebung v55b",
-   "ext": "pdf",
-   "size": 932533,
-   "date": "26.11.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_v55b.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_v55b.pdf&raw=1",
-   "thumb": "thumbs/b352985c326aca43.webp",
-   "ar": 1.4157,
-   "dxf": [
-    {
-     "label": "DXF für Archicad",
-     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_Archicad_v55b.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_Archicad_v55b.dxf&dl=1"
-    }
-   ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/60cb1443ef7a4f898486/",
-   "section": "Entwurf · Schnitte",
-   "x": 12677.68,
+   "x": 16155.36,
    "y": 19660,
    "w": 1699
   },
@@ -27483,75 +27543,27 @@
    "w": 1699
   },
   {
-   "id": "4_Entwurf/Schnitte/TIB_Schnitt_West+Mitte_M1-200_Umgebung_v55b.pdf",
+   "id": "4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_v55b.pdf",
    "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte M1-200 Umgebung v55b",
+   "title": "TIB Schnitt-Ost Zweitafel M1-200 Umgebung v55b",
    "ext": "pdf",
-   "size": 2960759,
+   "size": 932533,
    "date": "26.11.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_Umgebung_v55b.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_Umgebung_v55b.pdf&raw=1",
-   "thumb": "thumbs/7cb4d758f4f1a23c.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_v55b.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_v55b.pdf&raw=1",
+   "thumb": "thumbs/b352985c326aca43.webp",
    "ar": 1.4157,
    "dxf": [
     {
      "label": "DXF für Archicad",
-     "name": "TIB_Schnitt_West+Mitte_M1-200_Umgebung_Archicad_v55b.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_Umgebung_Archicad_v55b.dxf&dl=1"
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_Archicad_v55b.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_Archicad_v55b.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e5646358c7cc4435b439/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/60cb1443ef7a4f898486/",
    "section": "Entwurf · Schnitte",
    "x": 10938.84,
    "y": 20970,
-   "w": 1699
-  },
-  {
-   "id": "4_Entwurf/Schnitte/TIB_Schnitt_West+Mitte_M1-200_v55.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte M1-200 v55",
-   "ext": "pdf",
-   "size": 232372,
-   "date": "26.11.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_v55.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_v55.pdf&raw=1",
-   "thumb": "thumbs/74162d4a5cb2b5ed.webp",
-   "ar": 1.4157,
-   "dxf": [
-    {
-     "label": "DXF für Archicad",
-     "name": "TIB_Schnitt_West+Mitte_M1-200_Archicad_v55.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_Archicad_v55.dxf&dl=1"
-    }
-   ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f1e7ba0db4d942f887cc/",
-   "section": "Entwurf · Schnitte",
-   "x": 12677.68,
-   "y": 20970,
-   "w": 1699
-  },
-  {
-   "id": "4_Entwurf/Schnitte/TIB_Schnitt_West+Mitte_schematisch_M1-200_v55.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte schematisch M1-200 v55",
-   "ext": "pdf",
-   "size": 45938,
-   "date": "26.11.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_v55.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_v55.pdf&raw=1",
-   "thumb": "thumbs/76d083e4a82e2eec.webp",
-   "ar": 1.4157,
-   "dxf": [
-    {
-     "label": "DXF für Archicad",
-     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_Archicad_v55.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_Archicad_v55.dxf&dl=1"
-    }
-   ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8486bc8fc07048efb245/",
-   "section": "Entwurf · Schnitte",
-   "x": 9200,
-   "y": 22280,
    "w": 1699
   },
   {
@@ -30175,7 +30187,7 @@
     }
    ],
    "section": "Entwurf · Schnitte",
-   "x": 10938.84,
+   "x": 9200,
    "y": 22280,
    "w": 300
   },
@@ -30193,7 +30205,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fb5d639528ba45878bc5/",
    "section": "Ansichten",
    "x": 0,
-   "y": 24110,
+   "y": 23210,
    "w": 424
   },
   {
@@ -30217,7 +30229,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e09954bb8ae44940a771/",
    "section": "Entwurf · Ansichten",
    "x": 9200,
-   "y": 24110,
+   "y": 23210,
    "w": 1699
   },
   {
@@ -30234,7 +30246,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4e63fb2beabe48cca333/",
    "section": "Entwurf · Ansichten",
    "x": 10938.84,
-   "y": 24110,
+   "y": 23210,
    "w": 1699
   },
   {
@@ -30251,7 +30263,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fc3ec79d395e42479f56/",
    "section": "Entwurf · Ansichten",
    "x": 12677.68,
-   "y": 24110,
+   "y": 23210,
    "w": 1699
   },
   {
@@ -30268,7 +30280,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/13314ff31bfa4608aadb/",
    "section": "Entwurf · Ansichten",
    "x": 9200,
-   "y": 25420,
+   "y": 24520,
    "w": 1699
   },
   {
@@ -30292,7 +30304,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/161b13657a8445cba5f8/",
    "section": "Entwurf · Ansichten",
    "x": 10938.84,
-   "y": 25420,
+   "y": 24520,
    "w": 1699
   },
   {
@@ -30662,7 +30674,7 @@
    ],
    "section": "Entwurf · Ansichten",
    "x": 12677.68,
-   "y": 25420,
+   "y": 24520,
    "w": 300
   },
   {
@@ -30686,7 +30698,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/29b5c86bbe5647098126/",
    "section": "Lageplan",
    "x": 0,
-   "y": 27250,
+   "y": 26350,
    "w": 212
   },
   {
@@ -30797,7 +30809,7 @@
    ],
    "section": "Lageplan",
    "x": 252.19,
-   "y": 27250,
+   "y": 26350,
    "w": 300
   },
   {
@@ -30821,7 +30833,7 @@
    ],
    "section": "Lageplan",
    "x": 592.19,
-   "y": 27250,
+   "y": 26350,
    "w": 300
   },
   {
@@ -31231,7 +31243,7 @@
    ],
    "section": "Lageplan",
    "x": 932.19,
-   "y": 27250,
+   "y": 26350,
    "w": 300
   },
   {
@@ -31260,7 +31272,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fb9bbf19209f48c7a0c1/",
    "section": "Entwurf · Lageplan",
    "x": 9200,
-   "y": 27250,
+   "y": 26350,
    "w": 1697
   },
   {
@@ -31277,7 +31289,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d4b27c5559bd421186cc/",
    "section": "Entwurf · Lageplan",
    "x": 10936.68,
-   "y": 27250,
+   "y": 26350,
    "w": 1697
   },
   {
@@ -31306,7 +31318,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a65988ae4ea64c688cb2/",
    "section": "Entwurf · Lageplan",
    "x": 12673.36,
-   "y": 27250,
+   "y": 26350,
    "w": 1697
   },
   {
@@ -31335,7 +31347,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fe0627f9a1b14d1baedf/",
    "section": "Entwurf · Lageplan",
    "x": 9200,
-   "y": 28560,
+   "y": 27660,
    "w": 849
   },
   {
@@ -31701,7 +31713,7 @@
    ],
    "section": "Entwurf · Lageplan",
    "x": 10088.76,
-   "y": 28560,
+   "y": 27660,
    "w": 300
   },
   {
@@ -32112,7 +32124,7 @@
    ],
    "section": "Entwurf · Lageplan",
    "x": 10428.76,
-   "y": 28560,
+   "y": 27660,
    "w": 300
   },
   {
@@ -32136,7 +32148,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b51e884a80df4622a592/",
    "section": "Details",
    "x": 0,
-   "y": 30390,
+   "y": 29490,
    "w": 424
   },
   {
@@ -32153,7 +32165,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2aff410e5a2549829e94/",
    "section": "Details",
    "x": 464.16999999999996,
-   "y": 30390,
+   "y": 29490,
    "w": 212
   },
   {
@@ -32168,7 +32180,7 @@
    "url": "html/kern335-detailmappe.html",
    "section": "Details",
    "x": 716.63,
-   "y": 30390,
+   "y": 29490,
    "w": 300
   },
   {
@@ -32185,7 +32197,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/775f160cb7f84a848cd4/",
    "section": "Details",
    "x": 1056.63,
-   "y": 30390,
+   "y": 29490,
    "w": 300
   },
   {
@@ -32209,7 +32221,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/82429d1049c2454e841c/",
    "section": "Details",
    "x": 1396.63,
-   "y": 30390,
+   "y": 29490,
    "w": 212
   },
   {
@@ -32226,7 +32238,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f3a22435b0fe47d38497/",
    "section": "Details",
    "x": 1649.0900000000001,
-   "y": 30390,
+   "y": 29490,
    "w": 150
   },
   {
@@ -32243,7 +32255,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0ca1624679e646abb174/",
    "section": "Details",
    "x": 1839.0900000000001,
-   "y": 30390,
+   "y": 29490,
    "w": 150
   },
   {
@@ -32260,7 +32272,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5bb4f0224c9b482abfdd/",
    "section": "Details",
    "x": 2029.0900000000001,
-   "y": 30390,
+   "y": 29490,
    "w": 300
   },
   {
@@ -32284,7 +32296,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c1f2d30cbd54456dae16/",
    "section": "Details",
    "x": 2369.09,
-   "y": 30390,
+   "y": 29490,
    "w": 212
   },
   {
@@ -32403,7 +32415,7 @@
    ],
    "section": "Details",
    "x": 2621.28,
-   "y": 30390,
+   "y": 29490,
    "w": 300
   },
   {
@@ -32494,7 +32506,7 @@
    ],
    "section": "Details",
    "x": 2961.28,
-   "y": 30390,
+   "y": 29490,
    "w": 300
   },
   {
@@ -32528,7 +32540,7 @@
    ],
    "section": "Details",
    "x": 3301.28,
-   "y": 30390,
+   "y": 29490,
    "w": 300
   },
   {
@@ -32552,7 +32564,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bd648a1cc7ef4c859430/",
    "section": "Entwurf · Details",
    "x": 9200,
-   "y": 30390,
+   "y": 29490,
    "w": 848
   },
   {
@@ -32569,7 +32581,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e93fd1ebc7524efe9a7e/",
    "section": "Möblierung + Nutzung",
    "x": 0,
-   "y": 32220,
+   "y": 31320,
    "w": 424
   },
   {
@@ -32593,7 +32605,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/25f03c28f0cc4d5da6df/",
    "section": "Möblierung + Nutzung",
    "x": 464.16999999999996,
-   "y": 32220,
+   "y": 31320,
    "w": 424
   },
   {
@@ -32617,7 +32629,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4dd961c156054f7ba9f0/",
    "section": "Möblierung + Nutzung",
    "x": 928.3399999999999,
-   "y": 32220,
+   "y": 31320,
    "w": 424
   },
   {
@@ -32641,7 +32653,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/48ba8a90c0ff4b3abd81/",
    "section": "Möblierung + Nutzung",
    "x": 1392.5099999999998,
-   "y": 32220,
+   "y": 31320,
    "w": 424
   },
   {
@@ -32665,7 +32677,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/16b4b2ec8ebd4f6aa596/",
    "section": "Möblierung + Nutzung",
    "x": 1856.6799999999998,
-   "y": 32220,
+   "y": 31320,
    "w": 424
   },
   {
@@ -32689,7 +32701,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/32c5becf5bd145cc9cb2/",
    "section": "Möblierung + Nutzung",
    "x": 2320.85,
-   "y": 32220,
+   "y": 31320,
    "w": 424
   },
   {
@@ -32706,7 +32718,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7bbf91ee561742eb804a/",
    "section": "Möbelbestand",
    "x": 0,
-   "y": 33150,
+   "y": 32250,
    "w": 1697
   },
   {
@@ -32723,7 +32735,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ebdcf14307b43f28a80/",
    "section": "Möbelbestand",
    "x": 1736.6799999999998,
-   "y": 33150,
+   "y": 32250,
    "w": 424
   },
   {
@@ -32740,7 +32752,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7b1f59736cf54e46bd44/",
    "section": "Möbelbestand",
    "x": 2200.85,
-   "y": 33150,
+   "y": 32250,
    "w": 424
   },
   {
@@ -32757,7 +32769,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8cf2c7c5f65246ed9ae0/",
    "section": "Möbelbestand",
    "x": 2665.02,
-   "y": 33150,
+   "y": 32250,
    "w": 424
   },
   {
@@ -32774,7 +32786,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f5aefd5f790a4de69da9/",
    "section": "Möbelbestand",
    "x": 3129.19,
-   "y": 33150,
+   "y": 32250,
    "w": 424
   },
   {
@@ -32791,7 +32803,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6f8ea0c273a84c31bd43/",
    "section": "Möbelbestand",
    "x": 3593.36,
-   "y": 33150,
+   "y": 32250,
    "w": 424
   },
   {
@@ -32862,7 +32874,7 @@
    ],
    "section": "Möbelbestand",
    "x": 4057.53,
-   "y": 33150,
+   "y": 32250,
    "w": 300
   },
   {
@@ -33120,7 +33132,7 @@
    ],
    "section": "Möbelbestand",
    "x": 4397.530000000001,
-   "y": 33150,
+   "y": 32250,
    "w": 300
   },
   {
@@ -33135,7 +33147,7 @@
    "url": "html/flaechen-editor.html",
    "section": "Raumprogramm",
    "x": 0,
-   "y": 34980,
+   "y": 34080,
    "w": 300
   },
   {
@@ -33158,8 +33170,8 @@
    ],
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f5d42ff6dcae416d8483/",
    "section": "Raumprogramm",
-   "x": 340,
-   "y": 34980,
+   "x": 340.0,
+   "y": 34080,
    "w": 425
   },
   {
@@ -33183,7 +33195,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dba8c620fbaa43bf94bc/",
    "section": "Raumprogramm",
    "x": 804.71,
-   "y": 34980,
+   "y": 34080,
    "w": 425
   },
   {
@@ -33200,7 +33212,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/02c389917bad41ba8961/",
    "section": "Raumprogramm",
    "x": 1269.42,
-   "y": 34980,
+   "y": 34080,
    "w": 425
   },
   {
@@ -33217,7 +33229,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5f6a830fe5c2468a8461/",
    "section": "Raumprogramm",
    "x": 1734.13,
-   "y": 34980,
+   "y": 34080,
    "w": 425
   },
   {
@@ -33234,7 +33246,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dde1bf11beec432eb53c/",
    "section": "Raumprogramm",
    "x": 2198.84,
-   "y": 34980,
+   "y": 34080,
    "w": 425
   },
   {
@@ -33291,7 +33303,7 @@
    ],
    "section": "Raumprogramm",
    "x": 2663.55,
-   "y": 34980,
+   "y": 34080,
    "w": 300
   },
   {
@@ -33401,7 +33413,7 @@
    ],
    "section": "Raumprogramm",
    "x": 3003.55,
-   "y": 34980,
+   "y": 34080,
    "w": 300
   },
   {
@@ -33796,7 +33808,7 @@
    ],
    "section": "Fotos",
    "x": 0,
-   "y": 35910,
+   "y": 35010,
    "w": 600
   },
   {
@@ -35390,8 +35402,8 @@
     }
    ],
    "section": "Fotos",
-   "x": 640,
-   "y": 35910,
+   "x": 640.0,
+   "y": 35010,
    "w": 600
   },
   {
@@ -35641,8 +35653,8 @@
     }
    ],
    "section": "Fotos",
-   "x": 1280,
-   "y": 35910,
+   "x": 1280.0,
+   "y": 35010,
    "w": 600
   },
   {
@@ -36048,8 +36060,8 @@
     }
    ],
    "section": "Fotos",
-   "x": 1920,
-   "y": 35910,
+   "x": 1920.0,
+   "y": 35010,
    "w": 600
   },
   {
@@ -36167,8 +36179,8 @@
     }
    ],
    "section": "Fotos",
-   "x": 2560,
-   "y": 35910,
+   "x": 2560.0,
+   "y": 35010,
    "w": 600
   },
   {
@@ -36226,8 +36238,8 @@
     }
    ],
    "section": "Fotos",
-   "x": 3200,
-   "y": 35910,
+   "x": 3200.0,
+   "y": 35010,
    "w": 600
   },
   {
@@ -36297,8 +36309,8 @@
     }
    ],
    "section": "Fotos",
-   "x": 3840,
-   "y": 35910,
+   "x": 3840.0,
+   "y": 35010,
    "w": 600
   },
   {
@@ -36314,7 +36326,7 @@
    "ar": 1.7143,
    "section": "3D-Modelle",
    "x": 0,
-   "y": 37140,
+   "y": 36240,
    "w": 514
   },
   {
@@ -36329,7 +36341,7 @@
    "url": "html/modell-ansichten/index.html",
    "section": "3D-Modelle",
    "x": 554.29,
-   "y": 37140,
+   "y": 36240,
    "w": 300
   },
   {
@@ -36652,7 +36664,7 @@
    ],
    "section": "3D-Modelle",
    "x": 894.29,
-   "y": 37140,
+   "y": 36240,
    "w": 300
   },
   {
@@ -36733,7 +36745,7 @@
    ],
    "section": "3D-Modelle",
    "x": 1234.29,
-   "y": 37140,
+   "y": 36240,
    "w": 300
   },
   {
@@ -36804,7 +36816,7 @@
    ],
    "section": "3D-Modelle",
    "x": 1574.29,
-   "y": 37140,
+   "y": 36240,
    "w": 300
   },
   {
@@ -36818,7 +36830,7 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX-NEA.tpl&raw=1",
    "section": "Vorlagen · Archicad",
    "x": 0,
-   "y": 38070,
+   "y": 37170,
    "w": 300
   },
   {
@@ -36831,8 +36843,8 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX-NEA%20DXF.xml&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX-NEA%20DXF.xml&raw=1",
    "section": "Vorlagen · Archicad",
-   "x": 340,
-   "y": 38070,
+   "x": 340.0,
+   "y": 37170,
    "w": 300
   },
   {
@@ -36845,8 +36857,8 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX_NEA.tpl&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX_NEA.tpl&raw=1",
    "section": "Vorlagen · Archicad",
-   "x": 680,
-   "y": 38070,
+   "x": 680.0,
+   "y": 37170,
    "w": 300
   },
   {
@@ -36860,7 +36872,7 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/6_3D-Druck/Bestand_M1-500/druck%20bestand%20tib%20getrennt.3mf&raw=1",
    "section": "3D-Druck · Bestand",
    "x": 0,
-   "y": 39000,
+   "y": 38100,
    "w": 300
   },
   {
@@ -36874,8 +36886,8 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/6_3D-Druck/Bestand_M1-500/druck%20bestand%20tib%20getrennt.stl&raw=1",
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/05b34aed64764d94b33a/",
    "section": "3D-Druck · Bestand",
-   "x": 340,
-   "y": 39000,
+   "x": 340.0,
+   "y": 38100,
    "w": 300
   },
   {
@@ -36889,8 +36901,8 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/6_3D-Druck/Bestand_M1-500/TIB_Druck_1zu500_mm.stl&raw=1",
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/32be4ce2d8f9463c92dc/",
    "section": "3D-Druck · Bestand",
-   "x": 680,
-   "y": 39000,
+   "x": 680.0,
+   "y": 38100,
    "w": 300
   },
   {
@@ -39366,7 +39378,7 @@
    "ar": 2,
    "section": "Entwurf · Volumenstudien",
    "x": 9200,
-   "y": 39000,
+   "y": 38100,
    "w": 600
   },
   {
@@ -40263,7 +40275,7 @@
    "ar": 2,
    "section": "Entwurf · Volumenstudien",
    "x": 9840,
-   "y": 39000,
+   "y": 38100,
    "w": 600
   },
   {

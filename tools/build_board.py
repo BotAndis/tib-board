@@ -182,6 +182,12 @@ READ = ("Uebersicht", "_Grundriss_", "_Nutzung_", "_RotGelb_", "_RotGelb-Nutzung
 FLOORS = ("-2UG_", "-1UG_", "-EG_", "-EG-V2_", "-1OG_", "-2OG_", "-3OG_")
 FLOOR_SEC = "Entwurf · Grundrisse"
 FLOOR_NAME = {"-2UG_": "UG2", "-1UG_": "UG1", "-EG_": "EG", "-EG-V2_": "EG V2", "-1OG_": "OG1", "-2OG_": "OG2", "-3OG_": "OG3"}
+# design sections like the floors: one row per cut, its name left; per row plain, schematisch, colour looks, Umgebung, Staffage
+CUTS = ("Schnitt_West+Mitte", "Schnitt-Ost")
+CUT_SEC = "Entwurf · Schnitte"
+CUT_NAME = {"Schnitt_West+Mitte": "West + Mitte", "Schnitt-Ost": "Ost"}
+CUT_READ = (("Staffage", 7), ("schematisch", 1), ("RotGelbSchwarz", 2), ("Umgebung_RotSchwarz", 5), ("Umgebung", 4), ("RotSchwarz", 3))
+ROWS = {FLOOR_SEC: (FLOORS, FLOOR_NAME), CUT_SEC: (CUTS, CUT_NAME)}
 
 
 def fname(n):
@@ -191,6 +197,9 @@ def fname(n):
 
 def reading(rel):
     n = fname(Path(rel).name)
+    c = next((i for i, t in enumerate(CUTS) if t in n), None)
+    if c is not None:
+        return (c, next((r for t, r in CUT_READ if t in n), 0), n)
     return (next((i for i, t in enumerate(FLOORS) if t in n), 9), next((i for i, t in enumerate(READ) if t in n), len(READ)), n)
 
 
@@ -439,17 +448,19 @@ def layout(sections):
         # photo stacks are the content there, so show them bigger; the references tile is a page preview
         h = {"Fotos": ROW_H * 2, "Referenzen": ROW_H * 4, LEFT: ROW_H * 26, KT_SEC: ROW_H * 4}.get(s["title"], ROW_H)
         x, row = 0, h  # row: height of the current row (a big card makes it taller)
-        # design floor plans: one row per floor (2UG at the top), a big floor name left of each row
-        fl = (lambda it: next((t for t in FLOORS if t in fname(Path(it["id"]).name)), None)) if s["title"] == FLOOR_SEC else (lambda it: None)
+        # design floor plans / sections: one row per floor (2UG at the top) or cut, a big name left of each row
+        keys, names = ROWS.get(s["title"], ((), {}))
+        fl = lambda it: next((t for t in keys if t in fname(Path(it["id"]).name)), None)
         last = None
-        for it in sorted(s["items"], key=lambda it: fl(it) is None) if s["title"] == FLOOR_SEC else s["items"]:
+        for it in sorted(s["items"], key=lambda it: fl(it) is None) if keys else s["items"]:
             f = fl(it)
             if f != last and it["id"] not in pos:
                 if x:
                     x, y, row = 0, y + row + 110, h
                 if f:
                     fid = f"label:{s['title']}:{f}"
-                    labels.append(pos.get(fid) or {"id": fid, "text": texts.get(fid, FLOOR_NAME[f]), "x": x0 - 1100, "y": y})
+                    t = texts.get(fid, names[f])
+                    labels.append(pos.get(fid) or {"id": fid, "text": t, "x": x0 - max(1100, 150 + 100 * len(t)), "y": y})
                 last = f
             ih = ROW_H * 4 if it["kind"] != "stack" and match(it["id"], BIG) else h
             w = ih * it.get("ar", 1.0)  # square unless the item knows its shape
@@ -500,8 +511,9 @@ def relayout():
         sec = it.get("section") or names[[l for l in labs if l["y"] <= it["y"]][-1]["text"]]
         groups.setdefault(sec, []).append(it)
     groups = {names.get(k, k): v for k, v in groups.items()}
-    if FLOOR_SEC in groups:                                       # plan rows in reading order (staffage last)
-        groups[FLOOR_SEC].sort(key=lambda i: reading(i["id"]))
+    # floor rows keep the order they lie in (the full build sorts them); the section rows get their reading order
+    if CUT_SEC in groups:                                         # section rows the same way, stacks after them
+        groups[CUT_SEC].sort(key=lambda i: (i.get("kind") == "stack", reading(i["id"])))
     order = [t for t, _ in SECTIONS] + ["Referenzen"]
     order += [t for t in groups if t not in order]
     layout([{"title": t, "items": groups[t]} for t in order if groups.get(t)])
