@@ -1,6 +1,47 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-04T17:16:11+01:00",
+   "time": "2026-12-04T17:16:11+01:00",
+   "who": "andis",
+   "msg": "Schnitte: Staffage (Regale, Tische, Stühle, Menschen, Kunst), Rot-Schwarz",
+   "files": [
+    {
+     "name": "TIB_Schnitt_West+Mitte_M1-200_Staffage_RotSchwarz_v72.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_1716/TIB_Schnitt_West+Mitte_M1-200_Staffage_RotSchwarz_v72.pdf",
+     "size": 2650377,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_m1-200_staffage_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dc95796862284a2abd3d/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/dc95796862284a2abd3d/?dl=1",
+     "thumb": "thumbs/up/49ca2418582d29b8.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_v72.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_1716/TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_v72.pdf",
+     "size": 4039845,
+     "kind": "pdf",
+     "key": "tib_schnitt-ost_zweitafel_m1-200_staffage_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/13a8b4f91a6f4cddae7b/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/13a8b4f91a6f4cddae7b/?dl=1",
+     "thumb": "thumbs/up/7db1fbcac61e7793.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v72.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_1716/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v72.pdf",
+     "size": 132612,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_schematisch_m1-200_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0d8a352efe064e4db538/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0d8a352efe064e4db538/?dl=1",
+     "thumb": "thumbs/up/2d13b57092c0f703.webp",
+     "ar": 1.4157
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-04T03:11:38+01:00",
    "time": "2026-12-04T03:11:38+01:00",
    "who": "andis",
