@@ -1,6 +1,124 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-04T03:10:26+01:00",
+   "time": "2026-12-04T03:10:26+01:00",
+   "who": "andis",
+   "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
+   "files": [
+    {
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v62.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0310/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v62.pdf",
+     "size": 166127,
+     "kind": "pdf",
+     "key": "tib_schnitt-ost_zweitafel_m1-200_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/23463a4a6ebe49429c31/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/23463a4a6ebe49429c31/?dl=1",
+     "thumb": "thumbs/up/651fda9262cce5a8.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v62s.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0310/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v62s.pdf",
+     "size": 247621,
+     "kind": "pdf",
+     "key": "tib_schnitt-ost_zweitafel_m1-200_rotschwarz_v62s.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/52d208add63b48a09453/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/52d208add63b48a09453/?dl=1",
+     "thumb": "thumbs/up/723f48bfe489159d.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_RotSchwarz_v62b.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0310/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_RotSchwarz_v62b.pdf",
+     "size": 806050,
+     "kind": "pdf",
+     "key": "tib_schnitt-ost_zweitafel_m1-200_umgebung_rotschwarz_v62b.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e07bfdda027a48c9b58f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e07bfdda027a48c9b58f/?dl=1",
+     "thumb": "thumbs/up/61c1efc1f356efba.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_RotSchwarz_v62sb.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0310/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_RotSchwarz_v62sb.pdf",
+     "size": 887339,
+     "kind": "pdf",
+     "key": "tib_schnitt-ost_zweitafel_m1-200_umgebung_rotschwarz_v62sb.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9ecf18372ec84e69a685/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/9ecf18372ec84e69a685/?dl=1",
+     "thumb": "thumbs/up/a17c5768651bd41d.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v62.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0310/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v62.pdf",
+     "size": 251809,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_m1-200_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e31292c14d654ac6a04a/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e31292c14d654ac6a04a/?dl=1",
+     "thumb": "thumbs/up/786638fd031559bb.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v62s.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0310/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v62s.pdf",
+     "size": 251809,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_m1-200_rotschwarz_v62s.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bbb08190be1f476092b2/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/bbb08190be1f476092b2/?dl=1",
+     "thumb": "thumbs/up/dbe209ea6ed82b7f.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_M1-200_Umgebung_RotSchwarz_v62b.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0310/TIB_Schnitt_West+Mitte_M1-200_Umgebung_RotSchwarz_v62b.pdf",
+     "size": 2886340,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_m1-200_umgebung_rotschwarz_v62b.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/095192295e0e42a0b21c/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/095192295e0e42a0b21c/?dl=1",
+     "thumb": "thumbs/up/a1436a805cef6e02.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_M1-200_Umgebung_RotSchwarz_v62sb.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0310/TIB_Schnitt_West+Mitte_M1-200_Umgebung_RotSchwarz_v62sb.pdf",
+     "size": 2886340,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_m1-200_umgebung_rotschwarz_v62sb.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3deba2b437f6459b9141/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3deba2b437f6459b9141/?dl=1",
+     "thumb": "thumbs/up/80ccea55f0883043.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v62.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0310/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v62.pdf",
+     "size": 49779,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_schematisch_m1-200_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ae6319424f784178a4b8/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/ae6319424f784178a4b8/?dl=1",
+     "thumb": "thumbs/up/96efec408c225802.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v62s.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0310/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v62s.pdf",
+     "size": 49779,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_schematisch_m1-200_rotschwarz_v62s.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b915e2a3d5c549c38d81/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/b915e2a3d5c549c38d81/?dl=1",
+     "thumb": "thumbs/up/dae96aeaea909e67.webp",
+     "ar": 1.4157
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-04T03:09:44+01:00",
    "time": "2026-12-04T03:09:44+01:00",
    "who": "andis",

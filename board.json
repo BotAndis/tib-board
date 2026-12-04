@@ -204,21 +204,21 @@
    "id": "label:Upload · Luca",
    "text": "Upload · Luca",
    "x": 0,
-   "y": -47800,
+   "y": -51730,
    "inbox": true
   },
   {
    "id": "label:Upload · Andis",
    "text": "Upload · Andis",
    "x": 9200,
-   "y": -47800,
+   "y": -51730,
    "inbox": true
   },
   {
    "id": "label:Changelog",
    "text": "Changelog",
    "x": 5600,
-   "y": -47800,
+   "y": -51730,
    "inbox": true
   }
  ],
@@ -41403,7 +41403,7 @@
    "section": "Upload · Luca",
    "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
    "x": 0,
-   "y": -47550,
+   "y": -51480,
    "w": 1200
   },
   {
@@ -41420,7 +41420,7 @@
    "section": "Upload · Luca",
    "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
    "x": 1260,
-   "y": -47550,
+   "y": -51480,
    "w": 1200
   },
   {
@@ -41437,7 +41437,7 @@
    "section": "Upload · Luca",
    "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
    "x": 2520,
-   "y": -47550,
+   "y": -51480,
    "w": 1200
   },
   {
@@ -41454,7 +41454,7 @@
    "section": "Upload · Luca",
    "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
    "x": 3780,
-   "y": -47550,
+   "y": -51480,
    "w": 1200
   },
   {
@@ -41471,7 +41471,7 @@
    "section": "Upload · Luca",
    "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
    "x": 0,
-   "y": -46240,
+   "y": -50170,
    "w": 1200
   },
   {
@@ -41488,7 +41488,7 @@
    "section": "Upload · Luca",
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
    "x": 1260,
-   "y": -46240,
+   "y": -50170,
    "w": 1200
   },
   {
@@ -41505,7 +41505,7 @@
    "section": "Upload · Luca",
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
    "x": 2520,
-   "y": -46240,
+   "y": -50170,
    "w": 1200
   },
   {
@@ -41524,7 +41524,7 @@
    "ar": 0.7064,
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
    "x": 3780,
-   "y": -46240,
+   "y": -50170,
    "w": 848
   },
   {
@@ -41543,7 +41543,7 @@
    "ar": 0.7064,
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
    "x": 0,
-   "y": -44930,
+   "y": -48860,
    "w": 848
   },
   {
@@ -41560,7 +41560,7 @@
    "section": "Upload · Luca",
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
    "x": 908,
-   "y": -44930,
+   "y": -48860,
    "w": 1200
   },
   {
@@ -41577,7 +41577,7 @@
    "section": "Upload · Luca",
    "msg": "3D-Modell v104 (Rhino 8), aktueller Stand mit der Gegenseite Wilhelm-Busch-Straße (Fahrbahn, Gehweg, Parkstreifen Granit, Bordstein, Backsteinmauer, Zaun, Ausstattung) und Haltestelle Schneiderberg/W.-Busch-Museum; dazu Sitzring/Sitzmauer auf Pflaster eingebunden (v102), Betonstufe Innenhof geschlossen (v103), Hofbänke 0,63 tief bündig mit der Innenecke (v104), Datei gepurgt",
    "x": 2168,
-   "y": -44930,
+   "y": -48860,
    "w": 1200
   },
   {
@@ -41594,7 +41594,7 @@
    "section": "Upload · Luca",
    "msg": "3D-Modell v104 (Rhino 8), aktueller Stand mit der Gegenseite Wilhelm-Busch-Straße (Fahrbahn, Gehweg, Parkstreifen Granit, Bordstein, Backsteinmauer, Zaun, Ausstattung) und Haltestelle Schneiderberg/W.-Busch-Museum; dazu Sitzring/Sitzmauer auf Pflaster eingebunden (v102), Betonstufe Innenhof geschlossen (v103), Hofbänke 0,63 tief bündig mit der Innenecke (v104), Datei gepurgt",
    "x": 3428,
-   "y": -44930,
+   "y": -48860,
    "w": 1200
   },
   {
@@ -41613,7 +41613,7 @@
    "ar": 0.7782,
    "msg": "EG Bodenbeläge v4: neue Bäume aus Umgebungsplan, Bordstein hinter Sitzmauer entfernt, Weg 3,5 m parallel, Pflaster links + Ecke getauscht, Schraffur heller, Achsknöpfe weiß hinterlegt",
    "x": 0,
-   "y": -43620,
+   "y": -47550,
    "w": 934
   },
   {
@@ -41630,7 +41630,7 @@
    "section": "Upload · Luca",
    "msg": "EG Bodenbeläge v4: neue Bäume aus Umgebungsplan, Bordstein hinter Sitzmauer entfernt, Weg 3,5 m parallel, Pflaster links + Ecke getauscht, Schraffur heller, Achsknöpfe weiß hinterlegt",
    "x": 994,
-   "y": -43620,
+   "y": -47550,
    "w": 1200
   },
   {
@@ -41649,7 +41649,7 @@
    "ar": 0.7782,
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 2254,
-   "y": -43620,
+   "y": -47550,
    "w": 934
   },
   {
@@ -41668,7 +41668,7 @@
    "ar": 0.7782,
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 3248,
-   "y": -43620,
+   "y": -47550,
    "w": 934
   },
   {
@@ -41687,7 +41687,7 @@
    "ar": 0.7778,
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 4242,
-   "y": -43620,
+   "y": -47550,
    "w": 933
   },
   {
@@ -41704,7 +41704,7 @@
    "section": "Upload · Luca",
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 0,
-   "y": -42310,
+   "y": -46240,
    "w": 1200
   },
   {
@@ -41723,7 +41723,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 1260,
-   "y": -42310,
+   "y": -46240,
    "w": 2134
   },
   {
@@ -41742,7 +41742,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 0,
-   "y": -41000,
+   "y": -44930,
    "w": 2134
   },
   {
@@ -41761,7 +41761,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 2194,
-   "y": -41000,
+   "y": -44930,
    "w": 2134
   },
   {
@@ -41780,7 +41780,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 0,
-   "y": -39690,
+   "y": -43620,
    "w": 2134
   },
   {
@@ -41799,7 +41799,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 2194,
-   "y": -39690,
+   "y": -43620,
    "w": 2134
   },
   {
@@ -41818,7 +41818,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 0,
-   "y": -38380,
+   "y": -42310,
    "w": 2134
   },
   {
@@ -41835,7 +41835,7 @@
    "section": "Upload · Luca",
    "msg": "EG Rot-Schwarz möbliert v10 als DXF (M 1:200, Master v90): Bäume als Kreise, Bänke im Innenhof symmetrisch; nur dieser Plan, keine überlagerten Layer",
    "x": 2194,
-   "y": -38380,
+   "y": -42310,
    "w": 1200
   },
   {
@@ -41852,7 +41852,7 @@
    "section": "Upload · Luca",
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 3454,
-   "y": -38380,
+   "y": -42310,
    "w": 1200
   },
   {
@@ -41871,7 +41871,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 0,
-   "y": -37070,
+   "y": -41000,
    "w": 2134
   },
   {
@@ -41890,7 +41890,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 2194,
-   "y": -37070,
+   "y": -41000,
    "w": 2134
   },
   {
@@ -41909,7 +41909,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 0,
-   "y": -35760,
+   "y": -39690,
    "w": 2134
   },
   {
@@ -41928,7 +41928,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 2194,
-   "y": -35760,
+   "y": -39690,
    "w": 2134
   },
   {
@@ -41947,7 +41947,7 @@
    "ar": 1.0,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 0,
-   "y": -34450,
+   "y": -38380,
    "w": 1200
   },
   {
@@ -41964,7 +41964,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 1260,
-   "y": -34450,
+   "y": -38380,
    "w": 1200
   },
   {
@@ -41981,7 +41981,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 2520,
-   "y": -34450,
+   "y": -38380,
    "w": 1200
   },
   {
@@ -41998,7 +41998,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 3780,
-   "y": -34450,
+   "y": -38380,
    "w": 1200
   },
   {
@@ -42015,7 +42015,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 0,
-   "y": -33140,
+   "y": -37070,
    "w": 1200
   },
   {
@@ -42034,7 +42034,7 @@
    "ar": 0.7782,
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 1260,
-   "y": -33140,
+   "y": -37070,
    "w": 934
   },
   {
@@ -42053,7 +42053,7 @@
    "ar": 0.7064,
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 2254,
-   "y": -33140,
+   "y": -37070,
    "w": 848
   },
   {
@@ -42070,7 +42070,7 @@
    "section": "Upload · Luca",
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 3162,
-   "y": -33140,
+   "y": -37070,
    "w": 1200
   },
   {
@@ -42087,7 +42087,7 @@
    "section": "Upload · Luca",
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 0,
-   "y": -31830,
+   "y": -35760,
    "w": 1200
   },
   {
@@ -42106,7 +42106,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 1260,
-   "y": -31830,
+   "y": -35760,
    "w": 848
   },
   {
@@ -42125,7 +42125,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 2168,
-   "y": -31830,
+   "y": -35760,
    "w": 848
   },
   {
@@ -42144,7 +42144,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 3076,
-   "y": -31830,
+   "y": -35760,
    "w": 848
   },
   {
@@ -42163,7 +42163,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 3984,
-   "y": -31830,
+   "y": -35760,
    "w": 848
   },
   {
@@ -42182,7 +42182,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 0,
-   "y": -30520,
+   "y": -34450,
    "w": 848
   },
   {
@@ -42201,7 +42201,7 @@
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
    "x": 908,
-   "y": -30520,
+   "y": -34450,
    "w": 934
   },
   {
@@ -42220,7 +42220,7 @@
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
    "x": 1902,
-   "y": -30520,
+   "y": -34450,
    "w": 934
   },
   {
@@ -42239,7 +42239,7 @@
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
    "x": 2896,
-   "y": -30520,
+   "y": -34450,
    "w": 934
   },
   {
@@ -42258,7 +42258,7 @@
    "ar": 1.4986,
    "msg": "Lageplan Dachaufsicht M 1:500 v1: Innenhof mit Bauminsel, Pflaster auf der ganzen Fläche, Rasen nach Punktschraffur, Westpark mit Sitzring und 5 neuen Bäumen",
    "x": 0,
-   "y": -29210,
+   "y": -33140,
    "w": 1798
   },
   {
@@ -42277,7 +42277,7 @@
    "ar": 0.7064,
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
    "x": 1858,
-   "y": -29210,
+   "y": -33140,
    "w": 848
   },
   {
@@ -43015,8 +43015,198 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "x": 2766,
-   "y": -29210,
+   "y": -33140,
    "w": 1200
+  },
+  {
+   "id": "up:Andis/2026-12-04_0310/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v62.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v62",
+   "ext": "pdf",
+   "size": 166127,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/23463a4a6ebe49429c31/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/23463a4a6ebe49429c31/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/23463a4a6ebe49429c31/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/651fda9262cce5a8.webp",
+   "ar": 1.4157,
+   "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
+   "x": 9200,
+   "y": -51480,
+   "w": 1699
+  },
+  {
+   "id": "up:Andis/2026-12-04_0310/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v62s.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v62s",
+   "ext": "pdf",
+   "size": 247621,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/52d208add63b48a09453/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/52d208add63b48a09453/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/52d208add63b48a09453/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/723f48bfe489159d.webp",
+   "ar": 1.4157,
+   "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
+   "x": 10959,
+   "y": -51480,
+   "w": 1699
+  },
+  {
+   "id": "up:Andis/2026-12-04_0310/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_RotSchwarz_v62b.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt-Ost Zweitafel M1-200 Umgebung RotSchwarz v62b",
+   "ext": "pdf",
+   "size": 806050,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/e07bfdda027a48c9b58f/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e07bfdda027a48c9b58f/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e07bfdda027a48c9b58f/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/61c1efc1f356efba.webp",
+   "ar": 1.4157,
+   "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
+   "x": 9200,
+   "y": -50170,
+   "w": 1699
+  },
+  {
+   "id": "up:Andis/2026-12-04_0310/TIB_Schnitt-Ost_Zweitafel_M1-200_Umgebung_RotSchwarz_v62sb.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt-Ost Zweitafel M1-200 Umgebung RotSchwarz v62sb",
+   "ext": "pdf",
+   "size": 887339,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/9ecf18372ec84e69a685/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9ecf18372ec84e69a685/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9ecf18372ec84e69a685/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/a17c5768651bd41d.webp",
+   "ar": 1.4157,
+   "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
+   "x": 10959,
+   "y": -50170,
+   "w": 1699
+  },
+  {
+   "id": "up:Andis/2026-12-04_0310/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v62.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt West+Mitte M1-200 RotSchwarz v62",
+   "ext": "pdf",
+   "size": 251809,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/e31292c14d654ac6a04a/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e31292c14d654ac6a04a/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e31292c14d654ac6a04a/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/786638fd031559bb.webp",
+   "ar": 1.4157,
+   "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
+   "x": 9200,
+   "y": -48860,
+   "w": 1699
+  },
+  {
+   "id": "up:Andis/2026-12-04_0310/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v62s.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt West+Mitte M1-200 RotSchwarz v62s",
+   "ext": "pdf",
+   "size": 251809,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/bbb08190be1f476092b2/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bbb08190be1f476092b2/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bbb08190be1f476092b2/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/dbe209ea6ed82b7f.webp",
+   "ar": 1.4157,
+   "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
+   "x": 10959,
+   "y": -48860,
+   "w": 1699
+  },
+  {
+   "id": "up:Andis/2026-12-04_0310/TIB_Schnitt_West+Mitte_M1-200_Umgebung_RotSchwarz_v62b.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt West+Mitte M1-200 Umgebung RotSchwarz v62b",
+   "ext": "pdf",
+   "size": 2886340,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/095192295e0e42a0b21c/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/095192295e0e42a0b21c/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/095192295e0e42a0b21c/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/a1436a805cef6e02.webp",
+   "ar": 1.4157,
+   "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
+   "x": 9200,
+   "y": -47550,
+   "w": 1699
+  },
+  {
+   "id": "up:Andis/2026-12-04_0310/TIB_Schnitt_West+Mitte_M1-200_Umgebung_RotSchwarz_v62sb.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt West+Mitte M1-200 Umgebung RotSchwarz v62sb",
+   "ext": "pdf",
+   "size": 2886340,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/3deba2b437f6459b9141/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3deba2b437f6459b9141/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3deba2b437f6459b9141/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/80ccea55f0883043.webp",
+   "ar": 1.4157,
+   "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
+   "x": 10959,
+   "y": -47550,
+   "w": 1699
+  },
+  {
+   "id": "up:Andis/2026-12-04_0310/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v62.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt West+Mitte schematisch M1-200 RotSchwarz v62",
+   "ext": "pdf",
+   "size": 49779,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/ae6319424f784178a4b8/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ae6319424f784178a4b8/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ae6319424f784178a4b8/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/96efec408c225802.webp",
+   "ar": 1.4157,
+   "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
+   "x": 9200,
+   "y": -46240,
+   "w": 1699
+  },
+  {
+   "id": "up:Andis/2026-12-04_0310/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v62s.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt West+Mitte schematisch M1-200 RotSchwarz v62s",
+   "ext": "pdf",
+   "size": 49779,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/b915e2a3d5c549c38d81/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b915e2a3d5c549c38d81/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b915e2a3d5c549c38d81/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/dae96aeaea909e67.webp",
+   "ar": 1.4157,
+   "msg": "BASIS ohne Schatten – Schnitte v62/v62s/v62b/v62sb aus 3D v111 (vorher v61): Attika Anbau +12,36 bündig mit dem Dachgeländer, Geländer läuft bis in die Attika. Schattenfassungen darunter als Zusatz.",
+   "x": 10959,
+   "y": -46240,
+   "w": 1699
   },
   {
    "id": "up:Andis/2026-12-04_0309-2/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v36_Schatten.pdf",
@@ -43034,7 +43224,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 9200,
-   "y": -47550,
+   "y": -44930,
    "w": 1699
   },
   {
@@ -43053,7 +43243,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 10959,
-   "y": -47550,
+   "y": -44930,
    "w": 1699
   },
   {
@@ -43072,7 +43262,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 9200,
-   "y": -46240,
+   "y": -43620,
    "w": 1699
   },
   {
@@ -43091,7 +43281,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 10959,
-   "y": -46240,
+   "y": -43620,
    "w": 1699
   },
   {
@@ -43110,7 +43300,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 9200,
-   "y": -44930,
+   "y": -42310,
    "w": 1699
   },
   {
@@ -43129,7 +43319,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 10959,
-   "y": -44930,
+   "y": -42310,
    "w": 1699
   },
   {
@@ -43148,7 +43338,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 9200,
-   "y": -43620,
+   "y": -41000,
    "w": 1699
   },
   {
@@ -43167,7 +43357,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 10959,
-   "y": -43620,
+   "y": -41000,
    "w": 1699
   },
   {
@@ -43186,7 +43376,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 9200,
-   "y": -42310,
+   "y": -39690,
    "w": 1699
   },
   {
@@ -43205,7 +43395,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 10959,
-   "y": -42310,
+   "y": -39690,
    "w": 1699
   },
   {
@@ -43224,7 +43414,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 9200,
-   "y": -41000,
+   "y": -38380,
    "w": 1699
   },
   {
@@ -43243,7 +43433,7 @@
    "ar": 1.4157,
    "msg": "Ansichten v36 und Schnitte v62 (alle Fassungen) mit Schatten; zusätzlich zu den Fassungen ohne Schatten",
    "x": 10959,
-   "y": -41000,
+   "y": -38380,
    "w": 1699
   },
   {
@@ -43262,7 +43452,7 @@
    "ar": 0.7064,
    "msg": "Fassadenschnitt M 1:50 v18 mit Schatten (Grauton 5 %, Licht 45° von links oben); zusätzlich zur Fassung ohne Schatten",
    "x": 12718,
-   "y": -41000,
+   "y": -38380,
    "w": 848
   },
   {
@@ -43281,7 +43471,7 @@
    "ar": 0.7064,
    "msg": "Fassadenschnitt M 1:50 v18 mit Schatten (Grauton 5 %, Licht 45° von links oben); zusätzlich zur Fassung ohne Schatten",
    "x": 9200,
-   "y": -39690,
+   "y": -37070,
    "w": 848
   },
   {
@@ -43298,7 +43488,7 @@
    "section": "Upload · Andis",
    "msg": "3D-Modell v111 (Rhino-8-Format, öffnet in Rhino 8 und 9): Dachgeländer Bestand bis an die Attika Anbau verlängert (Nord und Süd), Attika Anbau auf +12,36 = OK Geländer, damit verschwindet der Höhensprung Bestand/Anbau dahinter; enthält v110 (Zusammenführung mit Lucas v104). Ersetztes auf 06_Ersetzt",
    "x": 10108,
-   "y": -39690,
+   "y": -37070,
    "w": 1200
   },
   {
@@ -43315,7 +43505,7 @@
    "section": "Upload · Andis",
    "msg": "3D-Modell v111 (Rhino-8-Format, öffnet in Rhino 8 und 9): Dachgeländer Bestand bis an die Attika Anbau verlängert (Nord und Süd), Attika Anbau auf +12,36 = OK Geländer, damit verschwindet der Höhensprung Bestand/Anbau dahinter; enthält v110 (Zusammenführung mit Lucas v104). Ersetztes auf 06_Ersetzt",
    "x": 11368,
-   "y": -39690,
+   "y": -37070,
    "w": 1200
   },
   {
@@ -43334,7 +43524,7 @@
    "ar": 1.7742,
    "msg": "Axo SW mit Umgebung v5: Gebäudeschatten, Rasenkanten durchgehend mit Doppellinie, Boden nach Skizzen korrigiert, mehr Staffage",
    "x": 9200,
-   "y": -38380,
+   "y": -35760,
    "w": 2129
   },
   {
@@ -43353,7 +43543,7 @@
    "ar": 1.7751,
    "msg": "Axo SW mit Umgebung v5: Gebäudeschatten, Rasenkanten durchgehend mit Doppellinie, Boden nach Skizzen korrigiert, mehr Staffage",
    "x": 11389,
-   "y": -38380,
+   "y": -35760,
    "w": 2130
   },
   {
@@ -43370,7 +43560,7 @@
    "section": "Upload · Andis",
    "msg": "3D-Modell v109 als Rhino-8-Kopie (gleicher Inhalt wie v109, nur Dateiformat Rhino 8) für Rhino 8",
    "x": 9200,
-   "y": -37070,
+   "y": -34450,
    "w": 1200
   },
   {
@@ -43387,7 +43577,7 @@
    "section": "Upload · Andis",
    "msg": "Paket für Schnittaxo + Detailmodell-Druck (Teil A/B): Plan, Start-Prompts, Rohauszug v9_blatt, Schichten (fslib, aufbauten), Knoten, Modellstand v109, Linienstil. Modell v109 und Fassadenschnitt v17 liegen schon oben.",
    "x": 10460,
-   "y": -37070,
+   "y": -34450,
    "w": 1200
   },
   {
@@ -43406,7 +43596,7 @@
    "ar": 0.7064,
    "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
    "x": 11720,
-   "y": -37070,
+   "y": -34450,
    "w": 848
   },
   {
@@ -43425,7 +43615,7 @@
    "ar": 0.7064,
    "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
    "x": 12628,
-   "y": -37070,
+   "y": -34450,
    "w": 848
   },
   {
@@ -43442,7 +43632,7 @@
    "section": "Upload · Andis",
    "msg": "BASIS ohne Schatten – Fassadenschnitt M 1:50 v17 aus 3D v109: Glasvorhang oben/unten verlängert, äußerste Naben in der Achse des Fensterrahmens (+4,135 / +9,725); neue Staffage in Ansicht und Schnitten, Horizontalschnitt ohne Menschen; RotSchwarz + SW + DXF. Schattenfassung darunter als Zusatz.",
    "x": 9200,
-   "y": -35760,
+   "y": -33140,
    "w": 1200
   },
   {
@@ -43461,7 +43651,7 @@
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108. Schattenfassungen darunter als Zusatz.",
    "x": 10460,
-   "y": -35760,
+   "y": -33140,
    "w": 1699
   },
   {
@@ -43480,7 +43670,7 @@
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108. Schattenfassungen darunter als Zusatz.",
    "x": 12219,
-   "y": -35760,
+   "y": -33140,
    "w": 1699
   },
   {
@@ -43499,7 +43689,7 @@
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108. Schattenfassungen darunter als Zusatz.",
    "x": 9200,
-   "y": -34450,
+   "y": -31830,
    "w": 1699
   },
   {
@@ -43518,7 +43708,7 @@
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108. Schattenfassungen darunter als Zusatz.",
    "x": 10959,
-   "y": -34450,
+   "y": -31830,
    "w": 1699
   },
   {
@@ -43537,7 +43727,7 @@
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108. Schattenfassungen darunter als Zusatz.",
    "x": 9200,
-   "y": -33140,
+   "y": -30520,
    "w": 1699
   },
   {
@@ -43556,26 +43746,7 @@
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Ansichten v35 aus 3D v109 (vorher v101): Glasvorhang Süd verlängert, Naben auf Fensterrahmenmitte, Druckmuster auf neue Glashöhe gestreckt (Marmorierung, Marmormuster, Fassadencollage, Brekzie); enthält alle Modelländerungen v102-v108. Schattenfassungen darunter als Zusatz.",
    "x": 10959,
-   "y": -33140,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1650/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v61.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte M1-200 RotSchwarz v61",
-   "ext": "pdf",
-   "size": 252461,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/192a46a529b843158068/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/192a46a529b843158068/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/192a46a529b843158068/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/8dbc02eaee4aaf56.webp",
-   "ar": 1.4157,
-   "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
-   "y": -31830,
+   "y": -30520,
    "w": 1699
   },
   {
@@ -43593,27 +43764,8 @@
    "thumb": "thumbs/up/ad50d459d20ca4e7.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
-   "y": -31830,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1650/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v61.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte schematisch M1-200 RotSchwarz v61",
-   "ext": "pdf",
-   "size": 49778,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/a57053bf5c294d4eb604/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a57053bf5c294d4eb604/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a57053bf5c294d4eb604/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/588b738b0e201435.webp",
-   "ar": 1.4157,
-   "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz.",
    "x": 9200,
-   "y": -30520,
+   "y": -29210,
    "w": 1699
   },
   {
@@ -43632,25 +43784,6 @@
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz.",
    "x": 10959,
-   "y": -30520,
-   "w": 1699
-  },
-  {
-   "id": "up:Andis/2026-12-02_1650/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v61.pdf",
-   "kind": "pdf",
-   "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v61",
-   "ext": "pdf",
-   "size": 166914,
-   "date": "02.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/f5b83cb163cd4f21a2c8/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f5b83cb163cd4f21a2c8/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f5b83cb163cd4f21a2c8/",
-   "inbox": "andis",
-   "section": "Upload · Andis",
-   "thumb": "thumbs/up/0271214cf83156e3.webp",
-   "ar": 1.4157,
-   "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
    "y": -29210,
    "w": 1699
   },
@@ -43669,8 +43802,8 @@
    "thumb": "thumbs/up/e2779c4bd999f05a.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
-   "y": -29210,
+   "x": 9200,
+   "y": -27900,
    "w": 1699
   },
   {
@@ -43688,7 +43821,7 @@
    "thumb": "thumbs/up/3fa7bec903234e32.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
+   "x": 10959,
    "y": -27900,
    "w": 1699
   },
@@ -43707,8 +43840,8 @@
    "thumb": "thumbs/up/cb5d9e15d4eb48ba.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
-   "y": -27900,
+   "x": 9200,
+   "y": -26590,
    "w": 1699
   },
   {
@@ -43726,7 +43859,7 @@
    "thumb": "thumbs/up/8831b0110dff467f.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz.",
-   "x": 9200,
+   "x": 10959,
    "y": -26590,
    "w": 1699
   },
@@ -43745,8 +43878,8 @@
    "thumb": "thumbs/up/69cd2e048b660e1b.webp",
    "ar": 1.4157,
    "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz.",
-   "x": 10959,
-   "y": -26590,
+   "x": 9200,
+   "y": -25280,
    "w": 1699
   },
   {
@@ -43764,7 +43897,7 @@
    "thumb": "thumbs/up/6a02b5a4f13bf259.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 9200,
+   "x": 10959,
    "y": -25280,
    "w": 1699
   },
@@ -43783,8 +43916,8 @@
    "thumb": "thumbs/up/ea60152b8fe21669.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 10959,
-   "y": -25280,
+   "x": 9200,
+   "y": -23970,
    "w": 1699
   },
   {
@@ -43802,7 +43935,7 @@
    "thumb": "thumbs/up/e4056dd65f495509.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 9200,
+   "x": 10959,
    "y": -23970,
    "w": 1699
   },
@@ -43821,8 +43954,8 @@
    "thumb": "thumbs/up/06c2f971e14e8ca5.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 10959,
-   "y": -23970,
+   "x": 9200,
+   "y": -22660,
    "w": 1699
   },
   {
@@ -43840,7 +43973,7 @@
    "thumb": "thumbs/up/442cb5765da9890d.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 9200,
+   "x": 10959,
    "y": -22660,
    "w": 1699
   },
@@ -43859,8 +43992,8 @@
    "thumb": "thumbs/up/ef64a39114c20c8b.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 10959,
-   "y": -22660,
+   "x": 9200,
+   "y": -21350,
    "w": 1699
   },
   {
@@ -43878,7 +44011,7 @@
    "thumb": "thumbs/up/fa089704a13e7b1c.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 9200,
+   "x": 10959,
    "y": -21350,
    "w": 1699
   },
@@ -43897,8 +44030,8 @@
    "thumb": "thumbs/up/7088ebab7a09c626.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 10959,
-   "y": -21350,
+   "x": 9200,
+   "y": -20040,
    "w": 1699
   },
   {
@@ -43916,7 +44049,7 @@
    "thumb": "thumbs/up/da6432e04e218ece.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 9200,
+   "x": 10959,
    "y": -20040,
    "w": 1699
   },
@@ -43935,8 +44068,8 @@
    "thumb": "thumbs/up/cc7d5cbe5a29c888.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 10959,
-   "y": -20040,
+   "x": 9200,
+   "y": -18730,
    "w": 1699
   },
   {
@@ -43954,7 +44087,7 @@
    "thumb": "thumbs/up/cc4578c31562de9b.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 9200,
+   "x": 10959,
    "y": -18730,
    "w": 1699
   },
@@ -43973,8 +44106,8 @@
    "thumb": "thumbs/up/19f2c53f15d59074.webp",
    "ar": 1.4157,
    "msg": "Ansichten v35 und Schnitte v61 (alle Fassungen) mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas und Kuppelstäbe werfen keinen Schatten; zusätzlich zu den Fassungen ohne Schatten",
-   "x": 10959,
-   "y": -18730,
+   "x": 9200,
+   "y": -17420,
    "w": 1699
   },
   {
@@ -43992,8 +44125,8 @@
    "thumb": "thumbs/up/ec2c6adcb95d3dd0.webp",
    "ar": 0.7064,
    "msg": "Fassadenschnitt M 1:50 v17 mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas wirft keinen Schatten; zusätzlich zur Fassung ohne Schatten",
-   "x": 12718,
-   "y": -18730,
+   "x": 10959,
+   "y": -17420,
    "w": 848
   },
   {
@@ -44011,7 +44144,7 @@
    "thumb": "thumbs/up/b20798d6e4e4d554.webp",
    "ar": 0.7064,
    "msg": "Fassadenschnitt M 1:50 v17 mit Schatten: Grauton 5 %, Licht 45° von links oben, Glas wirft keinen Schatten; zusätzlich zur Fassung ohne Schatten",
-   "x": 9200,
+   "x": 11867,
    "y": -17420,
    "w": 848
   },
@@ -44028,7 +44161,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 10108,
+   "x": 12775,
    "y": -17420,
    "w": 1200
   },
@@ -44045,8 +44178,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 11368,
-   "y": -17420,
+   "x": 9200,
+   "y": -16110,
    "w": 1200
   },
   {
@@ -44064,8 +44197,8 @@
    "thumb": "thumbs/up/bd2bc04339a2f54c.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 12628,
-   "y": -17420,
+   "x": 10460,
+   "y": -16110,
    "w": 1699
   },
   {
@@ -44083,7 +44216,7 @@
    "thumb": "thumbs/up/bedb5e7cac3fcadb.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 9200,
+   "x": 12219,
    "y": -16110,
    "w": 1699
   },
@@ -44102,8 +44235,8 @@
    "thumb": "thumbs/up/14322949f7614892.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 10959,
-   "y": -16110,
+   "x": 9200,
+   "y": -14800,
    "w": 1699
   },
   {
@@ -44121,7 +44254,7 @@
    "thumb": "thumbs/up/fab0e325d081cc0c.webp",
    "ar": 1.4157,
    "msg": "Ansichten v34 aus 3D v101: Anbaufassade im Raster 1,40 (Nord/Ost/Süd), EG-Nordfassade West 12 Felder, Geschossteilung mit Riegel, Vorhang Süd mit X-/V-Armen, Westpark-Bäume; Normal, RotSchwarz, Marmorierung, Marmormuster, Fassadencollage, Brekzie + DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -14800,
    "w": 1699
   },
@@ -44138,7 +44271,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12718,
    "y": -14800,
    "w": 1200
   },
@@ -44155,8 +44288,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -14800,
+   "x": 9200,
+   "y": -13490,
    "w": 1200
   },
   {
@@ -44174,7 +44307,7 @@
    "thumb": "thumbs/up/fefd2e5b7f3ec5d1.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10460,
    "y": -13490,
    "w": 1699
   },
@@ -44191,7 +44324,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12219,
    "y": -13490,
    "w": 1200
   },
@@ -44210,8 +44343,8 @@
    "thumb": "thumbs/up/5376b8795200347c.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 12219,
-   "y": -13490,
+   "x": 9200,
+   "y": -12180,
    "w": 1699
   },
   {
@@ -44227,7 +44360,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10959,
    "y": -12180,
    "w": 1200
   },
@@ -44244,7 +44377,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10460,
+   "x": 12219,
    "y": -12180,
    "w": 1200
   },
@@ -44261,8 +44394,8 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 11720,
-   "y": -12180,
+   "x": 9200,
+   "y": -10870,
    "w": 1200
   },
   {
@@ -44280,7 +44413,7 @@
    "thumb": "thumbs/up/dd0174b99d23ccb1.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 9200,
+   "x": 10460,
    "y": -10870,
    "w": 1699
   },
@@ -44299,7 +44432,7 @@
    "thumb": "thumbs/up/1fff98d95bce21b6.webp",
    "ar": 1.4157,
    "msg": "Schnitte v59/v59b aus 3D v101 (Master v89): Innenausbau v88/v89, Vorhang Süd mit X-/V-Armen, Westpark-Bäume, Anbaufassade im Raster 1,40 mit Geschossteilung, Abriss neu aus dem Modell; alle Varianten + Archicad-DXFs",
-   "x": 10959,
+   "x": 12219,
    "y": -10870,
    "w": 1699
   },
@@ -44628,6 +44761,54 @@
      "msg": "3D-Modell v111 (Rhino-8-Format, öffnet in Rhino 8 und 9): Dachgeländer Bestand bis an die Attika Anbau verlängert (Nord und Süd), Attika Anbau auf +12,36 = OK Geländer, damit verschwindet der Höhensprung Bestand/Anbau dahinter; enthält v110 (Zusammenführung mit Lucas v104). Ersetztes auf 06_Ersetzt"
     },
     {
+     "id": "up:Andis/2026-12-02_1650/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v61.pdf",
+     "kind": "pdf",
+     "title": "TIB Schnitt West+Mitte M1-200 RotSchwarz v61",
+     "ext": "pdf",
+     "size": 252461,
+     "date": "02.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/192a46a529b843158068/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/192a46a529b843158068/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/192a46a529b843158068/",
+     "inbox": "andis",
+     "section": "Upload · Andis",
+     "thumb": "thumbs/up/8dbc02eaee4aaf56.webp",
+     "ar": 1.4157,
+     "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz."
+    },
+    {
+     "id": "up:Andis/2026-12-02_1650/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v61.pdf",
+     "kind": "pdf",
+     "title": "TIB Schnitt West+Mitte schematisch M1-200 RotSchwarz v61",
+     "ext": "pdf",
+     "size": 49778,
+     "date": "02.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a57053bf5c294d4eb604/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a57053bf5c294d4eb604/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a57053bf5c294d4eb604/",
+     "inbox": "andis",
+     "section": "Upload · Andis",
+     "thumb": "thumbs/up/588b738b0e201435.webp",
+     "ar": 1.4157,
+     "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz."
+    },
+    {
+     "id": "up:Andis/2026-12-02_1650/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v61.pdf",
+     "kind": "pdf",
+     "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v61",
+     "ext": "pdf",
+     "size": 166914,
+     "date": "02.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/f5b83cb163cd4f21a2c8/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f5b83cb163cd4f21a2c8/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f5b83cb163cd4f21a2c8/",
+     "inbox": "andis",
+     "section": "Upload · Andis",
+     "thumb": "thumbs/up/0271214cf83156e3.webp",
+     "ar": 1.4157,
+     "msg": "BASIS ohne Schatten – Schnitte v61/v61s/v61b/v61sb aus 3D v109 (vorher v101), Master v95: Glasvorhang Süd verlängert; enthält alle Modelländerungen v102-v108 (Abhangdecken, Aufstockung Boden/Dach, Attika, Geländer). Schattenfassungen darunter als Zusatz."
+    },
+    {
      "id": "up:Andis/2026-12-02_1642/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v109.3dm",
      "kind": "file",
      "title": "TIB Entwurf Detailmodell Anbau-Aufstockung-Fassade-v40 v109",
@@ -44950,11 +45131,11 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=267",
+   "url": "html/changelog.html?n=268",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
-   "y": -47550,
+   "y": -51480,
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
