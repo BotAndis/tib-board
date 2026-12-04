@@ -33170,7 +33170,7 @@
    ],
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f5d42ff6dcae416d8483/",
    "section": "Raumprogramm",
-   "x": 340.0,
+   "x": 340,
    "y": 34080,
    "w": 425
   },
@@ -35402,7 +35402,7 @@
     }
    ],
    "section": "Fotos",
-   "x": 640.0,
+   "x": 640,
    "y": 35010,
    "w": 600
   },
@@ -35653,7 +35653,7 @@
     }
    ],
    "section": "Fotos",
-   "x": 1280.0,
+   "x": 1280,
    "y": 35010,
    "w": 600
   },
@@ -36060,7 +36060,7 @@
     }
    ],
    "section": "Fotos",
-   "x": 1920.0,
+   "x": 1920,
    "y": 35010,
    "w": 600
   },
@@ -36179,7 +36179,7 @@
     }
    ],
    "section": "Fotos",
-   "x": 2560.0,
+   "x": 2560,
    "y": 35010,
    "w": 600
   },
@@ -36238,7 +36238,7 @@
     }
    ],
    "section": "Fotos",
-   "x": 3200.0,
+   "x": 3200,
    "y": 35010,
    "w": 600
   },
@@ -36309,7 +36309,7 @@
     }
    ],
    "section": "Fotos",
-   "x": 3840.0,
+   "x": 3840,
    "y": 35010,
    "w": 600
   },
@@ -36843,7 +36843,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX-NEA%20DXF.xml&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX-NEA%20DXF.xml&raw=1",
    "section": "Vorlagen · Archicad",
-   "x": 340.0,
+   "x": 340,
    "y": 37170,
    "w": 300
   },
@@ -36857,7 +36857,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX_NEA.tpl&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX_NEA.tpl&raw=1",
    "section": "Vorlagen · Archicad",
-   "x": 680.0,
+   "x": 680,
    "y": 37170,
    "w": 300
   },
@@ -36886,7 +36886,7 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/6_3D-Druck/Bestand_M1-500/druck%20bestand%20tib%20getrennt.stl&raw=1",
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/05b34aed64764d94b33a/",
    "section": "3D-Druck · Bestand",
-   "x": 340.0,
+   "x": 340,
    "y": 38100,
    "w": 300
   },
@@ -36901,7 +36901,7 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/6_3D-Druck/Bestand_M1-500/TIB_Druck_1zu500_mm.stl&raw=1",
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/32be4ce2d8f9463c92dc/",
    "section": "3D-Druck · Bestand",
-   "x": 680.0,
+   "x": 680,
    "y": 38100,
    "w": 300
   },
@@ -41296,8 +41296,8 @@
    "dl": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_weiss_v2.png",
    "raw": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_weiss_v2.png",
    "url": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_weiss_v2.png",
-   "x": 25052,
-   "y": 1344,
+   "x": 20485,
+   "y": 1046,
    "w": 450,
    "moved": true,
    "upload": true,
@@ -41880,7 +41880,7 @@
      "inbox": "luca",
      "section": "Upload · Luca",
      "thumb": "thumbs/up/80868128e78f7eea.webp",
-     "ar": 1.0,
+     "ar": 1,
      "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu"
     },
     {
