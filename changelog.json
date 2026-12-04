@@ -1,6 +1,47 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-04T18:02:44+01:00",
+   "time": "2026-12-04T18:02:44+01:00",
+   "who": "andis",
+   "msg": "Schnitte v74: Staffage vereinfacht (Regale, Sessel, Stühle), Linien vollständig, leere Leinwände im EG",
+   "files": [
+    {
+     "name": "TIB_Schnitt_West+Mitte_M1-200_Staffage_RotSchwarz_v74.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_1802/TIB_Schnitt_West+Mitte_M1-200_Staffage_RotSchwarz_v74.pdf",
+     "size": 1729608,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_m1-200_staffage_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a39f83ae1a024bf8998d/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a39f83ae1a024bf8998d/?dl=1",
+     "thumb": "thumbs/up/9d2fe1d2dcc97b8f.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_v74.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_1802/TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_v74.pdf",
+     "size": 1794482,
+     "kind": "pdf",
+     "key": "tib_schnitt-ost_zweitafel_m1-200_staffage_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/53095a5468cb49f4a68b/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/53095a5468cb49f4a68b/?dl=1",
+     "thumb": "thumbs/up/815be78056704ea4.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v74.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_1802/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v74.pdf",
+     "size": 132015,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_schematisch_m1-200_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/abccb80d7e214cc3936a/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/abccb80d7e214cc3936a/?dl=1",
+     "thumb": "thumbs/up/52a12a76f72568f5.webp",
+     "ar": 1.4157
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-04T17:24:47+01:00",
    "time": "2026-12-04T17:24:47+01:00",
    "who": "andis",
