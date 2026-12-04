@@ -5,7 +5,7 @@ Umbau und Erweiterung der TIB (Technische Informationsbibliothek, Gebäude 1102)
 
 Es gibt genau einen Entwurf. Pläne, Axonometrien und Modelle sind Darstellungen dieses Entwurfs zum angegebenen Datum.
 
-## Aktuelle Pläne (Planstand 2026-11-29)
+## Aktuelle Pläne (Planstand 2026-12-04)
 
 Grundrisse 2.UG–3.OG aus einem 2D-Master, je Geschoss fünf Darstellungen. Rot-Gelb(-Schwarz): Bestand schwarz, Abriss gelb, Neubau rot. Rot-Schwarz: Bestand schwarz, Neubau rot, ohne Abriss. Ein EG (die frühere EG-Variante 2 ist verworfen).
 
@@ -70,6 +70,9 @@ Verbindung Bestand / Anbau (Schnitt Ost, Ostflügel): Beide Häuser behalten ihr
 | Axonometrie Südwest, Rot-Gelb-Schwarz, A1 | 2026-11-24 | [PNG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-RotGelb_A1_v19.png&raw=1) |
 | Axonometrie Geschosse, A1 | 2026-11-24 | [PNG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-Geschosse_A1_v17.png&raw=1) |
 | Flächenbilanz Nutzungsflächen Ist / Soll, A3 | 2026-11-29 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/48c81e93db8242b78da9/) |
+| Schnitt Ost, zwei Tafeln, Rot-Schwarz mit Staffage, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/cc851ed92b8340d898a1/) |
+| Schnitte West + Mitte, Rot-Schwarz mit Staffage, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/47e1cec20dcb4ed4922a/) |
+| Schnitte West + Mitte, schematisch, Rot-Schwarz, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/4ce41b0c5b5b4f8cb09f/) |
 | Schnitt Ost, Verbindung Bestand / Anbau, zwei Tafeln, M 1:200 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/0761a84ca1ca448fa39e/) |
 | Schnitte West + Mitte, M 1:200 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/f1e7ba0db4d942f887cc/) |
 | Schnitte West + Mitte, schematisch, M 1:200 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/8486bc8fc07048efb245/) |
