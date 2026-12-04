@@ -3,8 +3,8 @@
 Ganz oben auf dem Board liegen zwei Sektionen, "Upload · Luca" (links) und "Upload · Andis" (rechts), dazwischen
 der Changelog. Jede hochgeladene Datei geht nach Seafile in Neuer Start:/Bachelor Kempe/TIB-Board Uploads/<Wer>/
 <YYYY-MM-DD_HHMM>/<Name>, bekommt einen Freigabelink und eine Kachel. Nichts wird überschrieben: jede Version
-bleibt mit eigenem Link. Offen liegt die neueste Version jeder Datei (Name ohne _vNN), ältere kommen in den
-Stapel "Ältere Versionen". changelog.json ist die Quelle: die Kacheln werden bei jedem Lauf daraus neu gelegt.
+bleibt mit eigenem Link. Offen liegen nur die 3 neuesten Dateien (neueste Version, Name ohne _vNN), alles
+andere kommt in den Stapel "Ältere Uploads", der sich per Klick öffnet. changelog.json ist die Quelle: die Kacheln werden bei jedem Lauf daraus neu gelegt.
 
   upload.py up DATEI|ORDNER... [-m "was geändert"] [--wer luca|andis]
   upload.py note "Text" [--wer ...]                 Changelog-Eintrag ohne Datei
@@ -55,6 +55,7 @@ KIND = {".pdf": "pdf", ".jpg": "image", ".jpeg": "image", ".png": "image", ".web
 
 # band above the board (y < 0): Luca in the Grundlagen column, Andis in the Entwurf column, Changelog in the gap
 ROW, MAX_W, GAP = 1200, 5200, 60  # cards as big as the current design plans (BIG in build_board.py)
+OPEN = 3  # open upload tiles per person
 COL = {"luca": 0, "andis": 9200}
 LOG_X, LOG_W, LOG_H = 5600, 3200, 2400
 LOG_ID = "html/changelog.html"
@@ -157,8 +158,9 @@ def band(board, entries):
             for f in e.get("files", []):
                 (older if f["key"] in seen else cards).append(card(e, f, who))
                 seen.add(f["key"])
+        cards, older = cards[:OPEN], cards[OPEN:] + older  # only the newest few lie open; the rest opens from the stack
         if older:
-            cards.append({"id": f"stack:Upload · {WHO[who]}:Ältere Versionen", "kind": "stack", "title": "Ältere Versionen",
+            cards.append({"id": f"stack:Upload · {WHO[who]}:Ältere Uploads", "kind": "stack", "title": "Ältere Uploads",
                           "items": older, "inbox": who, "section": f"Upload · {WHO[who]}"})
         x = y = 0
         for it in cards:
