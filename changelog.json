@@ -1,6 +1,36 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-04T03:08:27+01:00",
+   "time": "2026-12-04T03:08:27+01:00",
+   "who": "andis",
+   "msg": "Axo SW mit Umgebung v5: Gebäudeschatten, Rasenkanten durchgehend mit Doppellinie, Boden nach Skizzen korrigiert, mehr Staffage",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Axo-SW-Umgebung_841x474_v5.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0308/TIB_Entwurf_Axo-SW-Umgebung_841x474_v5.pdf",
+     "size": 29787735,
+     "kind": "pdf",
+     "key": "tib_entwurf_axo-sw-umgebung_841x474.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/df07fb20f6304e1f98fc/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/df07fb20f6304e1f98fc/?dl=1",
+     "thumb": "thumbs/up/174d300840162efe.webp",
+     "ar": 1.7742
+    },
+    {
+     "name": "TIB_Entwurf_Axo-SW-Umgebung_841x474_v5.png",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-04_0308/TIB_Entwurf_Axo-SW-Umgebung_841x474_v5.png",
+     "size": 39746553,
+     "kind": "image",
+     "key": "tib_entwurf_axo-sw-umgebung_841x474.png",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dcd281c77fa44a549425/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/dcd281c77fa44a549425/?dl=1",
+     "thumb": "thumbs/up/b848aae30c5aa448.webp",
+     "ar": 1.7751
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-03T15:01:17+01:00",
    "time": "2026-12-03T15:01:17+01:00",
    "who": "luca",

@@ -204,21 +204,21 @@
    "id": "label:Upload · Luca",
    "text": "Upload · Luca",
    "x": 0,
-   "y": -37320,
+   "y": -38630,
    "inbox": true
   },
   {
    "id": "label:Upload · Andis",
    "text": "Upload · Andis",
    "x": 9200,
-   "y": -37320,
+   "y": -38630,
    "inbox": true
   },
   {
    "id": "label:Changelog",
    "text": "Changelog",
    "x": 5600,
-   "y": -37320,
+   "y": -38630,
    "inbox": true
   }
  ],
@@ -41403,7 +41403,7 @@
    "section": "Upload · Luca",
    "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
    "x": 0,
-   "y": -37070,
+   "y": -38380,
    "w": 1200
   },
   {
@@ -41420,7 +41420,7 @@
    "section": "Upload · Luca",
    "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
    "x": 1260,
-   "y": -37070,
+   "y": -38380,
    "w": 1200
   },
   {
@@ -41437,7 +41437,7 @@
    "section": "Upload · Luca",
    "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
    "x": 2520,
-   "y": -37070,
+   "y": -38380,
    "w": 1200
   },
   {
@@ -41454,7 +41454,7 @@
    "section": "Upload · Luca",
    "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
    "x": 3780,
-   "y": -37070,
+   "y": -38380,
    "w": 1200
   },
   {
@@ -41471,7 +41471,7 @@
    "section": "Upload · Luca",
    "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
    "x": 0,
-   "y": -35760,
+   "y": -37070,
    "w": 1200
   },
   {
@@ -41488,7 +41488,7 @@
    "section": "Upload · Luca",
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
    "x": 1260,
-   "y": -35760,
+   "y": -37070,
    "w": 1200
   },
   {
@@ -41505,7 +41505,7 @@
    "section": "Upload · Luca",
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
    "x": 2520,
-   "y": -35760,
+   "y": -37070,
    "w": 1200
   },
   {
@@ -41524,7 +41524,7 @@
    "ar": 0.7064,
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
    "x": 3780,
-   "y": -35760,
+   "y": -37070,
    "w": 848
   },
   {
@@ -41543,7 +41543,7 @@
    "ar": 0.7064,
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
    "x": 0,
-   "y": -34450,
+   "y": -35760,
    "w": 848
   },
   {
@@ -41560,7 +41560,7 @@
    "section": "Upload · Luca",
    "msg": "Teil A: 3D-Ausschnitt Fassadenschnitt aus 3D v109 (X 47,60–58,80, ohne UGs) + Schnittaxo M 1:50 mit herausgezogenem Vorhangfeld und Fugenstoß",
    "x": 908,
-   "y": -34450,
+   "y": -35760,
    "w": 1200
   },
   {
@@ -41577,7 +41577,7 @@
    "section": "Upload · Luca",
    "msg": "3D-Modell v104 (Rhino 8), aktueller Stand mit der Gegenseite Wilhelm-Busch-Straße (Fahrbahn, Gehweg, Parkstreifen Granit, Bordstein, Backsteinmauer, Zaun, Ausstattung) und Haltestelle Schneiderberg/W.-Busch-Museum; dazu Sitzring/Sitzmauer auf Pflaster eingebunden (v102), Betonstufe Innenhof geschlossen (v103), Hofbänke 0,63 tief bündig mit der Innenecke (v104), Datei gepurgt",
    "x": 2168,
-   "y": -34450,
+   "y": -35760,
    "w": 1200
   },
   {
@@ -41594,7 +41594,7 @@
    "section": "Upload · Luca",
    "msg": "3D-Modell v104 (Rhino 8), aktueller Stand mit der Gegenseite Wilhelm-Busch-Straße (Fahrbahn, Gehweg, Parkstreifen Granit, Bordstein, Backsteinmauer, Zaun, Ausstattung) und Haltestelle Schneiderberg/W.-Busch-Museum; dazu Sitzring/Sitzmauer auf Pflaster eingebunden (v102), Betonstufe Innenhof geschlossen (v103), Hofbänke 0,63 tief bündig mit der Innenecke (v104), Datei gepurgt",
    "x": 3428,
-   "y": -34450,
+   "y": -35760,
    "w": 1200
   },
   {
@@ -41613,7 +41613,7 @@
    "ar": 0.7782,
    "msg": "EG Bodenbeläge v4: neue Bäume aus Umgebungsplan, Bordstein hinter Sitzmauer entfernt, Weg 3,5 m parallel, Pflaster links + Ecke getauscht, Schraffur heller, Achsknöpfe weiß hinterlegt",
    "x": 0,
-   "y": -33140,
+   "y": -34450,
    "w": 934
   },
   {
@@ -41630,7 +41630,7 @@
    "section": "Upload · Luca",
    "msg": "EG Bodenbeläge v4: neue Bäume aus Umgebungsplan, Bordstein hinter Sitzmauer entfernt, Weg 3,5 m parallel, Pflaster links + Ecke getauscht, Schraffur heller, Achsknöpfe weiß hinterlegt",
    "x": 994,
-   "y": -33140,
+   "y": -34450,
    "w": 1200
   },
   {
@@ -41649,7 +41649,7 @@
    "ar": 0.7782,
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 2254,
-   "y": -33140,
+   "y": -34450,
    "w": 934
   },
   {
@@ -41668,7 +41668,7 @@
    "ar": 0.7782,
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 3248,
-   "y": -33140,
+   "y": -34450,
    "w": 934
   },
   {
@@ -41687,7 +41687,7 @@
    "ar": 0.7778,
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 4242,
-   "y": -33140,
+   "y": -34450,
    "w": 933
   },
   {
@@ -41704,7 +41704,7 @@
    "section": "Upload · Luca",
    "msg": "EG Bodenbeläge M 1:200: Reet-Flächen durch Strich-Schraffur ersetzt (Grau 191 wie Pflaster, Verlauf nur über Dichte), Aussparungen unter Achse 3/4 geschlossen; deckungsgleich mit EG v17; DXF in Board-Koordinaten",
    "x": 0,
-   "y": -31830,
+   "y": -33140,
    "w": 1200
   },
   {
@@ -41723,7 +41723,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 1260,
-   "y": -31830,
+   "y": -33140,
    "w": 2134
   },
   {
@@ -41742,7 +41742,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 0,
-   "y": -30520,
+   "y": -31830,
    "w": 2134
   },
   {
@@ -41761,7 +41761,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 2194,
-   "y": -30520,
+   "y": -31830,
    "w": 2134
   },
   {
@@ -41780,7 +41780,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 0,
-   "y": -29210,
+   "y": -30520,
    "w": 2134
   },
   {
@@ -41799,7 +41799,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 2194,
-   "y": -29210,
+   "y": -30520,
    "w": 2134
   },
   {
@@ -41818,7 +41818,7 @@
    "ar": 1.7787,
    "msg": "Perspektiven Stand 2026-12-01 (Blender tib_aussen_v07, 2560×1440): außen Ecke Neubau, Westpark mit Sitzring, von der Stadtbahn, von der Schlosstreppe; Innenhof mit neuen Bänken; Atrium innen. Bordsteine dunkler Beton mit gerundeter Kante, Sitzmauer steht auf dem Pflaster. Vier davon hängen als A3 im Hängeplan Kompakt",
    "x": 0,
-   "y": -27900,
+   "y": -29210,
    "w": 2134
   },
   {
@@ -41835,7 +41835,7 @@
    "section": "Upload · Luca",
    "msg": "EG Rot-Schwarz möbliert v10 als DXF (M 1:200, Master v90): Bäume als Kreise, Bänke im Innenhof symmetrisch; nur dieser Plan, keine überlagerten Layer",
    "x": 2194,
-   "y": -27900,
+   "y": -29210,
    "w": 1200
   },
   {
@@ -41852,7 +41852,7 @@
    "section": "Upload · Luca",
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 3454,
-   "y": -27900,
+   "y": -29210,
    "w": 1200
   },
   {
@@ -41871,7 +41871,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 0,
-   "y": -26590,
+   "y": -27900,
    "w": 2134
   },
   {
@@ -41890,7 +41890,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 2194,
-   "y": -26590,
+   "y": -27900,
    "w": 2134
   },
   {
@@ -41909,7 +41909,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 0,
-   "y": -25280,
+   "y": -26590,
    "w": 2134
   },
   {
@@ -41928,7 +41928,7 @@
    "ar": 1.7787,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 2194,
-   "y": -25280,
+   "y": -26590,
    "w": 2134
   },
   {
@@ -41947,7 +41947,7 @@
    "ar": 1.0,
    "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu",
    "x": 0,
-   "y": -23970,
+   "y": -25280,
    "w": 1200
   },
   {
@@ -41964,7 +41964,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 1260,
-   "y": -23970,
+   "y": -25280,
    "w": 1200
   },
   {
@@ -41981,7 +41981,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 2520,
-   "y": -23970,
+   "y": -25280,
    "w": 1200
   },
   {
@@ -41998,7 +41998,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 3780,
-   "y": -23970,
+   "y": -25280,
    "w": 1200
   },
   {
@@ -42015,7 +42015,7 @@
    "section": "Upload · Luca",
    "msg": "Arbeitsstand 2026-11-29 zum Weiterarbeiten auf einem anderen Gerät (ZIP 600 MB): alle Skripte der Ketten (2D-Master v88-Module + v89, Staffage V88L + build88/89, Archicad-Kit, Lesetreppe, 3D-Skripte v91–v95, Lageplan, Prüfwerkzeuge), Pläne (Master v87–v89, Exporte v89 A1+A3, Archicad-DXFs, möbliert EG v17/1.OG v24/2.OG v12/3.OG v9/UGs), Skills, Claude-Notizen. Anleitung WEITERARBEITEN_2026-11-29.md, entpacken mit tib_entpacken.py + pfade_umschreiben.py (getestet: Ketten laufen auf anderem Root/Benutzer, EG-Plan pixelgleich). 3D v96 separat (Upload 18:35)",
    "x": 0,
-   "y": -22660,
+   "y": -23970,
    "w": 1200
   },
   {
@@ -42034,7 +42034,7 @@
    "ar": 0.7782,
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 1260,
-   "y": -22660,
+   "y": -23970,
    "w": 934
   },
   {
@@ -42053,7 +42053,7 @@
    "ar": 0.7064,
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 2254,
-   "y": -22660,
+   "y": -23970,
    "w": 848
   },
   {
@@ -42070,7 +42070,7 @@
    "section": "Upload · Luca",
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 3162,
-   "y": -22660,
+   "y": -23970,
    "w": 1200
   },
   {
@@ -42087,7 +42087,7 @@
    "section": "Upload · Luca",
    "msg": "Master v89 + EG möbliert v17: schräge Nordfassade Anbau West gleichmäßig geteilt (12 Felder 1,32 statt 0,76–2,04), Glaslinien durchgehend; sonst wie v88",
    "x": 0,
-   "y": -21350,
+   "y": -22660,
    "w": 1200
   },
   {
@@ -42106,7 +42106,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 1260,
-   "y": -21350,
+   "y": -22660,
    "w": 848
   },
   {
@@ -42125,7 +42125,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 2168,
-   "y": -21350,
+   "y": -22660,
    "w": 848
   },
   {
@@ -42144,7 +42144,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 3076,
-   "y": -21350,
+   "y": -22660,
    "w": 848
   },
   {
@@ -42163,7 +42163,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 3984,
-   "y": -21350,
+   "y": -22660,
    "w": 848
   },
   {
@@ -42182,7 +42182,7 @@
    "ar": 0.7064,
    "msg": "Master v88 (Lucas Markierungen 29.11.): Grundrisse, Flächenbilanz, Master-DXF, CHANGELOG – Raumänderungen 2.OG West + EG Magazin, einheitliche Fassade, Nutzungsschraffur zugeschnitten (m² 1.UG Magazin 172,37, 1.OG Lesetreppe Süd 265,05), Lesetreppe Linien/Regale/Tür; Details in CHANGELOG.md",
    "x": 0,
-   "y": -20040,
+   "y": -21350,
    "w": 848
   },
   {
@@ -42201,7 +42201,7 @@
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
    "x": 908,
-   "y": -20040,
+   "y": -21350,
    "w": 934
   },
   {
@@ -42220,7 +42220,7 @@
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
    "x": 1902,
-   "y": -20040,
+   "y": -21350,
    "w": 934
   },
   {
@@ -42239,7 +42239,7 @@
    "ar": 0.7782,
    "msg": "Grundrisse möbliert v88 (Lucas Markierungen 29.11.): 2.OG West Büro-Flurwände Glas, Arbeitsräume + alte Bibliothek = Bibliothek 229,87 m² mit neuen Wänden/Türen, Lager 2.OG Glas; EG Magazin Türen + Regale neu, Bücherannahme Regale/Packtisch, Eingangspfeile an die Fassade; ein Fassadentyp überall; Nutzungsschraffur endet an der Fassade; Lesetreppe Tiefenstaffel, Regalsymbol, Tür 1.OG Nord Ost, Regale bis an die Türen (Bandseite); Regale an Stützen mit Aussparung statt Ausbeulung, Gruppenbüro-Regale bündig; 3.OG Eckregale auf Blau; Leinwand 1.OG/2.OG auf Stützenachse; neue Regalreihen 2.OG Ost",
    "x": 2896,
-   "y": -20040,
+   "y": -21350,
    "w": 934
   },
   {
@@ -42258,7 +42258,7 @@
    "ar": 1.4986,
    "msg": "Lageplan Dachaufsicht M 1:500 v1: Innenhof mit Bauminsel, Pflaster auf der ganzen Fläche, Rasen nach Punktschraffur, Westpark mit Sitzring und 5 neuen Bäumen",
    "x": 0,
-   "y": -18730,
+   "y": -20040,
    "w": 1798
   },
   {
@@ -42277,7 +42277,7 @@
    "ar": 0.7064,
    "msg": "Master v87 (v84-v87): Luftraumkanten 0,50 vor den Stützen (2.OG Galerie Ost y 17,30-44,30, Atrium Nord 1.OG/2.OG y 50,90), Wandkopf Treppenhaus Süd, Höhenlinien Innenhof unter den Baumkronen ausgespart; Flächenbilanz 22.171 m². Master-DXF + CHANGELOG zum Weiterarbeiten",
    "x": 1858,
-   "y": -18730,
+   "y": -20040,
    "w": 848
   },
   {
@@ -43015,8 +43015,46 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "x": 2766,
-   "y": -18730,
+   "y": -20040,
    "w": 1200
+  },
+  {
+   "id": "up:Andis/2026-12-04_0308/TIB_Entwurf_Axo-SW-Umgebung_841x474_v5.pdf",
+   "kind": "pdf",
+   "title": "TIB Entwurf Axo-SW-Umgebung 841x474 v5",
+   "ext": "pdf",
+   "size": 29787735,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/df07fb20f6304e1f98fc/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/df07fb20f6304e1f98fc/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/df07fb20f6304e1f98fc/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/174d300840162efe.webp",
+   "ar": 1.7742,
+   "msg": "Axo SW mit Umgebung v5: Gebäudeschatten, Rasenkanten durchgehend mit Doppellinie, Boden nach Skizzen korrigiert, mehr Staffage",
+   "x": 9200,
+   "y": -38380,
+   "w": 2129
+  },
+  {
+   "id": "up:Andis/2026-12-04_0308/TIB_Entwurf_Axo-SW-Umgebung_841x474_v5.png",
+   "kind": "image",
+   "title": "TIB Entwurf Axo-SW-Umgebung 841x474 v5",
+   "ext": "png",
+   "size": 39746553,
+   "date": "04.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/dcd281c77fa44a549425/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dcd281c77fa44a549425/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dcd281c77fa44a549425/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/b848aae30c5aa448.webp",
+   "ar": 1.7751,
+   "msg": "Axo SW mit Umgebung v5: Gebäudeschatten, Rasenkanten durchgehend mit Doppellinie, Boden nach Skizzen korrigiert, mehr Staffage",
+   "x": 11389,
+   "y": -38380,
+   "w": 2130
   },
   {
    "id": "up:Andis/2026-12-02_1708/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v109_R8.3dm",
@@ -44604,11 +44642,11 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=263",
+   "url": "html/changelog.html?n=264",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
-   "y": -37070,
+   "y": -38380,
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
