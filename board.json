@@ -49065,6 +49065,25 @@
    "moved": true,
    "hp": true,
    "section": "Hängeplan"
+  },
+  {
+   "id": "uploads/grafik_3.png",
+   "kind": "image",
+   "title": "grafik",
+   "ext": "png",
+   "size": 532826,
+   "dl": "uploads/grafik_3.png",
+   "raw": "uploads/grafik_3.png",
+   "url": "uploads/grafik_3.png",
+   "x": 21593,
+   "y": 1145,
+   "w": 497,
+   "moved": true,
+   "upload": true,
+   "ar": 1.6552,
+   "thumb": "uploads/thumbs/grafik_3.png.webp",
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
