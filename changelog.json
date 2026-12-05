@@ -1,6 +1,47 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-05T11:12:15+01:00",
+   "time": "2026-12-05T11:12:15+01:00",
+   "who": "andis",
+   "msg": "Schnitte v86s: Abhangdecke Brücke Nord auf UK +11,14 wie Regelbereich, kein Versprung mehr; Querträger schauen darunter raus",
+   "files": [
+    {
+     "name": "TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v86s.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-05_1112/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v86s.pdf",
+     "size": 1745104,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_m1-200_rotschwarz_v86s.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ba05df4da69643549eef/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/ba05df4da69643549eef/?dl=1",
+     "thumb": "thumbs/up/385df71aab69b5ee.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v86s.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-05_1112/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v86s.pdf",
+     "size": 137614,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_schematisch_m1-200_rotschwarz_v86s.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6869ab4eb7d84c9381c5/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/6869ab4eb7d84c9381c5/?dl=1",
+     "thumb": "thumbs/up/24ffbdda1a9a5903.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v86s.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-05_1112/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v86s.pdf",
+     "size": 1791531,
+     "kind": "pdf",
+     "key": "tib_schnitt-ost_zweitafel_m1-200_rotschwarz_v86s.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/95a4cdd3dd6f405d97b6/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/95a4cdd3dd6f405d97b6/?dl=1",
+     "thumb": "thumbs/up/0b48e36c581f9f75.webp",
+     "ar": 1.4157
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-05T05:37:23+01:00",
    "time": "2026-12-05T05:37:23+01:00",
    "who": "luca",
