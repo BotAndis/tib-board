@@ -44526,25 +44526,6 @@
    "section": "Hängeplan"
   },
   {
-   "id": "uploads/grafik_3.png",
-   "kind": "image",
-   "title": "grafik",
-   "ext": "png",
-   "size": 532826,
-   "dl": "uploads/grafik_3.png",
-   "raw": "uploads/grafik_3.png",
-   "url": "uploads/grafik_3.png",
-   "x": 21593,
-   "y": 1145,
-   "w": 497,
-   "moved": true,
-   "upload": true,
-   "ar": 1.6552,
-   "thumb": "uploads/thumbs/grafik_3.png.webp",
-   "hp": true,
-   "section": "Hängeplan"
-  },
-  {
    "id": "up:Luca/2026-12-05_2313/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v8.pdf",
    "kind": "pdf",
    "title": "TIB EG Bodenbelaege mit Schraffur M1-200 v8",
@@ -45141,7 +45122,7 @@
      "inbox": "luca",
      "section": "Upload · Luca",
      "thumb": "thumbs/up/80868128e78f7eea.webp",
-     "ar": 1.0,
+     "ar": 1,
      "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu"
     },
     {
