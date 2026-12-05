@@ -129,7 +129,7 @@ SECTIONS = [
     *[(f"Entwurf · {t}", [*[("stack", "Freiraum · Analyse + Optionen 1–7", [f"{D}/Lageplan/TIB_Freiraum_*"])] * (t == "Lageplan"),
                           ("open", [f"{D}/{t}/*"] + [f"{D}/Axonometrie/*"] * (t == "Grundrisse")),
                           ("stack", O, [f"{D}/{t}/{O}/*", *[f"{D}/{x}/{O}/*" for x in ("Axonometrie", "Erweiterung")] * (t == "Grundrisse")])])
-      for t in ("Grundrisse", "Schnitte", "Ansichten", "Lageplan", "Details")],
+      for t in ("Grundrisse", "Schnitte", "Ansichten", "Lageplan", "Details", "Perspektiven")],
     ("3D-Modelle", [
         ("open", [f"{M}/Modell-Ansichten_Web/index.html", f"{M}/Bestandsmodell/*.png"]),
         ("stack", "Modell Uni · Ansichten", [f"{M}/Bestandsmodell_Uni/*.png"]),
@@ -163,7 +163,7 @@ GRID = [
     ("Aufgabenstellung", "Entwurf · Layout"),
     ("Referenzen", None),
     *[(t, f"Entwurf · {t}") for t in ("Grundrisse", "Schnitte", "Ansichten", "Lageplan", "Details")],
-    ("Möblierung + Nutzung", None),
+    ("Möblierung + Nutzung", "Entwurf · Perspektiven"),
     ("Möbelbestand", None),
     ("Raumprogramm", None),
     ("Fotos", None),
@@ -174,7 +174,7 @@ GRID = [
 
 # current plans lie open and big (4x a normal card): the design's plan PDFs + the newest furniture inventory sheet;
 # the layout sheets stay normal size (they hang at scale on the Hängeplan wall), only the presentation is big
-BIG = [f"{D}/{t}/*.pdf" for t in ("Grundrisse", "Schnitte", "Ansichten", "Lageplan", "Details", "Axonometrie")] + [
+BIG = [f"{D}/{t}/*.pdf" for t in ("Grundrisse", "Schnitte", "Ansichten", "Lageplan", "Details", "Axonometrie")] + [f"{D}/Perspektiven/*.jpg",
     f"{D}/Layout/Boehm-Andis_*.pdf", f"{E}/Möbelbestand/*Inventar_A3*.pdf", f"{R}/*.pdf"]
 # reading order of the design plans (instead of newest first): floors bottom-up, per floor Grundriss, Nutzung, Rot-Gelb
 READ = ("Uebersicht", "_Grundriss_", "_Nutzung_", "_RotGelb_", "_RotGelb-Nutzung_", "RotGelb", "Nutzung", "Axo", "Ausschnitt", "Vorplatz",

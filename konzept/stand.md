@@ -5,7 +5,7 @@ Umbau und Erweiterung der TIB (Technische Informationsbibliothek, Gebäude 1102)
 
 Es gibt genau einen Entwurf. Pläne, Axonometrien und Modelle sind Darstellungen dieses Entwurfs zum angegebenen Datum.
 
-## Aktuelle Pläne (Planstand 2026-12-04)
+## Aktuelle Pläne (Planstand 2026-12-05)
 
 Grundrisse 2.UG–3.OG aus einem 2D-Master, je Geschoss fünf Darstellungen. Rot-Gelb(-Schwarz): Bestand schwarz, Abriss gelb, Neubau rot. Rot-Schwarz: Bestand schwarz, Neubau rot, ohne Abriss. Ein EG (die frühere EG-Variante 2 ist verworfen).
 
@@ -75,15 +75,24 @@ Verbindung Bestand / Anbau (Schnitt Ost, Ostflügel): Beide Häuser behalten ihr
 | Schnitt Ost, zwei Tafeln, Rot-Schwarz mit Staffage, M 1:200 | 2026-12-05 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/af9413860dfb4ff8b7d5/) |
 | Schnitte West + Mitte, Rot-Schwarz mit Staffage, M 1:200 | 2026-12-05 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/f5275469554841b7845d/) |
 | Schnitte West + Mitte, schematisch, Rot-Schwarz, M 1:200 | 2026-12-05 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/a9c3ae90d1784ff4b5d2/) |
-| Schnitt Ost, Verbindung Bestand / Anbau, zwei Tafeln, M 1:200 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/0761a84ca1ca448fa39e/) |
-| Schnitte West + Mitte, M 1:200 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/f1e7ba0db4d942f887cc/) |
-| Schnitte West + Mitte, schematisch, M 1:200 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/8486bc8fc07048efb245/) |
-| Ansichten Nord / Ost / Süd / West, M 1:200 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/161b13657a8445cba5f8/) |
-| Ansichten Nord / Ost / Süd / West, Rot-Schwarz, M 1:200 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e09954bb8ae44940a771/) |
-| Schnitt Ost, zwei Tafeln, mit Umgebung, M 1:200 | 2026-11-25 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/160acf3ef9c345ca96be/) |
-| Schnitte West + Mitte, mit Umgebung, M 1:200 | 2026-11-25 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/ba9170a5caf94245b406/) |
-| Schnitte West + Mitte, Rot-Schwarz, mit Umgebung, M 1:200 | 2026-11-25 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/7fcbe0bb387a462eb881/) |
-| Schnitte West + Mitte, Rot-Gelb-Schwarz, M 1:200 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/24fe203c212b461898a7/) |
+| Ansichten Nord / Ost / Süd / West, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/620ed1c02af047d09516/) |
+| Ansichten Nord / Ost / Süd / West, Rot-Schwarz, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/3ecba86d645f4b6fb38a/) |
+| Ansichten, Rot-Schwarz, mit Schatten, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/d6e7099da1124978826c/) |
+| Ansichten, Rot-Schwarz, Druckmuster Marmorierung, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/4dabc21459e14585ab15/) |
+| Ansichten, Rot-Schwarz, Druckmuster Marmormuster, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/8e30b10ec45d43cc8c4d/) |
+| Ansichten, Rot-Schwarz, Druckmuster Fassadencollage, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/af8115e344154e3ca4fd/) |
+| Ansichten, Rot-Schwarz, Druckmuster Brekzie, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/435a5b985cfb43dbb0f6/) |
+| Fassadenschnitt Südfassade, Schnitt + Ansicht, Rot-Schwarz, M 1:50 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/76ecd07efda0454c970b/) |
+| Fassadenschnitt Südfassade, Schnitt + Ansicht, Schwarz-Weiß, M 1:50 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/c6de131df78b4de79617/) |
+| Fassadenschnitt, Schnittaxonometrie, Rot-Schwarz, M 1:50 | 2026-12-02 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b795a83f313d43438674/) |
+| Axonometrie Südwest mit Umgebung, Sondermaß 841 x 474 | 2026-12-05 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/197f9bd97c6947e18725/) |
+| EG Bodenbeläge mit Schraffur, M 1:200 | 2026-12-01 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/c385416899b341b9ad03/) |
+| Perspektive außen, Ecke Neubau | 2026-12-01 | [JPG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-01.jpg&raw=1) |
+| Perspektive außen, Westpark mit Sitzring | 2026-12-01 | [JPG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Westpark-Sitzring_2026-12-01.jpg&raw=1) |
+| Perspektive außen, von der Stadtbahn | 2026-12-01 | [JPG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Stadtbahn_2026-12-01.jpg&raw=1) |
+| Perspektive außen, von der Schlosstreppe | 2026-12-01 | [JPG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Schlosstreppe_2026-12-01.jpg&raw=1) |
+| Perspektive Innenhof | 2026-12-01 | [JPG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-01.jpg&raw=1) |
+| Perspektive innen, Atrium | 2026-12-01 | [JPG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innen_Atrium_2026-12-01.jpg&raw=1) |
 | Oberlicht Atrium, Glaskuppel: Tragwerk und Kuppelrand, M 1:100 / 1:10, A1 | 2026-11-14 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/bd648a1cc7ef4c859430/) |
 | Lageplan-Entwurf, Ausschnitt TIB, A3 | 2026-11-17 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/fb9bbf19209f48c7a0c1/) |
 | Lageplan-Entwurf, Vorplatz mit Schnittlinien, M 1:500, A3 | 2026-11-17 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/a65988ae4ea64c688cb2/) |
