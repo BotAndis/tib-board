@@ -1,6 +1,59 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-05T15:36:06+01:00",
+   "time": "2026-12-05T15:36:06+01:00",
+   "who": "andis",
+   "msg": "3D-Modell v115 (Rhino-8-Format, öffnet in Rhino 8 und 9), vorher v111: Dach Anbau und Abhangdecken nach Festlegung 01.12. (v112), Abhangdecke 2.OG an der Fuge Bestand/Anbau (v113), Brücke Nord +0,20 damit die Dachdecke ohne Stufe durchläuft (v114), Abhangdecke Brücke Nord auf UK +11,14 wie Regelbereich, Querträger schauen 17 cm heraus (v115). Ersetztes auf 06_Ersetzt",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v115.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-05_1536/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v115.3dm",
+     "size": 2972392918,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8c34d4cc401b4c43b3a3/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/8c34d4cc401b4c43b3a3/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v112.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-05_1536/Aenderungen_v112.md",
+     "size": 9580,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4d2034dc0eaa474e8ae9/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/4d2034dc0eaa474e8ae9/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v113.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-05_1536/Aenderungen_v113.md",
+     "size": 6458,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/69b1931ffe40416eaa25/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/69b1931ffe40416eaa25/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v114.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-05_1536/Aenderungen_v114.md",
+     "size": 8645,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c67c00936ff94f62b907/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/c67c00936ff94f62b907/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v115.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-05_1536/Aenderungen_v115.md",
+     "size": 1403,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/03cababe891f48909184/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/03cababe891f48909184/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-05T15:36:56+01:00",
    "time": "2026-12-05T15:36:56+01:00",
    "who": "luca",
