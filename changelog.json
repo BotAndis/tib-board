@@ -1,6 +1,34 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-05T05:37:23+01:00",
+   "time": "2026-12-05T05:37:23+01:00",
+   "who": "luca",
+   "msg": "Axo SW v6 (auf Andis v5): Vorplatz Betonpflaster 24x16 Läufer wie Bestand, Schwellen Kleinpflaster 10x10 an jedem Materialwechsel, Wege als lichte Punktstreuung (Kies/Erde-Cluster), Schatten liegen auf dem Belag, Südfassade mit Muster V14 Weich3 (v114). DXF deckungsgleich in Blatt-mm.",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Axo-SW-Umgebung_841x474_v6.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-05_0537/TIB_Entwurf_Axo-SW-Umgebung_841x474_v6.pdf",
+     "size": 34166639,
+     "kind": "pdf",
+     "key": "tib_entwurf_axo-sw-umgebung_841x474.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bd23153c751f4061a8a6/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/bd23153c751f4061a8a6/?dl=1",
+     "thumb": "thumbs/up/96f0643fe28ff41e.webp",
+     "ar": 1.7742
+    },
+    {
+     "name": "TIB_Entwurf_Axo-SW-Umgebung_841x474_v6.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-05_0537/TIB_Entwurf_Axo-SW-Umgebung_841x474_v6.dxf",
+     "size": 37916786,
+     "kind": "file",
+     "key": "tib_entwurf_axo-sw-umgebung_841x474.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/591897ed9be344ac8abe/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/591897ed9be344ac8abe/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-04T21:05:25+01:00",
    "time": "2026-12-04T21:05:25+01:00",
    "who": "andis",
