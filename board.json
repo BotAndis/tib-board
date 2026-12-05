@@ -44514,6 +44514,23 @@
    "section": "Hängeplan"
   },
   {
+   "id": "up:Luca/2026-12-05_1536/Regaltypen_Bibliothek.html",
+   "kind": "file",
+   "title": "Regaltypen Bibliothek",
+   "ext": "html",
+   "size": 15244481,
+   "date": "05.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/1d32cbf804ed46ae97db/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1d32cbf804ed46ae97db/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1d32cbf804ed46ae97db/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "msg": "Für Andis: Regalkatalog – 17 Bibliotheks-Regaltypen + Designer-/Architektenregale, Schnitte/Ansichten, Höhen, Vergleich, TIB-Raster 5,60 m (eine HTML, Fotos eingebettet, im Browser öffnen)",
+   "x": 0,
+   "y": -3010,
+   "w": 1200
+  },
+  {
    "id": "up:Luca/2026-12-05_0537/TIB_Entwurf_Axo-SW-Umgebung_841x474_v6.pdf",
    "kind": "pdf",
    "title": "TIB Entwurf Axo-SW-Umgebung 841x474 v6",
@@ -44528,7 +44545,7 @@
    "thumb": "thumbs/up/96f0643fe28ff41e.webp",
    "ar": 1.7742,
    "msg": "Axo SW v6 (auf Andis v5): Vorplatz Betonpflaster 24x16 Läufer wie Bestand, Schwellen Kleinpflaster 10x10 an jedem Materialwechsel, Wege als lichte Punktstreuung (Kies/Erde-Cluster), Schatten liegen auf dem Belag, Südfassade mit Muster V14 Weich3 (v114). DXF deckungsgleich in Blatt-mm.",
-   "x": 0,
+   "x": 1260,
    "y": -3010,
    "w": 2129
   },
@@ -44545,23 +44562,6 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "msg": "Axo SW v6 (auf Andis v5): Vorplatz Betonpflaster 24x16 Läufer wie Bestand, Schwellen Kleinpflaster 10x10 an jedem Materialwechsel, Wege als lichte Punktstreuung (Kies/Erde-Cluster), Schatten liegen auf dem Belag, Südfassade mit Muster V14 Weich3 (v114). DXF deckungsgleich in Blatt-mm.",
-   "x": 2189,
-   "y": -3010,
-   "w": 1200
-  },
-  {
-   "id": "up:Luca/2026-12-03_1501/TIB_Fassadenschnitt_Druckmodell_M1-25_v1.3dm",
-   "kind": "file",
-   "title": "TIB Fassadenschnitt Druckmodell M1-25 v1",
-   "ext": "3dm",
-   "size": 754311,
-   "date": "03.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/860f4dc000ad44de9c50/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/860f4dc000ad44de9c50/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/860f4dc000ad44de9c50/",
-   "inbox": "luca",
-   "section": "Upload · Luca",
-   "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan",
    "x": 3449,
    "y": -3010,
    "w": 1200
@@ -44571,6 +44571,20 @@
    "kind": "stack",
    "title": "Ältere Uploads",
    "items": [
+    {
+     "id": "up:Luca/2026-12-03_1501/TIB_Fassadenschnitt_Druckmodell_M1-25_v1.3dm",
+     "kind": "file",
+     "title": "TIB Fassadenschnitt Druckmodell M1-25 v1",
+     "ext": "3dm",
+     "size": 754311,
+     "date": "03.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/860f4dc000ad44de9c50/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/860f4dc000ad44de9c50/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/860f4dc000ad44de9c50/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Teil B: Detailmodell Fassadenschnitt M 1:25 für Bambu Lab A2L – Platten, Glas als Acryl-Laserdatei, Druckplan"
+    },
     {
      "id": "up:Luca/2026-12-03_1501/plate_01.3mf",
      "kind": "file",
@@ -48209,7 +48223,7 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=278",
+   "url": "html/changelog.html?n=279",
    "live": true,
    "ar": 1.3333,
    "x": 5600,

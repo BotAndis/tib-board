@@ -1,6 +1,23 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-05T15:36:56+01:00",
+   "time": "2026-12-05T15:36:56+01:00",
+   "who": "luca",
+   "msg": "Für Andis: Regalkatalog – 17 Bibliotheks-Regaltypen + Designer-/Architektenregale, Schnitte/Ansichten, Höhen, Vergleich, TIB-Raster 5,60 m (eine HTML, Fotos eingebettet, im Browser öffnen)",
+   "files": [
+    {
+     "name": "Regaltypen_Bibliothek.html",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-05_1536/Regaltypen_Bibliothek.html",
+     "size": 15244481,
+     "kind": "file",
+     "key": "regaltypen_bibliothek.html",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1d32cbf804ed46ae97db/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/1d32cbf804ed46ae97db/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-05T15:35:32+01:00",
    "time": "2026-12-05T15:35:32+01:00",
    "who": "andis",
