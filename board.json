@@ -207,12 +207,6 @@
    "y": 45300
   },
   {
-   "id": "label:Neu / unsortiert",
-   "text": "Neu / unsortiert",
-   "x": 0,
-   "y": 46230
-  },
-  {
    "id": "label:Zeitplan",
    "text": "Zeitplan",
    "x": -3352,
@@ -29586,72 +29580,72 @@
    "w": 300
   },
   {
-   "id": "4_Entwurf/Schnitte/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v85.pdf",
+   "id": "4_Entwurf/Schnitte/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v86s.pdf",
    "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte schematisch M1-200 RotSchwarz v85",
+   "title": "TIB Schnitt West+Mitte schematisch M1-200 RotSchwarz v86s",
    "ext": "pdf",
-   "size": 137630,
+   "size": 137614,
    "date": "05.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_RotSchwarz_v85.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_RotSchwarz_v85.pdf&raw=1",
-   "thumb": "thumbs/a62d7690325d2da3.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_RotSchwarz_v86s.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_RotSchwarz_v86s.pdf&raw=1",
+   "thumb": "thumbs/a26198e0a4465745.webp",
    "ar": 1.4157,
    "dxf": [
     {
      "label": "DXF für Archicad",
-     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_Archicad_v85.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_RotSchwarz_Archicad_v85.dxf&dl=1"
+     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_Archicad_v86s.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_RotSchwarz_Archicad_v86s.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a9c3ae90d1784ff4b5d2/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8cee1364bbf94fd9b65f/",
    "section": "Entwurf · Schnitte",
    "x": 9200,
    "y": 20970,
    "w": 1699
   },
   {
-   "id": "4_Entwurf/Schnitte/TIB_Schnitt_West+Mitte_M1-200_Staffage_RotSchwarz_v85.pdf",
+   "id": "4_Entwurf/Schnitte/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v86s.pdf",
    "kind": "pdf",
-   "title": "TIB Schnitt West+Mitte M1-200 Staffage RotSchwarz v85",
+   "title": "TIB Schnitt West+Mitte M1-200 RotSchwarz v86s",
    "ext": "pdf",
-   "size": 1747325,
+   "size": 1745104,
    "date": "05.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_Staffage_RotSchwarz_v85.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_Staffage_RotSchwarz_v85.pdf&raw=1",
-   "thumb": "thumbs/7e91234cc3768311.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_RotSchwarz_v86s.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_RotSchwarz_v86s.pdf&raw=1",
+   "thumb": "thumbs/f189a99e639d85f9.webp",
    "ar": 1.4157,
    "dxf": [
     {
      "label": "DXF für Archicad",
-     "name": "TIB_Schnitt_West+Mitte_M1-200_Staffage_RotSchwarz_Archicad_v85.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_Staffage_RotSchwarz_Archicad_v85.dxf&dl=1"
+     "name": "TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_Archicad_v86s.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_M1-200_RotSchwarz_Archicad_v86s.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f5275469554841b7845d/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/47a8e01689e94a91b1d3/",
    "section": "Entwurf · Schnitte",
    "x": 10938.84,
    "y": 20970,
    "w": 1699
   },
   {
-   "id": "4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_v85.pdf",
+   "id": "4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v86s.pdf",
    "kind": "pdf",
-   "title": "TIB Schnitt-Ost Zweitafel M1-200 Staffage RotSchwarz v85",
+   "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v86s",
    "ext": "pdf",
-   "size": 1792048,
+   "size": 1791531,
    "date": "05.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_v85.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_v85.pdf&raw=1",
-   "thumb": "thumbs/6897a68b99576919.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v86s.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v86s.pdf&raw=1",
+   "thumb": "thumbs/4329367664947c2e.webp",
    "ar": 1.4157,
    "dxf": [
     {
      "label": "DXF für Archicad",
-     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_Archicad_v85.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_Archicad_v85.dxf&dl=1"
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v86s.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v86s.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/af9413860dfb4ff8b7d5/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/48fe908517f543048ca1/",
    "section": "Entwurf · Schnitte",
    "x": 9200,
    "y": 22280,
@@ -29662,6 +29656,66 @@
    "kind": "stack",
    "title": "Ältere Versionen",
    "items": [
+    {
+     "id": "4_Entwurf/Schnitte/Ältere Versionen/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v85.pdf",
+     "kind": "pdf",
+     "title": "TIB Schnitt West+Mitte schematisch M1-200 RotSchwarz v85",
+     "ext": "pdf",
+     "size": 137630,
+     "date": "05.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt_West%2BMitte_schematisch_M1-200_RotSchwarz_v85.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt_West%2BMitte_schematisch_M1-200_RotSchwarz_v85.pdf&raw=1",
+     "thumb": "thumbs/56ac531cf9bfd95a.webp",
+     "ar": 1.4157,
+     "dxf": [
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_Archicad_v85.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt_West%2BMitte_schematisch_M1-200_RotSchwarz_Archicad_v85.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7bc691a84f6f4797add8/"
+    },
+    {
+     "id": "4_Entwurf/Schnitte/Ältere Versionen/TIB_Schnitt_West+Mitte_M1-200_Staffage_RotSchwarz_v85.pdf",
+     "kind": "pdf",
+     "title": "TIB Schnitt West+Mitte M1-200 Staffage RotSchwarz v85",
+     "ext": "pdf",
+     "size": 1747325,
+     "date": "05.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt_West%2BMitte_M1-200_Staffage_RotSchwarz_v85.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt_West%2BMitte_M1-200_Staffage_RotSchwarz_v85.pdf&raw=1",
+     "thumb": "thumbs/61f77e79ff588675.webp",
+     "ar": 1.4157,
+     "dxf": [
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt_West+Mitte_M1-200_Staffage_RotSchwarz_Archicad_v85.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt_West%2BMitte_M1-200_Staffage_RotSchwarz_Archicad_v85.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/306a9e292f234c40a050/"
+    },
+    {
+     "id": "4_Entwurf/Schnitte/Ältere Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_v85.pdf",
+     "kind": "pdf",
+     "title": "TIB Schnitt-Ost Zweitafel M1-200 Staffage RotSchwarz v85",
+     "ext": "pdf",
+     "size": 1792048,
+     "date": "05.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_v85.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_v85.pdf&raw=1",
+     "thumb": "thumbs/10f10b07351ccd37.webp",
+     "ar": 1.4157,
+     "dxf": [
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_Archicad_v85.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_Staffage_RotSchwarz_Archicad_v85.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d874ee573e174c668fd4/"
+    },
     {
      "id": "4_Entwurf/Schnitte/Ältere Versionen/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v84.pdf",
      "kind": "pdf",
@@ -43357,20 +43411,6 @@
    "x": 9840,
    "y": 45550,
    "w": 600
-  },
-  {
-   "id": "5_3D-Modelle/Entwurf_Detailmodell/Ältere Versionen/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v88.3dm",
-   "kind": "file",
-   "title": "TIB Entwurf Detailmodell Anbau-Aufstockung-Fassade-v40 v88",
-   "ext": "3dm",
-   "size": 1671200089,
-   "date": "27.11.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/5_3D-Modelle/Entwurf_Detailmodell/%C3%84ltere%20Versionen/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v88.3dm&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/5_3D-Modelle/Entwurf_Detailmodell/%C3%84ltere%20Versionen/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v88.3dm&raw=1",
-   "section": "Neu / unsortiert",
-   "x": 0,
-   "y": 46480,
-   "w": 300
   },
   {
    "id": "html/zeitplan.html",

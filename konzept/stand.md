@@ -72,9 +72,9 @@ Verbindung Bestand / Anbau (Schnitt Ost, Ostflügel): Beide Häuser behalten ihr
 | Axonometrie Südwest, Rot-Gelb-Schwarz, A1 | 2026-11-24 | [PNG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-RotGelb_A1_v19.png&raw=1) |
 | Axonometrie Geschosse, A1 | 2026-11-24 | [PNG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-Geschosse_A1_v17.png&raw=1) |
 | Flächenbilanz Nutzungsflächen Ist / Soll, A3 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/430620fe4c16469faefa/) |
-| Schnitt Ost, zwei Tafeln, Rot-Schwarz mit Staffage, M 1:200 | 2026-12-05 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/af9413860dfb4ff8b7d5/) |
-| Schnitte West + Mitte, Rot-Schwarz mit Staffage, M 1:200 | 2026-12-05 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/f5275469554841b7845d/) |
-| Schnitte West + Mitte, schematisch, Rot-Schwarz, M 1:200 | 2026-12-05 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/a9c3ae90d1784ff4b5d2/) |
+| Schnitt Ost, zwei Tafeln, Rot-Schwarz mit Staffage, M 1:200 | 2026-12-05 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/48fe908517f543048ca1/) |
+| Schnitte West + Mitte, Rot-Schwarz mit Staffage, M 1:200 | 2026-12-05 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/47a8e01689e94a91b1d3/) |
+| Schnitte West + Mitte, schematisch, Rot-Schwarz, M 1:200 | 2026-12-05 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/8cee1364bbf94fd9b65f/) |
 | Ansichten Nord / Ost / Süd / West, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/620ed1c02af047d09516/) |
 | Ansichten Nord / Ost / Süd / West, Rot-Schwarz, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/3ecba86d645f4b6fb38a/) |
 | Ansichten, Rot-Schwarz, mit Schatten, M 1:200 | 2026-12-04 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/d6e7099da1124978826c/) |
