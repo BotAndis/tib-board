@@ -1,6 +1,45 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-05T15:35:32+01:00",
+   "time": "2026-12-05T15:35:32+01:00",
+   "who": "andis",
+   "msg": "Fassadenschnitt M 1:50 v20 (vorher v18): Dachrandstreifen nicht begehbar, keine Dachterrasse und keine Figuren mehr darauf; Unterkanten-Koten mit Dreieck unter der Linie, lichte Höhen (Café 3,29, Luftraum bis Abhangdecke 2.OG +11,14 = 7,23); Deckenkopf Anbau an der Fuge 2.OG (3D v113); RotSchwarz + SW + DXF",
+   "files": [
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v20.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-05_1535/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v20.pdf",
+     "size": 2064614,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d4e49c5e5b974f31a0cf/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/d4e49c5e5b974f31a0cf/?dl=1",
+     "thumb": "thumbs/up/87fb3c78bbeb6b7f.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v20.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-05_1535/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v20.pdf",
+     "size": 2060975,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht_sw.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ebee55cfcbe544e39f80/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/ebee55cfcbe544e39f80/?dl=1",
+     "thumb": "thumbs/up/82f8fbbc0824c344.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v20.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-05_1535/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v20.dxf",
+     "size": 8481346,
+     "kind": "file",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a37d23557b7a4a4cb712/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a37d23557b7a4a4cb712/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-05T11:12:15+01:00",
    "time": "2026-12-05T11:12:15+01:00",
    "who": "andis",
