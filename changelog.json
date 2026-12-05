@@ -1,6 +1,25 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-05T21:10:26+01:00",
+   "time": "2026-12-05T21:10:26+01:00",
+   "who": "luca",
+   "msg": "Innenhof-Perspektive Arkade 8K (v14): Blick unter der Arkade entlang, Kiesstreifen mit Stützen an der Fassade, Sitzmauer mit Holzbänken, Kleinpflaster-Verlauf zum Hügel, Laub im ganzen Hof",
+   "files": [
+    {
+     "name": "TIB_v14_hof_arkade_8K.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-05_2110/TIB_v14_hof_arkade_8K.jpg",
+     "size": 11631182,
+     "kind": "image",
+     "key": "tib_v14_hof_arkade_8k.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/86fb4aec37d24f60926b/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/86fb4aec37d24f60926b/?dl=1",
+     "thumb": "thumbs/up/8a60340866fcc90d.webp",
+     "ar": 1.7787
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-05T20:33:58+01:00",
    "time": "2026-12-05T20:33:58+01:00",
    "who": "luca",
