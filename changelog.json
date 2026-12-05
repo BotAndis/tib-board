@@ -1,6 +1,65 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-05T23:13:33+01:00",
+   "time": "2026-12-05T23:13:33+01:00",
+   "who": "luca",
+   "msg": "Bodenbeläge EG v8 (ersetzt v7): Ring um die TIB ist Betonband 1,20 m (Ortbeton hell, fugenlos, bündig – wie im Bestand laut Street View) statt Kies, außen und im Innenhof als Kontur; Betonplatten 40x40 mit Fuge 6 mm, Kleinpflaster-Verlauf, Flachstahl-Schwellen. Gelayerte DXF (EG + Außenanlage): Betonband Ortbeton, Betonband Kante, Kleinpflaster 10x10, Betonplatten 40x40, Schwelle Flachstahl",
+   "files": [
+    {
+     "name": "TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v8.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-05_2313/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v8.pdf",
+     "size": 32099225,
+     "kind": "pdf",
+     "key": "tib_eg_bodenbelaege_mit_schraffur_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7146618bab1a46519ae3/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/7146618bab1a46519ae3/?dl=1",
+     "thumb": "thumbs/up/5ce02546ca09d5c1.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_EG_Bodenbelaege_ohne-Schraffur_M1-200_v8.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-05_2313/TIB_EG_Bodenbelaege_ohne-Schraffur_M1-200_v8.pdf",
+     "size": 11796423,
+     "kind": "pdf",
+     "key": "tib_eg_bodenbelaege_ohne-schraffur_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/30f9414181ac4ce2890f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/30f9414181ac4ce2890f/?dl=1",
+     "thumb": "thumbs/up/1e15066e3d0fbabf.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_EG_Bodenbelaege_Schraffur-Reet_M1-200_v8.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-05_2313/TIB_EG_Bodenbelaege_Schraffur-Reet_M1-200_v8.pdf",
+     "size": 22132866,
+     "kind": "pdf",
+     "key": "tib_eg_bodenbelaege_schraffur-reet_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a25abf26dd2e4050ab46/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a25abf26dd2e4050ab46/?dl=1",
+     "thumb": "thumbs/up/efa2f13108a166bc.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_EG_Bodenbelaege_M1-200_v8.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-05_2313/TIB_EG_Bodenbelaege_M1-200_v8.dxf",
+     "size": 132250249,
+     "kind": "file",
+     "key": "tib_eg_bodenbelaege_m1-200.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/99e97068d3e7496e92f3/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/99e97068d3e7496e92f3/?dl=1"
+    },
+    {
+     "name": "TIB_Aussenanlage_Vorplatz_Wilhelm-Busch-Strasse_M1-200_2026-12-05_v8_Betonband.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-05_2313/TIB_Aussenanlage_Vorplatz_Wilhelm-Busch-Strasse_M1-200_2026-12-05_v8_Betonband.dxf",
+     "size": 5509255,
+     "kind": "file",
+     "key": "tib_aussenanlage_vorplatz_wilhelm-busch-strasse_m1-200_2026-12-05_v8_betonband.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/620c2e046a1f419eb5f0/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/620c2e046a1f419eb5f0/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-05T21:10:26+01:00",
    "time": "2026-12-05T21:10:26+01:00",
    "who": "luca",
