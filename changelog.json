@@ -1,6 +1,45 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-06T17:11:07+01:00",
+   "time": "2026-12-06T17:11:07+01:00",
+   "who": "andis",
+   "msg": "Fassadenschnitt + Ansicht Süd v22: Dachrand Option C – Rundgang auf Rost und Brettsperrholz, Gefälle zur Kehle, Betonplatten 70/70/4 auf Stelzlagern, Glasgeländer mit Streben 20×80, Vorhang hängt an Konsole +11,25, Attika Anbau 0,54 zurück auch an der Fuge",
+   "files": [
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v22.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v22.pdf",
+     "size": 2093254,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht_sw.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a2d031414cf7454690a8/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a2d031414cf7454690a8/?dl=1",
+     "thumb": "thumbs/up/2f364257062107ac.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v22.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v22.pdf",
+     "size": 2096779,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ae28102c99b4ec2b742/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3ae28102c99b4ec2b742/?dl=1",
+     "thumb": "thumbs/up/c9d5bd2c31100ef1.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v22.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v22.dxf",
+     "size": 8646836,
+     "kind": "file",
+     "key": "tib_fassadenschnitt_m1-50_schnitt+ansicht.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8ead729fc7a74af08f40/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/8ead729fc7a74af08f40/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-06T17:10:33+01:00",
    "time": "2026-12-06T17:10:33+01:00",
    "who": "andis",
