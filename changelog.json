@@ -1,6 +1,43 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-06T06:46:09+01:00",
+   "time": "2026-12-06T06:46:09+01:00",
+   "who": "luca",
+   "msg": "Innenhof Bankecke 8K v17: kleine Buesche ueber die ganze Gruenflaeche, Plattenraster 40x40 buendig an Mauer und Fassade (Teilmasse je Streifen). DXF v9: Layer Betonplatten 40x40 mit buendigem Raster, PDFs v8 bleiben gueltig",
+   "files": [
+    {
+     "name": "TIB_v17_hof_bankecke_8K.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-06_0646/TIB_v17_hof_bankecke_8K.jpg",
+     "size": 12460894,
+     "kind": "image",
+     "key": "tib_v17_hof_bankecke_8k.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/82d1c2494a64460195f8/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/82d1c2494a64460195f8/?dl=1",
+     "thumb": "thumbs/up/1e3785a56e2a0fa8.webp",
+     "ar": 1.7787
+    },
+    {
+     "name": "TIB_EG_Bodenbelaege_M1-200_v9.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-06_0646/TIB_EG_Bodenbelaege_M1-200_v9.dxf",
+     "size": 132249716,
+     "kind": "file",
+     "key": "tib_eg_bodenbelaege_m1-200.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/51443468669a4461a597/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/51443468669a4461a597/?dl=1"
+    },
+    {
+     "name": "TIB_Aussenanlage_Vorplatz_Wilhelm-Busch-Strasse_M1-200_2026-12-06_v9_Betonband.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-06_0646/TIB_Aussenanlage_Vorplatz_Wilhelm-Busch-Strasse_M1-200_2026-12-06_v9_Betonband.dxf",
+     "size": 5508852,
+     "kind": "file",
+     "key": "tib_aussenanlage_vorplatz_wilhelm-busch-strasse_m1-200_2026-12-06_v9_betonband.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2878bf2392c94aaa874c/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/2878bf2392c94aaa874c/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-06T02:21:55+01:00",
    "time": "2026-12-06T02:21:55+01:00",
    "who": "luca",
