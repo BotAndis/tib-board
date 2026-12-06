@@ -1,6 +1,23 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-06T17:12:44+01:00",
+   "time": "2026-12-06T17:12:44+01:00",
+   "who": "andis",
+   "msg": "Diagramme Dachrand Option C v4: Dachaufsicht mit Türen, Belag 70×70, Abläufen und Fallleitungen; Schnitte Bestand und Anbau, Ansicht Süd, Lastweg, Fuge, Ablauf und Schwelle",
+   "files": [
+    {
+     "name": "TIB_Dachrand_OptionC_v4.html",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1712-2/TIB_Dachrand_OptionC_v4.html",
+     "size": 180856,
+     "kind": "file",
+     "key": "tib_dachrand_optionc.html",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b54ff39a231c49dca562/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/b54ff39a231c49dca562/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-06T17:12:26+01:00",
    "time": "2026-12-06T17:12:26+01:00",
    "who": "andis",
