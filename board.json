@@ -44526,6 +44526,25 @@
    "section": "Hängeplan"
   },
   {
+   "id": "up:Luca/2026-12-06_0716/TIB_v17_hof_arkade_8K.jpg",
+   "kind": "image",
+   "title": "TIB v17 hof arkade 8K",
+   "ext": "jpg",
+   "size": 11699679,
+   "date": "06.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/c2704c32c7794c4abec7/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c2704c32c7794c4abec7/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c2704c32c7794c4abec7/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "thumb": "thumbs/up/0177a7b57487738c.webp",
+   "ar": 1.7787,
+   "msg": "Innenhof Arkade 8K v17: kleine Buesche ueber die ganze Gruenflaeche, Plattenraster 40x40 buendig an Mauer und Fassade, Betonband entlang der Glasfassade",
+   "x": 0,
+   "y": -3010,
+   "w": 2134
+  },
+  {
    "id": "up:Luca/2026-12-06_0646/TIB_v17_hof_bankecke_8K.jpg",
    "kind": "image",
    "title": "TIB v17 hof bankecke 8K",
@@ -44540,7 +44559,7 @@
    "thumb": "thumbs/up/1e3785a56e2a0fa8.webp",
    "ar": 1.7787,
    "msg": "Innenhof Bankecke 8K v17: kleine Buesche ueber die ganze Gruenflaeche, Plattenraster 40x40 buendig an Mauer und Fassade (Teilmasse je Streifen). DXF v9: Layer Betonplatten 40x40 mit buendigem Raster, PDFs v8 bleiben gueltig",
-   "x": 0,
+   "x": 2194,
    "y": -3010,
    "w": 2134
   },
@@ -44557,25 +44576,8 @@
    "inbox": "luca",
    "section": "Upload · Luca",
    "msg": "Innenhof Bankecke 8K v17: kleine Buesche ueber die ganze Gruenflaeche, Plattenraster 40x40 buendig an Mauer und Fassade (Teilmasse je Streifen). DXF v9: Layer Betonplatten 40x40 mit buendigem Raster, PDFs v8 bleiben gueltig",
-   "x": 2194,
-   "y": -3010,
-   "w": 1200
-  },
-  {
-   "id": "up:Luca/2026-12-06_0646/TIB_Aussenanlage_Vorplatz_Wilhelm-Busch-Strasse_M1-200_2026-12-06_v9_Betonband.dxf",
-   "kind": "file",
-   "title": "TIB Aussenanlage Vorplatz Wilhelm-Busch-Strasse M1-200 2026-12-06 v9 Betonband",
-   "ext": "dxf",
-   "size": 5508852,
-   "date": "06.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/2878bf2392c94aaa874c/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2878bf2392c94aaa874c/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2878bf2392c94aaa874c/",
-   "inbox": "luca",
-   "section": "Upload · Luca",
-   "msg": "Innenhof Bankecke 8K v17: kleine Buesche ueber die ganze Gruenflaeche, Plattenraster 40x40 buendig an Mauer und Fassade (Teilmasse je Streifen). DXF v9: Layer Betonplatten 40x40 mit buendigem Raster, PDFs v8 bleiben gueltig",
-   "x": 3454,
-   "y": -3010,
+   "x": 0,
+   "y": -1700,
    "w": 1200
   },
   {
@@ -44583,6 +44585,20 @@
    "kind": "stack",
    "title": "Ältere Uploads",
    "items": [
+    {
+     "id": "up:Luca/2026-12-06_0646/TIB_Aussenanlage_Vorplatz_Wilhelm-Busch-Strasse_M1-200_2026-12-06_v9_Betonband.dxf",
+     "kind": "file",
+     "title": "TIB Aussenanlage Vorplatz Wilhelm-Busch-Strasse M1-200 2026-12-06 v9 Betonband",
+     "ext": "dxf",
+     "size": 5508852,
+     "date": "06.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/2878bf2392c94aaa874c/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2878bf2392c94aaa874c/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2878bf2392c94aaa874c/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Innenhof Bankecke 8K v17: kleine Buesche ueber die ganze Gruenflaeche, Plattenraster 40x40 buendig an Mauer und Fassade (Teilmasse je Streifen). DXF v9: Layer Betonplatten 40x40 mit buendigem Raster, PDFs v8 bleiben gueltig"
+    },
     {
      "id": "up:Luca/2026-12-06_0221/TIB_v15_hof_arkade_8K.jpg",
      "kind": "image",
@@ -46960,7 +46976,7 @@
    ],
    "inbox": "luca",
    "section": "Upload · Luca",
-   "x": 0,
+   "x": 1260,
    "y": -1700,
    "w": 1200
   },
@@ -49209,7 +49225,7 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=289",
+   "url": "html/changelog.html?n=290",
    "live": true,
    "ar": 1.3333,
    "x": 5600,

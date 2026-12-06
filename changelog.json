@@ -1,6 +1,25 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-06T07:16:10+01:00",
+   "time": "2026-12-06T07:16:10+01:00",
+   "who": "luca",
+   "msg": "Innenhof Arkade 8K v17: kleine Buesche ueber die ganze Gruenflaeche, Plattenraster 40x40 buendig an Mauer und Fassade, Betonband entlang der Glasfassade",
+   "files": [
+    {
+     "name": "TIB_v17_hof_arkade_8K.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-06_0716/TIB_v17_hof_arkade_8K.jpg",
+     "size": 11699679,
+     "kind": "image",
+     "key": "tib_v17_hof_arkade_8k.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c2704c32c7794c4abec7/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/c2704c32c7794c4abec7/?dl=1",
+     "thumb": "thumbs/up/0177a7b57487738c.webp",
+     "ar": 1.7787
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-06T06:46:09+01:00",
    "time": "2026-12-06T06:46:09+01:00",
    "who": "luca",
