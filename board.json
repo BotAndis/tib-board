@@ -44412,7 +44412,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v18.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v18.pdf&raw=1",
    "thumb": "thumbs/a80826912885ba27.webp",
-   "ar": 0.7064,
+   "ar": 0.6608,
    "dxf": [
     {
      "label": "DXF für Archicad",
@@ -44427,12 +44427,18 @@
    ],
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/76ecd07efda0454c970b/",
    "x": 22535,
-   "y": 259,
+   "y": 201,
    "w": 594,
    "req": "p5",
    "hp": true,
    "moved": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "crop": {
+    "x": 0,
+    "y": 58,
+    "w": 594,
+    "ar": 0.7064
+   }
   },
   {
    "id": "hp:1a245c2d4e9:4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v1.pdf",
