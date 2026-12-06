@@ -49198,6 +49198,19 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
+  },
+  {
+   "id": "kopie-mxbquof20/ph:mx20lytx",
+   "kind": "ph",
+   "title": "Pikto",
+   "x": 23172.5,
+   "y": 697.4522351576607,
+   "w": 375,
+   "ar": 1.4141,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan",
+   "upload": true
   }
  ]
 }
