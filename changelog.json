@@ -1,6 +1,47 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-06T17:10:33+01:00",
+   "time": "2026-12-06T17:10:33+01:00",
+   "who": "andis",
+   "msg": "Schnitte v89s: Dachrand Option C – Rundgang +11,55 begehbar mit Glasgeländer bis +12,45, Rost HEB 300 bis zur Attika, Rippendecke Bestand bleibt (geneigt, schwarz), Attika Anbau 0,54 zurück auf +12,45 an allen Seiten, Aufstockung +0,15, Türen 3.OG je Seite mittig, Notleitungen",
+   "files": [
+    {
+     "name": "TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v89s.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1710/TIB_Schnitt_West+Mitte_M1-200_RotSchwarz_v89s.pdf",
+     "size": 1808139,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_m1-200_rotschwarz_v89s.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/de08d57683bb4126aa91/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/de08d57683bb4126aa91/?dl=1",
+     "thumb": "thumbs/up/da2360acf0169e5a.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v89s.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1710/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v89s.pdf",
+     "size": 140359,
+     "kind": "pdf",
+     "key": "tib_schnitt_west+mitte_schematisch_m1-200_rotschwarz_v89s.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/13fcae8074ed4390a026/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/13fcae8074ed4390a026/?dl=1",
+     "thumb": "thumbs/up/f695371150a59bcd.webp",
+     "ar": 1.4157
+    },
+    {
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v89s.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1710/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v89s.pdf",
+     "size": 1868316,
+     "kind": "pdf",
+     "key": "tib_schnitt-ost_zweitafel_m1-200_rotschwarz_v89s.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/89f1907f3b5d4637a051/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/89f1907f3b5d4637a051/?dl=1",
+     "thumb": "thumbs/up/6ca92c5ec036fcb5.webp",
+     "ar": 1.4157
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-06T07:16:10+01:00",
    "time": "2026-12-06T07:16:10+01:00",
    "who": "luca",
