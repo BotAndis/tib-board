@@ -44284,15 +44284,21 @@
    "dl": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_weiss_v2.png",
    "raw": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_weiss_v2.png",
    "url": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_weiss_v2.png",
-   "x": 18192,
+   "x": 18180,
    "y": 639,
    "w": 273,
    "moved": true,
    "upload": true,
-   "ar": 1.5,
+   "ar": 1.1568,
    "thumb": "uploads/thumbs/TIB_Pikto_D1_Die-Mittelspur_riso_weiss_v2.png.webp",
    "hp": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 273,
+    "ar": 1.5
+   }
   },
   {
    "id": "uploads/TIB_Pikto_D6_Schnitt-durch-die-Mitte_riso_weiss_v2.png",
