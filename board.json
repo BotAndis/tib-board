@@ -222,21 +222,21 @@
    "id": "label:Upload · Luca",
    "text": "Upload · Luca",
    "x": 0,
-   "y": -3150,
+   "y": -3260,
    "inbox": true
   },
   {
    "id": "label:Upload · Andis",
    "text": "Upload · Andis",
    "x": 9200,
-   "y": -3150,
+   "y": -3260,
    "inbox": true
   },
   {
    "id": "label:Changelog",
    "text": "Changelog",
    "x": 5600,
-   "y": -3150,
+   "y": -3260,
    "inbox": true
   }
  ],
@@ -44526,6 +44526,25 @@
    "section": "Hängeplan"
   },
   {
+   "id": "up:Luca/2026-12-06_0148/TIB_v15_hof_bankecke_8K.jpg",
+   "kind": "image",
+   "title": "TIB v15 hof bankecke 8K",
+   "ext": "jpg",
+   "size": 12451355,
+   "date": "06.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/ce42501f454b42cbac87/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ce42501f454b42cbac87/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ce42501f454b42cbac87/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "thumb": "thumbs/up/61959c1042d813cb.webp",
+   "ar": 1.7787,
+   "msg": "Innenhof-Perspektive Bankecke 8K v15: Platten 40x40 mit Fugen, Sitzmauer fugenloser Sichtbeton, Ring um die TIB als Betonband",
+   "x": 0,
+   "y": -3010,
+   "w": 2134
+  },
+  {
    "id": "up:Luca/2026-12-05_2313/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v8.pdf",
    "kind": "pdf",
    "title": "TIB EG Bodenbelaege mit Schraffur M1-200 v8",
@@ -44540,8 +44559,8 @@
    "thumb": "thumbs/up/5ce02546ca09d5c1.webp",
    "ar": 0.7782,
    "msg": "Bodenbeläge EG v8 (ersetzt v7): Ring um die TIB ist Betonband 1,20 m (Ortbeton hell, fugenlos, bündig – wie im Bestand laut Street View) statt Kies, außen und im Innenhof als Kontur; Betonplatten 40x40 mit Fuge 6 mm, Kleinpflaster-Verlauf, Flachstahl-Schwellen. Gelayerte DXF (EG + Außenanlage): Betonband Ortbeton, Betonband Kante, Kleinpflaster 10x10, Betonplatten 40x40, Schwelle Flachstahl",
-   "x": 0,
-   "y": -2900,
+   "x": 2194,
+   "y": -3010,
    "w": 934
   },
   {
@@ -44559,27 +44578,8 @@
    "thumb": "thumbs/up/1e15066e3d0fbabf.webp",
    "ar": 0.7782,
    "msg": "Bodenbeläge EG v8 (ersetzt v7): Ring um die TIB ist Betonband 1,20 m (Ortbeton hell, fugenlos, bündig – wie im Bestand laut Street View) statt Kies, außen und im Innenhof als Kontur; Betonplatten 40x40 mit Fuge 6 mm, Kleinpflaster-Verlauf, Flachstahl-Schwellen. Gelayerte DXF (EG + Außenanlage): Betonband Ortbeton, Betonband Kante, Kleinpflaster 10x10, Betonplatten 40x40, Schwelle Flachstahl",
-   "x": 994,
-   "y": -2900,
-   "w": 934
-  },
-  {
-   "id": "up:Luca/2026-12-05_2313/TIB_EG_Bodenbelaege_Schraffur-Reet_M1-200_v8.pdf",
-   "kind": "pdf",
-   "title": "TIB EG Bodenbelaege Schraffur-Reet M1-200 v8",
-   "ext": "pdf",
-   "size": 22132866,
-   "date": "05.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/a25abf26dd2e4050ab46/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a25abf26dd2e4050ab46/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a25abf26dd2e4050ab46/",
-   "inbox": "luca",
-   "section": "Upload · Luca",
-   "thumb": "thumbs/up/efa2f13108a166bc.webp",
-   "ar": 0.7782,
-   "msg": "Bodenbeläge EG v8 (ersetzt v7): Ring um die TIB ist Betonband 1,20 m (Ortbeton hell, fugenlos, bündig – wie im Bestand laut Street View) statt Kies, außen und im Innenhof als Kontur; Betonplatten 40x40 mit Fuge 6 mm, Kleinpflaster-Verlauf, Flachstahl-Schwellen. Gelayerte DXF (EG + Außenanlage): Betonband Ortbeton, Betonband Kante, Kleinpflaster 10x10, Betonplatten 40x40, Schwelle Flachstahl",
-   "x": 1988,
-   "y": -2900,
+   "x": 3188,
+   "y": -3010,
    "w": 934
   },
   {
@@ -44587,6 +44587,22 @@
    "kind": "stack",
    "title": "Ältere Uploads",
    "items": [
+    {
+     "id": "up:Luca/2026-12-05_2313/TIB_EG_Bodenbelaege_Schraffur-Reet_M1-200_v8.pdf",
+     "kind": "pdf",
+     "title": "TIB EG Bodenbelaege Schraffur-Reet M1-200 v8",
+     "ext": "pdf",
+     "size": 22132866,
+     "date": "05.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a25abf26dd2e4050ab46/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a25abf26dd2e4050ab46/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a25abf26dd2e4050ab46/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "thumb": "thumbs/up/efa2f13108a166bc.webp",
+     "ar": 0.7782,
+     "msg": "Bodenbeläge EG v8 (ersetzt v7): Ring um die TIB ist Betonband 1,20 m (Ortbeton hell, fugenlos, bündig – wie im Bestand laut Street View) statt Kies, außen und im Innenhof als Kontur; Betonplatten 40x40 mit Fuge 6 mm, Kleinpflaster-Verlauf, Flachstahl-Schwellen. Gelayerte DXF (EG + Außenanlage): Betonband Ortbeton, Betonband Kante, Kleinpflaster 10x10, Betonplatten 40x40, Schwelle Flachstahl"
+    },
     {
      "id": "up:Luca/2026-12-05_2313/TIB_EG_Bodenbelaege_M1-200_v8.dxf",
      "kind": "file",
@@ -45122,7 +45138,7 @@
      "inbox": "luca",
      "section": "Upload · Luca",
      "thumb": "thumbs/up/80868128e78f7eea.webp",
-     "ar": 1,
+     "ar": 1.0,
      "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu"
     },
     {
@@ -46884,8 +46900,8 @@
    ],
    "inbox": "luca",
    "section": "Upload · Luca",
-   "x": 2982,
-   "y": -2900,
+   "x": 0,
+   "y": -1700,
    "w": 1200
   },
   {
@@ -46902,7 +46918,7 @@
    "section": "Upload · Andis",
    "msg": "3D-Modell v115 (Rhino-8-Format, öffnet in Rhino 8 und 9), vorher v111: Dach Anbau und Abhangdecken nach Festlegung 01.12. (v112), Abhangdecke 2.OG an der Fuge Bestand/Anbau (v113), Brücke Nord +0,20 damit die Dachdecke ohne Stufe durchläuft (v114), Abhangdecke Brücke Nord auf UK +11,14 wie Regelbereich, Querträger schauen 17 cm heraus (v115). Ersetztes auf 06_Ersetzt",
    "x": 9200,
-   "y": -2900,
+   "y": -3010,
    "w": 1200
   },
   {
@@ -46919,7 +46935,7 @@
    "section": "Upload · Andis",
    "msg": "3D-Modell v115 (Rhino-8-Format, öffnet in Rhino 8 und 9), vorher v111: Dach Anbau und Abhangdecken nach Festlegung 01.12. (v112), Abhangdecke 2.OG an der Fuge Bestand/Anbau (v113), Brücke Nord +0,20 damit die Dachdecke ohne Stufe durchläuft (v114), Abhangdecke Brücke Nord auf UK +11,14 wie Regelbereich, Querträger schauen 17 cm heraus (v115). Ersetztes auf 06_Ersetzt",
    "x": 10460,
-   "y": -2900,
+   "y": -3010,
    "w": 1200
   },
   {
@@ -46938,7 +46954,7 @@
    "ar": 0.7064,
    "msg": "Fassadenschnitt M 1:50 v20 (vorher v18): Dachrandstreifen nicht begehbar, keine Dachterrasse und keine Figuren mehr darauf; Unterkanten-Koten mit Dreieck unter der Linie, lichte Höhen (Café 3,29, Luftraum bis Abhangdecke 2.OG +11,14 = 7,23); Deckenkopf Anbau an der Fuge 2.OG (3D v113); RotSchwarz + SW + DXF",
    "x": 11720,
-   "y": -2900,
+   "y": -3010,
    "w": 848
   },
   {
@@ -49122,7 +49138,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "x": 12628,
-   "y": -2900,
+   "y": -3010,
    "w": 1200
   },
   {
@@ -49133,11 +49149,11 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=286",
+   "url": "html/changelog.html?n=287",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
-   "y": -2900,
+   "y": -3010,
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
