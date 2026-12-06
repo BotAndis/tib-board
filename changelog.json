@@ -1,6 +1,25 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-06T02:21:55+01:00",
+   "time": "2026-12-06T02:21:55+01:00",
+   "who": "luca",
+   "msg": "Innenhof-Perspektive Arkade 8K v15: Platten 40x40 mit Fugen, Sitzmauer fugenloser Sichtbeton, Ring um die TIB als Betonband",
+   "files": [
+    {
+     "name": "TIB_v15_hof_arkade_8K.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-06_0221/TIB_v15_hof_arkade_8K.jpg",
+     "size": 11690910,
+     "kind": "image",
+     "key": "tib_v15_hof_arkade_8k.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a40c7ea31b224b23a323/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a40c7ea31b224b23a323/?dl=1",
+     "thumb": "thumbs/up/82f4794a75c6a027.webp",
+     "ar": 1.7787
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-06T01:48:49+01:00",
    "time": "2026-12-06T01:48:49+01:00",
    "who": "luca",
