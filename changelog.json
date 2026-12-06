@@ -1,6 +1,124 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-06T17:11:28+01:00",
+   "time": "2026-12-06T17:11:28+01:00",
+   "who": "andis",
+   "msg": "Grundrisse Master v111 + Staffage EG v25 / 1.OG v35 / 2.OG v22 / 3.OG v14: 3.OG Rundgang mit Glasgeländer, Belag 70×70, Rinne, Türen je Seite mittig, Attika Anbau 0,54 zurück; Dachabläufe + Fallleitungen an der ersten Stützenreihe, Notleitungen bis zur Kolonnade; Treppen 2.OG→3.OG +0,15; EG Kommunikation eine Fläche",
+   "files": [
+    {
+     "name": "TIB_Entwurf-3OG_RotSchwarz_M1-300_A3_v111.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711-2/TIB_Entwurf-3OG_RotSchwarz_M1-300_A3_v111.pdf",
+     "size": 717730,
+     "kind": "pdf",
+     "key": "tib_entwurf-3og_rotschwarz_m1-300_a3.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d1bc7f3c73e240389c89/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/d1bc7f3c73e240389c89/?dl=1",
+     "thumb": "thumbs/up/3f95eb9b65089f07.webp",
+     "ar": 0.7073
+    },
+    {
+     "name": "TIB_Entwurf-2OG_RotSchwarz_M1-300_A3_v111.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711-2/TIB_Entwurf-2OG_RotSchwarz_M1-300_A3_v111.pdf",
+     "size": 962106,
+     "kind": "pdf",
+     "key": "tib_entwurf-2og_rotschwarz_m1-300_a3.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5eba4920649145f69ca4/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/5eba4920649145f69ca4/?dl=1",
+     "thumb": "thumbs/up/b89e24f0e6376c71.webp",
+     "ar": 0.7073
+    },
+    {
+     "name": "TIB_Entwurf-1OG_RotSchwarz_M1-300_A3_v111.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711-2/TIB_Entwurf-1OG_RotSchwarz_M1-300_A3_v111.pdf",
+     "size": 834601,
+     "kind": "pdf",
+     "key": "tib_entwurf-1og_rotschwarz_m1-300_a3.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/78df6cf62d5f41118c49/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/78df6cf62d5f41118c49/?dl=1",
+     "thumb": "thumbs/up/2b21f12857278387.webp",
+     "ar": 0.7073
+    },
+    {
+     "name": "TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v111.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711-2/TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v111.pdf",
+     "size": 1000620,
+     "kind": "pdf",
+     "key": "tib_entwurf-eg_rotschwarz_m1-300_a3.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3dd61b8a5e754b0a82dc/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/3dd61b8a5e754b0a82dc/?dl=1",
+     "thumb": "thumbs/up/96a7090ee69da097.webp",
+     "ar": 0.7073
+    },
+    {
+     "name": "TIB_Entwurf-1UG_RotSchwarz_M1-300_A3_v111.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711-2/TIB_Entwurf-1UG_RotSchwarz_M1-300_A3_v111.pdf",
+     "size": 861528,
+     "kind": "pdf",
+     "key": "tib_entwurf-1ug_rotschwarz_m1-300_a3.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/88276eb4cf9e4abb932d/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/88276eb4cf9e4abb932d/?dl=1",
+     "thumb": "thumbs/up/fa2ec59755f29ce3.webp",
+     "ar": 0.7073
+    },
+    {
+     "name": "TIB_Entwurf-2UG_RotSchwarz_M1-300_A3_v111.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711-2/TIB_Entwurf-2UG_RotSchwarz_M1-300_A3_v111.pdf",
+     "size": 682711,
+     "kind": "pdf",
+     "key": "tib_entwurf-2ug_rotschwarz_m1-300_a3.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b1136cf2063f4e6e95a0/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/b1136cf2063f4e6e95a0/?dl=1",
+     "thumb": "thumbs/up/bfde7e4a4fba41ba.webp",
+     "ar": 0.7073
+    },
+    {
+     "name": "TIB_EG_Staffage_M1-200_v25.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711-2/TIB_EG_Staffage_M1-200_v25.pdf",
+     "size": 3181261,
+     "kind": "pdf",
+     "key": "tib_eg_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b1a5815dc66946c9ab97/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/b1a5815dc66946c9ab97/?dl=1",
+     "thumb": "thumbs/up/45d70a58c144cb00.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_1OG_Staffage_M1-200_v35.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711-2/TIB_1OG_Staffage_M1-200_v35.pdf",
+     "size": 5221036,
+     "kind": "pdf",
+     "key": "tib_1og_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b8adbb19d14742cb9ddf/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/b8adbb19d14742cb9ddf/?dl=1",
+     "thumb": "thumbs/up/00e0ad82df42531d.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_2OG_Staffage_M1-200_v22.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711-2/TIB_2OG_Staffage_M1-200_v22.pdf",
+     "size": 3702683,
+     "kind": "pdf",
+     "key": "tib_2og_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f32938225bf24ddb89ac/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/f32938225bf24ddb89ac/?dl=1",
+     "thumb": "thumbs/up/5f6805a667ecb7f6.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_3OG_Staffage_M1-200_v14.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1711-2/TIB_3OG_Staffage_M1-200_v14.pdf",
+     "size": 1307485,
+     "kind": "pdf",
+     "key": "tib_3og_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f1c46c8bb67545a78b78/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/f1c46c8bb67545a78b78/?dl=1",
+     "thumb": "thumbs/up/cdc6b84069f8cea2.webp",
+     "ar": 0.7782
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-06T17:11:07+01:00",
    "time": "2026-12-06T17:11:07+01:00",
    "who": "andis",
