@@ -1,6 +1,36 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-06T17:12:26+01:00",
+   "time": "2026-12-06T17:12:26+01:00",
+   "who": "andis",
+   "msg": "Tragwerk Aufstockung + Oberlicht v18: Trägerrost HEB 300 läuft bis zur Attika durch (Rundgang), Randträger RHS 300×200 umlaufend, Vorhang hängt an Konsolen, Höhen 3.OG +0,15",
+   "files": [
+    {
+     "name": "TIB_Tragwerk_Aufstockung+Oberlicht_Lastabtrag_Beschriftet_SW_v18.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1712/TIB_Tragwerk_Aufstockung+Oberlicht_Lastabtrag_Beschriftet_SW_v18.pdf",
+     "size": 78743,
+     "kind": "pdf",
+     "key": "tib_tragwerk_aufstockung+oberlicht_lastabtrag_beschriftet_sw.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8826f034237341d6b0eb/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/8826f034237341d6b0eb/?dl=1",
+     "thumb": "thumbs/up/fe37092a27cd883f.webp",
+     "ar": 0.7073
+    },
+    {
+     "name": "TIB_Tragwerk_Aufstockung+Oberlicht_Lastabtrag_Beschriftet_Farbe_v18.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-06_1712/TIB_Tragwerk_Aufstockung+Oberlicht_Lastabtrag_Beschriftet_Farbe_v18.pdf",
+     "size": 79085,
+     "kind": "pdf",
+     "key": "tib_tragwerk_aufstockung+oberlicht_lastabtrag_beschriftet_farbe.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/15dd434f43df42a9a0c3/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/15dd434f43df42a9a0c3/?dl=1",
+     "thumb": "thumbs/up/40c2ecc37f5fd998.webp",
+     "ar": 0.7073
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-06T17:11:28+01:00",
    "time": "2026-12-06T17:11:28+01:00",
    "who": "andis",
