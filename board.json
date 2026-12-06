@@ -44086,7 +44086,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bd648a1cc7ef4c859430/",
    "x": 23150,
    "y": 203,
-   "w": 420,
+   "w": 626,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
@@ -44094,7 +44094,7 @@
    "crop": {
     "x": 0,
     "y": 0,
-    "w": 420,
+    "w": 626,
     "ar": 0.7071
    }
   },
