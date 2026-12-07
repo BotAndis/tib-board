@@ -1024,7 +1024,7 @@ let token = localStorage.getItem("gh-token");
 const b64 = bytes => { let s = ""; for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode(...bytes.subarray(i, i + 0x8000)); return btoa(s); };
 const unb64 = s => new TextDecoder().decode(Uint8Array.from(atob(s), c => c.charCodeAt(0)));
 function login() {
-  if (!token && (token = prompt("GitHub-Token (nur für dieses Repo, Contents: write):"))) localStorage.setItem("gh-token", token);
+  if (!token && (token = prompt("GitHub-Token (nur für dieses Repo, Contents: write):")?.trim())) localStorage.setItem("gh-token", token);
   return token;
 }
 async function gh(path, opt = {}) {  // 409 / 422 (someone saved first, name taken) are left to the caller
