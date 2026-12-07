@@ -101,7 +101,9 @@ iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 #ovpen.on{color:#e5332a}
 #ovaxes.off{color:var(--mute);text-decoration:line-through}
 .host.drawing{cursor:crosshair}
-@media (pointer:coarse){.host{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}.pen button{padding:8px 12px}.pen .sw{width:30px;height:30px}}
+/* iPad: no text selection or double-tap zoom on the toolbar, so quick pencil taps always click */
+#ov .bar,.pen,.layers{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+@media (pointer:coarse){.host{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}.pen button,.layers button{min-width:40px;min-height:40px;padding:8px 12px}.pen .sw{width:34px;height:34px}}
 .marks{position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible;pointer-events:none;z-index:1}
 .pen{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:8px 16px;border-bottom:1px solid var(--line);background:var(--bg)}
 .pen[hidden],.pen [hidden]{display:none}
