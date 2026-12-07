@@ -205,7 +205,7 @@ iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
     <label id="penscalebox" title="Maßstab des PDFs; Kalibrieren rechnet ihn aus einer gemessenen Strecke">Maßstab 1:<input type="number" id="penscale" min="1" step="1" style="width:70px"></label>
     <button id="pencal" title="Ausgewählte Messstrecke auf ein bekanntes Maß setzen">Kalibrieren</button>
     <span class="sep"></span>
-    <button id="penundo" title="Rückgängig (Strg+Z)">↶</button><button id="pendel" title="Auswahl löschen (Entf)">Löschen</button><button id="pensave">Als PNG speichern</button>
+    <button id="penundo" title="Rückgängig (Strg+Z)">↶</button><button id="pendel" title="Auswahl löschen (Entf)">Löschen</button><button id="pensave">Als PNG speichern</button><button id="penpdf">Als PDF speichern</button>
   </div>
   <div id="ovbody"></div>
   <div class="layers" id="penlayers" hidden></div>
@@ -588,7 +588,7 @@ async function showPdf(item) {
       const p = el("div", "page"); Object.assign(p.style, { left: 0, top: y + "px", width: vp.width + "px", height: vp.height + "px" });
       if (n === 1 && item.thumb) p.append(Object.assign(el("img"), { src: item.thumb, alt: "" }));
       w.append(p); targets.push({ box: p, page: () => Promise.resolve(page), minPx: 0, oc: ocp });
-      pages.push({ y, h: vp.height, art: () => pageArt(page, ocp) });
+      pages.push({ y, h: vp.height, w: vp.width, n: n - 1, art: () => pageArt(page, ocp) });
       y += vp.height + 24; maxW = Math.max(maxW, vp.width);
     }
     note.remove();
@@ -603,7 +603,7 @@ function showImage(item) {
   Object.assign(img.style, { width: W + "px", height: H + "px", display: "block" });
   const full = new Image(); full.onload = () => { img.src = full.src; }; full.src = item.raw;
   w.append(img); const v = new View(h, w, { onDrag: penDrag }); v.fit(W, H, 16);
-  penSetup(item, v, w, [{ y: 0, h: H, art: async () => {
+  penSetup(item, v, w, [{ y: 0, h: H, w: W, art: async () => {
     const im = new Image(); im.src = item.raw; await im.decode();
     const k = Math.min(im.naturalWidth / W, Math.sqrt(CAP / (W * H)));
     const c = Object.assign(el("canvas"), { width: Math.round(W * k), height: Math.round(H * k) });
@@ -891,6 +891,35 @@ async function pageArt(page, oc) {
   await page.render({ canvasContext: c.getContext("2d"), viewport: vp, background: "#fff", optionalContentConfigPromise: oc }).promise;
   return [c, k];
 }
+async function penPdf() {  // PDF plan: the original vector pages with the marks laid over them; image: one page
+  const { item, pages } = penCtx, list = shown(), base = item.id.split("/").pop().replace(/[.][^.]+$/, "");
+  const hit = pages.filter(p => list.some(m => m.p[0][1] >= p.y - 24 && m.p[0][1] < p.y + p.h));
+  if (!hit.length) { alert("Noch nichts gezeichnet."); return; }
+  const b = $("#penpdf"); b.textContent = "Speichert …";
+  try {
+    const { PDFDocument } = await import("https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/+esm");
+    let out;
+    if (item.kind === "pdf") {
+      out = await PDFDocument.load(await (await getDoc(item.url)).getData());
+      for (const p of hit) {
+        const k = Math.min(4, Math.sqrt(CAP / (p.w * p.h))), c = Object.assign(el("canvas"), { width: Math.round(p.w * k), height: Math.round(p.h * k) }), g = c.getContext("2d");
+        g.setTransform(k, 0, 0, k, 0, -p.y * k); list.forEach(m => paint(g, m));
+        const png = await out.embedPng(await (await new Promise(r => c.toBlob(r, "image/png"))).arrayBuffer());
+        const pg = out.getPage(p.n), cb = pg.getCropBox();  // shortcut: rotated pages get the marks unrotated
+        pg.drawImage(png, { x: cb.x, y: cb.y, width: cb.width, height: cb.height });
+      }
+    } else {
+      const p = hit[0], [c, k] = await p.art(), g = c.getContext("2d");
+      g.setTransform(k, 0, 0, k, 0, 0); list.forEach(m => paint(g, m));
+      out = await PDFDocument.create();
+      const jpg = await out.embedJpg(await (await new Promise(r => c.toBlob(r, "image/jpeg", 0.9))).arrayBuffer());
+      out.addPage([p.w, p.h]).drawImage(jpg, { x: 0, y: 0, width: p.w, height: p.h });
+    }
+    const a = Object.assign(el("a"), { href: URL.createObjectURL(new Blob([await out.save()], { type: "application/pdf" })), download: `${base}_Skizze.pdf` }); a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  } catch (err) { alert("Speichern fehlgeschlagen."); console.warn(err); }
+  b.textContent = "Als PDF speichern";
+}
 async function penSave() {
   const { item, pages } = penCtx, list = shown(), base = item.id.split("/").pop().replace(/\.[^.]+$/, "");  // only visible layers
   const hit = pages.filter(p => list.some(m => m.p[0][1] >= p.y - 24 && m.p[0][1] < p.y + p.h));
@@ -944,6 +973,7 @@ $("#pencal").onclick = () => {
 $("#penundo").onclick = penUndo;
 $("#pendel").onclick = penDelete;
 $("#pensave").onclick = penSave;
+$("#penpdf").onclick = penPdf;
 $("#penlayers").onclick = e => {
   const a = e.target.closest("[data-a]")?.dataset.a, P = penCtx; if (!a || !P) return;
   const id = +e.target.closest("[data-id]")?.dataset.id, L = P.layers.find(x => x.id === id), i = P.layers.indexOf(L);
