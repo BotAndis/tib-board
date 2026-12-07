@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-07T21:28:41+01:00",
+   "time": "2026-12-07T21:28:41+01:00",
+   "who": "andis",
+   "msg": "Planstand 2026-12-07 abends, alles in den Entwurf-Reihen unten: Innenhof mit Bauminsel und hellem Steinring (Master v115), EG mit Umgebung aus der Axo (Staffage v30, Rot-Schwarz v22, Bodenbeläge v5), Schnitte West + Mitte v92s mit neuem Innenhof, städtebauliche Schnitte A–A′ / B–B′ v5, Ansichten v39 und Fassadenschnitt v24 mit dem Druckmuster Marmoradern 14 (die vier alten Musteralternativen liegen in Ältere Versionen), Lageplan-Entwurf v15_2, Vorplatz v16, Lageplan-Dachaufsicht v3. Layouts noch alter Stand, sie folgen mit Modell v126.",
+   "files": []
+  },
+  {
    "id": "luca:2026-12-07T14:27:15+01:00",
    "time": "2026-12-07T14:27:15+01:00",
    "who": "luca",
