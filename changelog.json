@@ -1,6 +1,32 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-07T14:27:15+01:00",
+   "time": "2026-12-07T14:27:15+01:00",
+   "who": "luca",
+   "msg": "Rhino-Modell v121 (Basis der Axo SW v7): Marstall neu aufgebaut (Eckpavillon-Wangen nicht mehr 20 m durchlaufend, Glasanbau 6,5 m breit, Glas bis 10,85 m, First 11,95 m), neuer Layer Landmark::marstall::Schnittlinien mit 150 Kehllinien für Pen/Make2D/Axo, Top-Fenster wieder Draufsicht",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v121.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-07_1427/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v121.3dm",
+     "size": 2415173687,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/600dcf3da2414945847f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/600dcf3da2414945847f/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v121.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-07_1427/Aenderungen_v121.md",
+     "size": 811,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8e671f56e99047a594a0/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/8e671f56e99047a594a0/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-06T17:12:44+01:00",
    "time": "2026-12-06T17:12:44+01:00",
    "who": "andis",
