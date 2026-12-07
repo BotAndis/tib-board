@@ -189,7 +189,7 @@ iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
     <button data-tool="rect" title="Rechteck (Shift: Quadrat)">Rechteck</button>
     <button data-tool="ruler" title="Messen: Strecke ziehen (Shift: gerade 0/45/90°)">Messen</button>
     <button data-tool="area" title="Fläche messen: Ecken anklicken; Klick auf den ersten Punkt, Doppelklick oder Enter schließt (Shift: 0/45/90°), Esc bricht ab">Fläche</button>
-    <button data-tool="note" title="Notiz: Klick setzt eine nummerierte Markierung mit Text (Doppelklick in Auswahl: Text ändern)">Notiz</button>
+    <button data-tool="note" title="Notiz: Klick setzt eine nummerierte Markierung mit Text; Klick auf eine Notiz ändert ihren Text">Notiz</button>
     <span class="sep"></span>
     <button class="sw on" data-c="#e5332a" style="--c:#e5332a" title="Rot"></button>
     <button class="sw" data-c="#2a6cff" style="--c:#2a6cff" title="Blau"></button>
@@ -800,6 +800,13 @@ function penDrag(e) {  // View hands the left-button drag here while the pen is 
   if (!L.on) L.on = true;  // never draw onto a hidden layer
   P.sel.clear(); layersUI();
   if (pen.tool === "note") {
+    const old = shown().reverse().find(m => m.t === "note" && hits(m, p0, 6 / v.s));
+    if (old) {  // tap on an existing note: edit its text
+      const t = prompt(`Notiz ${old.n}:`, old.text);
+      if (t !== null) { snapshot(); old.text = t.trim(); keepPen(); }
+      P.sel = new Set([old]); penDraw(); layersUI();
+      return { move() {}, end() {} };
+    }
     const t = prompt("Notiz:", ""); if (t === null) return { move() {}, end() {} };
     const m = { t: "note", c: pen.c, w: pen.w / v.s, f: 0, fs: 14 / v.s, p: [p0], l: P.active, text: t.trim(),
       n: Math.max(0, ...P.list.filter(x => x.t === "note").map(x => x.n)) + 1 };
