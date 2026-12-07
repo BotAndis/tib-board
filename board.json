@@ -52259,7 +52259,8 @@
    "ar": 0.7688,
    "moved": true,
    "hp": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "req": "p3"
   }
  ]
 }
