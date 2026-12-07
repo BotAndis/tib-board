@@ -52252,29 +52252,15 @@
   {
    "id": "ph:mxd9crw6",
    "kind": "ph",
-   "title": "Schnitte",
+   "title": "Schnitte (wie davor halt auch)",
    "x": 20338,
    "y": 815,
    "w": 841,
-   "ar": 1.4826,
+   "ar": 0.7688,
    "moved": true,
    "hp": true,
    "section": "Hängeplan",
    "req": "p3"
-  },
-  {
-   "id": "kopie-mxd9dka40/ph:mxd9crw6",
-   "kind": "ph",
-   "title": "Schnitte",
-   "x": 20342,
-   "y": 1402,
-   "w": 841,
-   "ar": 1.4826,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan",
-   "req": "p3",
-   "upload": true
   }
  ]
 }
