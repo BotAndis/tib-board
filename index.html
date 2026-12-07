@@ -101,6 +101,7 @@ iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 #ovpen.on{color:#e5332a}
 #ovaxes.off{color:var(--mute);text-decoration:line-through}
 .host.drawing{cursor:crosshair}
+@media (pointer:coarse){.host{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}.pen button{padding:8px 12px}.pen .sw{width:30px;height:30px}}
 .marks{position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible;pointer-events:none;z-index:1}
 .pen{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:8px 16px;border-bottom:1px solid var(--line);background:var(--bg)}
 .pen[hidden],.pen [hidden]{display:none}
@@ -225,10 +226,12 @@ class View {
     host.addEventListener("pointerdown", e => {
       if (e.button > 1) return;
       const mid = e.button === 1;  // middle button always pans: never drags an item or clicks
+      if (e.pointerType === "touch" && [...pts.values()].some(p => p.pen)) return;  // palm resting while the pencil draws
+      if (e.pointerType === "pen") { pts.clear(); host.classList.remove("panning"); }  // pencil lands after the palm: it wins
       host.setPointerCapture(e.pointerId);
-      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY, pen: e.pointerType === "pen" });
       if (pts.size === 1) { start = mid ? null : { x: e.clientX, y: e.clientY, t: e.target }; moved = 0; drag = mid ? null : onDrag?.(e) || null; }
-      if (pts.size === 2) { drag = null; const [a, b] = [...pts.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y) }; }
+      if (pts.size === 2) { drag?.cancel?.(); drag = null; const [a, b] = [...pts.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y) }; }
     });
     host.addEventListener("pointermove", e => {
       const p = pts.get(e.pointerId); if (!p) return;
@@ -611,7 +614,7 @@ const CAP = 16e6;  // canvas pixels iOS Safari still renders
 const pen = { on: false, tool: "pen", c: "#e5332a", w: 3, f: 0 };
 // penCtx: { item, v, svg, pages: [{y, h, art}], layers: [{id, name, on}] bottom to top, list: marks {t, c, w, f, p, l: layer id}
 //          in world units, active: layer id, sel: Set of marks, undo: JSON snapshots }
-let penCtx = null, poly = null;  // poly: the area polygon being clicked in
+let penCtx = null, poly = null, penSeen = false, lastTap = {};  // penSeen: a pencil was used, so fingers pan instead of draw  // poly: the area polygon being clicked in
 const PT = 0.0254 / 72;  // metres of paper per PDF point (= 1 world unit of a PDF page)
 function loadPen(item) {
   let d; try { d = JSON.parse(localStorage.getItem("pen:" + item.id)); } catch {}
@@ -752,12 +755,14 @@ function snap45([x0, y0], [x, y]) {
 const square = ([x0, y0], [x, y]) => { const d = Math.max(Math.abs(x - x0), Math.abs(y - y0)); return [x0 + Math.sign(x - x0 || 1) * d, y0 + Math.sign(y - y0 || 1) * d]; };
 function penDrag(e) {  // View hands the left-button drag here while the pen is on; middle button and wheel still pan/zoom
   if (!pen.on || !penCtx) return null;
+  if (e.pointerType === "pen") penSeen = true; else if (e.pointerType === "touch" && penSeen) return null;
   const P = penCtx, { v } = P, r = v.host.getBoundingClientRect();
   const at = ev => [(ev.clientX - r.left - v.x) / v.s, (ev.clientY - r.top - v.y) / v.s];
   const p0 = at(e), free = [p0];
   if (pen.tool === "sel") {
     const hit = shown().reverse().find(m => hits(m, p0, 6 / v.s));
-    if (hit && hit.t === "note" && e.detail === 2) {  // double click: edit the note text
+    const dbl = lastTap.m === hit && e.timeStamp - lastTap.t < 450; lastTap = { m: hit, t: e.timeStamp };  // iOS gives no e.detail
+    if (hit && hit.t === "note" && dbl) {  // double click: edit the note text
       const t = prompt(`Notiz ${hit.n}:`, hit.text);
       if (t !== null) { snapshot(); hit.text = t.trim(); keepPen(); penDraw(); }
       return { move() {}, end() {} };
@@ -815,9 +820,10 @@ function penDrag(e) {  // View hands the left-button drag here while the pen is 
       const q = at(ev);
       if (m.t === "rect") m.p = [p0, ev.shiftKey ? square(p0, q) : q];
       else if (m.t === "ruler" || ev.shiftKey) m.p = [p0, ev.shiftKey ? snap45(p0, q) : q];
-      else { free.push(q); m.p = free; }
+      else { const cs = ev.getCoalescedEvents?.(); for (const c of cs?.length ? cs : [ev]) free.push(at(c)); m.p = free; }  // pencil: all samples
       penDraw(m);
     },
+    cancel: () => penDraw(),  // a second finger turned it into a pinch
     end: () => {
       const [[a, b], [c, d]] = m.p;
       const keep = m.t === "rect" ? Math.abs((c - a) * (d - b)) * v.s * v.s > 9 : m.t === "ruler" ? Math.hypot(c - a, d - b) * v.s > 3 : true;
