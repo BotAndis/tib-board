@@ -189,7 +189,7 @@ iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
     <button data-tool="rect" title="Rechteck (Shift: Quadrat)">Rechteck</button>
     <button data-tool="ruler" title="Messen: Strecke ziehen (Shift: gerade 0/45/90°)">Messen</button>
     <button data-tool="area" title="Fläche messen: Ecken anklicken; Klick auf den ersten Punkt, Doppelklick oder Enter schließt (Shift: 0/45/90°), Esc bricht ab">Fläche</button>
-    <button data-tool="note" title="Notiz: Klick setzt eine nummerierte Markierung mit Text; Klick auf eine Notiz ändert ihren Text">Notiz</button>
+    <button data-tool="note" title="Notiz: Klick setzt eine nummerierte Markierung mit Text; Klick auf eine Notiz ändert ihren Text; Griff rechts an der Box ziehen: Breite, Text bricht um">Notiz</button>
     <span class="sep"></span>
     <button class="sw on" data-c="#e5332a" style="--c:#e5332a" title="Rot"></button>
     <button class="sw" data-c="#2a6cff" style="--c:#2a6cff" title="Blau"></button>
@@ -647,8 +647,18 @@ function areaLabel(m) {  // m² at the centroid (vertex mean while the polygon i
 const meas = document.createElement("canvas").getContext("2d");
 function noteBox(m) {
   meas.font = `${m.fs}px Helvetica, Arial, sans-serif`;
-  const [x, y] = m.p[0], r = m.fs * 0.75, pad = m.fs * 0.4, tw = m.text ? meas.measureText(m.text).width : 0;
-  return { x, y, r, bx: x + r + pad * 0.5, by: y - m.fs * 0.75, bw: tw ? tw + 2 * pad : 0, bh: m.fs * 1.5, tx: x + r + pad * 1.5 };
+  const [x, y] = m.p[0], r = m.fs * 0.75, pad = m.fs * 0.4, lh = m.fs * 1.25;
+  let lines = m.text ? [m.text] : [];
+  if (m.bw && m.text) {  // bw: box width the user dragged; words wrap inside it
+    lines = []; let cur = "";
+    for (const w of m.text.split(" ").filter(Boolean)) {
+      const t = cur ? cur + " " + w : w;
+      if (cur && meas.measureText(t).width > m.bw - 2 * pad) { lines.push(cur); cur = w; } else cur = t;
+    }
+    lines.push(cur);
+  }
+  const tw = Math.max(0, ...lines.map(l => meas.measureText(l).width)), bw = lines.length ? Math.max(m.bw || 0, tw + 2 * pad) : 0;
+  return { x, y, r, lines, lh, bx: x + r + pad * 0.5, by: y - m.fs * 0.75, bw, bh: m.fs * 1.5 + (lines.length - 1) * lh, tx: x + r + pad * 1.5 };
 }
 const inPoly = (p, [x, y]) => ring(p).reduce((c, [[a, b], [u, w]]) => (b > y) !== (w > y) && x < (u - a) * (y - b) / (w - b) + a ? !c : c, false);
 function scaleUI() {
@@ -658,7 +668,7 @@ function scaleUI() {
 }
 const shown = () => penCtx.layers.filter(L => L.on).flatMap(L => penCtx.list.filter(m => m.l === L.id));  // visible marks, bottom to top
 const bbox = m => {
-  if (m.t === "note") { const b = noteBox(m); return [b.x - b.r, b.y - b.r, Math.max(b.x + b.r, b.bx + b.bw), b.y + b.r]; } const xs = m.p.map(p => p[0]), ys = m.p.map(p => p[1]), h = m.w / 2; return [Math.min(...xs) - h, Math.min(...ys) - h, Math.max(...xs) + h, Math.max(...ys) + h]; };
+  if (m.t === "note") { const b = noteBox(m); return [b.x - b.r, b.y - b.r, Math.max(b.x + b.r, b.bx + b.bw), Math.max(b.y + b.r, b.by + b.bh)]; } const xs = m.p.map(p => p[0]), ys = m.p.map(p => p[1]), h = m.w / 2; return [Math.min(...xs) - h, Math.min(...ys) - h, Math.max(...xs) + h, Math.max(...ys) + h]; };
 const segDist = ([ax, ay], [bx, by], [x, y]) => {
   const dx = bx - ax, dy = by - ay, L = dx * dx + dy * dy, u = L ? Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / L)) : 0;
   return Math.hypot(ax + u * dx - x, ay + u * dy - y);
@@ -680,7 +690,7 @@ const svgOf = m => {
   if (m.t === "note") {
     const b = noteBox(m), f = `font-size="${m.fs}" font-family="Helvetica,Arial,sans-serif"`;
     return (b.bw ? `<rect x="${b.bx}" y="${b.by}" width="${b.bw}" height="${b.bh}" fill="#fff" fill-opacity=".75"/>` +
-      `<text x="${b.tx}" y="${b.y}" dy=".35em" ${f} fill="${m.c}">${esc(m.text)}</text>` : "") +
+      b.lines.map((l, i) => `<text x="${b.tx}" y="${b.y + i * b.lh}" dy=".35em" ${f} fill="${m.c}">${esc(l)}</text>`).join("") : "") +
       `<circle cx="${b.x}" cy="${b.y}" r="${b.r}" fill="${m.c}" stroke="#fff" stroke-width="${m.fs * 0.12}"/>` +
       `<text x="${b.x}" y="${b.y}" dy=".35em" text-anchor="middle" ${f} font-weight="bold" fill="#fff">${m.n}</text>`;
   }
@@ -703,7 +713,7 @@ function paint(g, m) {
   if (m.t === "note") {
     const b = noteBox(m);
     Object.assign(g, { font: `${m.fs}px Helvetica, Arial, sans-serif`, textBaseline: "middle" });
-    if (b.bw) { g.fillStyle = "rgba(255,255,255,.75)"; g.fillRect(b.bx, b.by, b.bw, b.bh); g.fillStyle = m.c; g.textAlign = "left"; g.fillText(m.text, b.tx, b.y); }
+    if (b.bw) { g.fillStyle = "rgba(255,255,255,.75)"; g.fillRect(b.bx, b.by, b.bw, b.bh); g.fillStyle = m.c; g.textAlign = "left"; b.lines.forEach((l, i) => g.fillText(l, b.tx, b.y + i * b.lh)); }
     g.beginPath(); g.arc(b.x, b.y, b.r, 0, 2 * Math.PI); g.fillStyle = m.c; g.fill(); g.lineWidth = m.fs * 0.12; g.strokeStyle = "#fff"; g.stroke();
     Object.assign(g, { fillStyle: "#fff", textAlign: "center", font: `bold ${m.fs}px Helvetica, Arial, sans-serif` }); g.fillText(m.n, b.x, b.y);
     g.textBaseline = "alphabetic"; return;
@@ -728,6 +738,10 @@ function penDraw(extra, box) {
   const P = penCtx, ui = `fill="none" stroke="#2a6cff" stroke-width="1.5" vector-effect="non-scaling-stroke"`, pad = 4 / P.v.s;
   let h = shown().concat(extra || []).map(svgOf).join("");
   for (const m of P.sel) { const [a, b, c, d] = bbox(m); h += `<rect x="${a - pad}" y="${b - pad}" width="${c - a + 2 * pad}" height="${d - b + 2 * pad}" stroke-dasharray="5 4" ${ui}/>`; }
+  for (const m of P.sel) if (m.t === "note" && noteBox(m).bw) {  // grip on the box's right edge: drag to set the width
+    const b = noteBox(m), k = 9 / P.v.s;
+    h += `<rect x="${b.bx + b.bw - k / 2}" y="${b.by + b.bh / 2 - k}" width="${k}" height="${2 * k}" ${ui.replace('fill="none"', 'fill="#fff"')}/>`;
+  }
   if (box) { const [[a, b], [c, d]] = box; h += `<rect x="${Math.min(a, c)}" y="${Math.min(b, d)}" width="${Math.abs(c - a)}" height="${Math.abs(d - b)}" ${ui.replace('fill="none"', 'fill="#2a6cff" fill-opacity=".08"')}/>`; }
   P.svg.innerHTML = h;
 }
@@ -761,6 +775,13 @@ function penDrag(e) {  // View hands the left-button drag here while the pen is 
   const P = penCtx, { v } = P, r = v.host.getBoundingClientRect();
   const at = ev => [(ev.clientX - r.left - v.x) / v.s, (ev.clientY - r.top - v.y) / v.s];
   const p0 = at(e), free = [p0];
+  const grip = (pen.tool === "sel" || pen.tool === "note") && [...P.sel].find(m => {
+    const b = m.t === "note" && noteBox(m); return b?.bw && Math.hypot(b.bx + b.bw - p0[0], b.by + b.bh / 2 - p0[1]) * v.s < 16;
+  });
+  if (grip) {
+    const bx = noteBox(grip).bx; snapshot();
+    return { move: (_, __, ev) => { grip.bw = Math.max(grip.fs * 3, at(ev)[0] - bx); penDraw(); }, end: () => keepPen() };
+  }
   if (pen.tool === "sel") {
     const hit = shown().reverse().find(m => hits(m, p0, 6 / v.s));
     const dbl = lastTap.m === hit && e.timeStamp - lastTap.t < 450; lastTap = { m: hit, t: e.timeStamp };  // iOS gives no e.detail
