@@ -12,8 +12,7 @@
     "p2": 1,
     "p3": 1,
     "p4": 1,
-    "p1": 1,
-    "v3": 1
+    "p1": 1
    }
   },
   {
@@ -57392,8 +57391,7 @@
    "ar": 1.3766,
    "moved": true,
    "hp": true,
-   "section": "Hängeplan",
-   "req": "v3"
+   "section": "Hängeplan"
   },
   {
    "id": "ph:mx24etxw",
@@ -59461,7 +59459,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 22530,
-   "y": 199,
+   "y": 191,
    "w": 297,
    "crop": {
     "x": 0,
@@ -59515,7 +59513,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 22837,
-   "y": 199,
+   "y": 191,
    "w": 297,
    "crop": {
     "x": 0,
@@ -59707,7 +59705,7 @@
    "moved": true,
    "upload": true,
    "x": 22837,
-   "y": 429,
+   "y": 409.0275772789428,
    "w": 297,
    "crop": {
     "x": 4,
