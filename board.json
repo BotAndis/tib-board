@@ -64690,18 +64690,6 @@
    "fmt": "A2"
   },
   {
-   "id": "ph:mxealauv",
-   "kind": "ph",
-   "title": "Bestandbilder",
-   "x": 23149,
-   "y": 1068,
-   "w": 1205,
-   "ar": 3.0344,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan"
-  },
-  {
    "id": "ph:mxealutq",
    "kind": "ph",
    "title": "Städtebaulicher schnitt",
@@ -64728,9 +64716,9 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23414,
-   "y": 8322,
-   "w": 860,
+   "x": 23149,
+   "y": 1246,
+   "w": 1221,
    "upload": true
   }
  ]
