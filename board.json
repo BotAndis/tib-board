@@ -62608,6 +62608,26 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
+  },
+  {
+   "id": "hp:mz8wand11:4_Entwurf/Layout/kopie-mxe6kusc0/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v12.pdf",
+   "kind": "pdf",
+   "title": "TIB 14 Ansichten RotSchwarz M1-200 A1 v12",
+   "ext": "pdf",
+   "size": 8850468,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v12.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v12.pdf&raw=1",
+   "thumb": "thumbs/86a10044eaae8047.webp",
+   "ar": 1.4157,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e8946fdc3923432989ca/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 20095,
+   "y": 8234,
+   "w": 841,
+   "upload": true
   }
  ]
 }
