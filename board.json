@@ -59460,16 +59460,17 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22535,
-   "y": 187,
-   "w": 287,
+   "x": 22530,
+   "y": 199,
+   "w": 297,
    "crop": {
     "x": 0,
-    "y": 24,
-    "w": 287,
+    "y": 25,
+    "w": 297,
     "ar": 1.8676
    },
-   "upload": true
+   "upload": true,
+   "fmt": "A4"
   },
   {
    "id": "hp:mz8wand25:up:Andis/2026-12-08_0750/kopie-tib1/TIB_Pikto_Fassade_Streifen-Paneele-Axo_v1.png",
@@ -59483,13 +59484,20 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/988989220bcb4180be72/",
    "section": "Hängeplan",
    "thumb": "thumbs/up/2e91fc45e532ab33.webp",
-   "ar": 1.3783,
+   "ar": 1.4143,
    "hp": true,
    "moved": true,
    "upload": true,
-   "x": 22535,
-   "y": 445,
-   "w": 287
+   "x": 22530,
+   "y": 444,
+   "w": 297,
+   "crop": {
+    "x": 4,
+    "y": 0,
+    "w": 289,
+    "ar": 1.3783
+   },
+   "fmt": "A4"
   },
   {
    "id": "hp:mz8wand26:4_Entwurf/Piktogramme/kopie-mxeayitn3/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf",
