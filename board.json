@@ -56428,14 +56428,20 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-Umgebung_841x474_v14.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-Umgebung_841x474_v14.pdf&raw=1",
    "thumb": "thumbs/24741c5a4bbd3092.webp",
-   "ar": 1.7713,
+   "ar": 1.6851,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/80531906bb844ff498ce/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 20166,
-   "y": 8479,
-   "w": 1390
+   "x": 20996,
+   "y": 8470.440359958167,
+   "w": 1390,
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 1390,
+    "ar": 1.7713
+   }
   },
   {
    "id": "hp:mz8wand18:4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v6.pdf",
