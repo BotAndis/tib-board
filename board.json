@@ -56504,7 +56504,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 23713,
-   "y": 199,
+   "y": 191,
    "w": 544,
    "ar": 1.4141,
    "crop": {
@@ -56555,8 +56555,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 24423,
-   "y": 1082,
+   "x": 23149,
+   "y": 596,
    "w": 544,
    "ar": 1.4141,
    "crop": {
@@ -56581,8 +56581,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 24995,
-   "y": 1082,
+   "x": 23713,
+   "y": 596,
    "w": 544,
    "ar": 1.4141,
    "crop": {
