@@ -58325,7 +58325,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 23460,
-   "y": 8799,
+   "y": 8657,
    "w": 420
   },
   {
@@ -58344,7 +58344,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 23020,
-   "y": 8799,
+   "y": 8657,
    "w": 420
   },
   {
@@ -58630,29 +58630,23 @@
    "w": 304
   },
   {
-   "id": "hp:mz9wand21:up:Luca/2026-12-08_0458/TIB Fotos Bestand A3 v1.pdf",
+   "id": "hp:mz9wand21:4_Entwurf/Layout/TIB_Fotoblatt-Bestand_Sondermass-860x154_v1.pdf",
    "kind": "pdf",
-   "title": "TIB Fotos Bestand A3 v1",
+   "title": "TIB Fotoblatt-Bestand Sondermass-860x154 v1",
    "ext": "pdf",
-   "size": 5502810,
+   "size": 14121792,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/4931a9191f754334849a/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4931a9191f754334849a/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4931a9191f754334849a/",
-   "section": "Hängeplan",
-   "thumb": "thumbs/up/e15e62974aab3160.webp",
-   "ar": 2.9025,
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Fotoblatt-Bestand_Sondermass-860x154_v1.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Fotoblatt-Bestand_Sondermass-860x154_v1.pdf&raw=1",
+   "thumb": "thumbs/a0256f0ad02e6ca3.webp",
+   "ar": 5.5844,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e9550d60f37740b18051/",
    "hp": true,
    "moved": true,
+   "section": "Hängeplan",
    "x": 23020,
    "y": 8483,
-   "w": 860,
-   "crop": {
-    "x": 0,
-    "y": 0,
-    "w": 420,
-    "ar": 1.4139
-   }
+   "w": 860
   },
   {
    "id": "hp:mz9wand22:4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz+3Schnitte_M1-200_Sondermass-919x343_v1.pdf",
