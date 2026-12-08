@@ -56115,7 +56115,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 22028,
-   "y": 7621,
+   "y": 7630,
    "w": 297,
    "crop": {
     "x": 0,
@@ -56496,8 +56496,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22027.5,
-   "y": 8140.497626275781,
+   "x": 22028,
+   "y": 8140,
    "w": 297,
    "crop": {
     "x": 0,
@@ -56548,7 +56548,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 22028,
-   "y": 7851,
+   "y": 7886,
    "w": 297,
    "crop": {
     "x": 0,
@@ -62783,6 +62783,19 @@
    "x": 17566,
    "y": 9189,
    "w": 594
+  },
+  {
+   "id": "ph:mxe7yehc",
+   "kind": "ph",
+   "title": "Platzhalter",
+   "fmt": "A3",
+   "x": 21625.521515050306,
+   "y": 8021.732125735394,
+   "w": 297,
+   "ar": 0.7071,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
