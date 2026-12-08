@@ -1,6 +1,80 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-08T07:50:11+01:00",
+   "time": "2026-12-08T07:50:11+01:00",
+   "who": "andis",
+   "msg": "Pikto B2 v3 mit Laut-leise-Regler (dunkel = laut, hell = leise) im Format von Lucas Piktos, mit und ohne Treppen; Piktogramm 1 + 2 als ein Pikto: Streifen, Pfeil, Paneele, Pfeil, Fassaden-Axo",
+   "files": [
+    {
+     "name": "TIB_Pikto_B2_Nach-oben-ruhiger_linie_v3.png",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0750/TIB_Pikto_B2_Nach-oben-ruhiger_linie_v3.png",
+     "size": 492243,
+     "kind": "image",
+     "key": "tib_pikto_b2_nach-oben-ruhiger_linie.png",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b07340d4b0024e0d83d9/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/b07340d4b0024e0d83d9/?dl=1",
+     "thumb": "thumbs/up/901527d45414e488.webp",
+     "ar": 1.8711
+    },
+    {
+     "name": "TIB_Pikto_B2_Nach-oben-ruhiger_linie_v3.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0750/TIB_Pikto_B2_Nach-oben-ruhiger_linie_v3.pdf",
+     "size": 3919,
+     "kind": "pdf",
+     "key": "tib_pikto_b2_nach-oben-ruhiger_linie.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/18c113db4bcf49c1a44e/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/18c113db4bcf49c1a44e/?dl=1",
+     "thumb": "thumbs/up/293589d8bb069fd9.webp",
+     "ar": 1.8676
+    },
+    {
+     "name": "TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v3.png",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0750/TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v3.png",
+     "size": 466002,
+     "kind": "image",
+     "key": "tib_pikto_b2_nach-oben-ruhiger_linie-ohne-treppen.png",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c58ce044f62248fd80bf/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/c58ce044f62248fd80bf/?dl=1",
+     "thumb": "thumbs/up/c97e5087358afb3b.webp",
+     "ar": 1.8711
+    },
+    {
+     "name": "TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v3.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0750/TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v3.pdf",
+     "size": 3196,
+     "kind": "pdf",
+     "key": "tib_pikto_b2_nach-oben-ruhiger_linie-ohne-treppen.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/054c3cd6a26245fe875f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/054c3cd6a26245fe875f/?dl=1",
+     "thumb": "thumbs/up/9b98012683fc5665.webp",
+     "ar": 1.8676
+    },
+    {
+     "name": "TIB_Pikto_Fassade_Streifen-Paneele-Axo_v1.png",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0750/TIB_Pikto_Fassade_Streifen-Paneele-Axo_v1.png",
+     "size": 1560565,
+     "kind": "image",
+     "key": "tib_pikto_fassade_streifen-paneele-axo.png",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/988989220bcb4180be72/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/988989220bcb4180be72/?dl=1",
+     "thumb": "thumbs/up/2e91fc45e532ab33.webp",
+     "ar": 1.3783
+    },
+    {
+     "name": "TIB_Pikto_Fassade_Streifen-Paneele-Axo_v1.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0750/TIB_Pikto_Fassade_Streifen-Paneele-Axo_v1.pdf",
+     "size": 10122220,
+     "kind": "pdf",
+     "key": "tib_pikto_fassade_streifen-paneele-axo.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4ee285d64bf941ceacb2/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/4ee285d64bf941ceacb2/?dl=1",
+     "thumb": "thumbs/up/ca720cbe95c40001.webp",
+     "ar": 1.3784
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-08T07:35:39+01:00",
    "time": "2026-12-08T07:35:39+01:00",
    "who": "andis",
