@@ -59629,18 +59629,6 @@
    "upload": true
   },
   {
-   "id": "ph:mxeb7si8",
-   "kind": "ph",
-   "title": "Pikto",
-   "x": 24663,
-   "y": 115,
-   "w": 288,
-   "ar": 1.1947,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan"
-  },
-  {
    "id": "uploads/grafik_4.png",
    "kind": "image",
    "title": "grafik",
