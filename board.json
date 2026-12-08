@@ -64763,8 +64763,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22535,
-   "y": 414,
+   "x": 25302,
+   "y": 405,
    "w": 287,
    "crop": {
     "x": 0,
@@ -64784,17 +64784,17 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf&raw=1",
    "thumb": "thumbs/d2c9043c017885ad.webp",
-   "ar": 1.6119,
+   "ar": 1.187,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/234a987540494e91bea6/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22842,
-   "y": 439,
+   "x": 25302,
+   "y": 553,
    "w": 287,
    "crop": {
     "x": 0,
-    "y": -2,
+    "y": 82,
     "w": 287,
     "ar": 1.8364
    },
@@ -64903,6 +64903,32 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan"
+  },
+  {
+   "id": "hp:mz8wand24:4_Entwurf/Piktogramme/kopie-mxeayitn1/kopie-mxeb5lye0/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 1 Streifen-zu-Paneelen M1-500",
+   "ext": "pdf",
+   "size": 7557262,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&raw=1",
+   "thumb": "thumbs/66ee76c34f21fe20.webp",
+   "ar": 3.818,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/61e436a9a8c0471485bf/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 25302,
+   "y": 540,
+   "w": 287,
+   "crop": {
+    "x": 0,
+    "y": -2,
+    "w": 287,
+    "ar": 3.9711
+   },
+   "upload": true
   }
  ]
 }
