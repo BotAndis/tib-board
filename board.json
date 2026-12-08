@@ -57817,6 +57817,19 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
+  },
+  {
+   "id": "kopie-mxdzeozb0/ph:mx20lytx",
+   "kind": "ph",
+   "title": "Pikto",
+   "x": 23545,
+   "y": 532,
+   "w": 375,
+   "ar": 1.4141,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan",
+   "upload": true
   }
  ]
 }
