@@ -64789,7 +64789,7 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22541,
+   "x": 22535,
    "y": 418,
    "w": 287,
    "crop": {
@@ -64876,14 +64876,20 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo%2BSchnitt_M1-50_RotSchwarz_Sondermass-594x1261_v1.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo%2BSchnitt_M1-50_RotSchwarz_Sondermass-594x1261_v1.pdf&raw=1",
    "thumb": "thumbs/b76fc85341441888.webp",
-   "ar": 0.4711,
+   "ar": 0.4849,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fcd21659b74748e78815/",
    "x": 22535,
-   "y": 644,
+   "y": 680,
    "w": 594,
    "hp": true,
    "moved": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "crop": {
+    "x": 0,
+    "y": -36,
+    "w": 594,
+    "ar": 0.4711
+   }
   },
   {
    "id": "hp:1a25449c6d3:4_Entwurf/Details/TIB_Oberlicht_Tragwerk+Details_RotSchwarz_A1_v1.pdf",
@@ -64919,7 +64925,7 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22541,
+   "x": 22535,
    "y": 405,
    "w": 287,
    "crop": {
@@ -64927,6 +64933,32 @@
     "y": -2,
     "w": 287,
     "ar": 3.9711
+   },
+   "upload": true
+  },
+  {
+   "id": "hp:mz8wand26:4_Entwurf/Piktogramme/kopie-mxeayitn3/kopie-mxeb6oze0/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 3 Axo Freiflaechen M1-500",
+   "ext": "pdf",
+   "size": 510793,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf&raw=1",
+   "thumb": "thumbs/cf99c276a11739a1.webp",
+   "ar": 1.205531462418867,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/394d64526f2f48449b1f/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 22842,
+   "y": 413.92724315916,
+   "w": 287,
+   "crop": {
+    "x": 0,
+    "y": 59.072756840840064,
+    "w": 287,
+    "ar": 1.8676
    },
    "upload": true
   }
