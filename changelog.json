@@ -1,6 +1,36 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-08T03:00:13+01:00",
+   "time": "2026-12-08T03:00:13+01:00",
+   "who": "luca",
+   "msg": "Perspektiven fertig: Innenhof + Neubau-Ecke (v2)",
+   "files": [
+    {
+     "name": "innenhof fertig.png",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-08_0300/innenhof fertig.png",
+     "size": 62898635,
+     "kind": "image",
+     "key": "innenhof fertig.png",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/091621cc91504645b06d/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/091621cc91504645b06d/?dl=1",
+     "thumb": "thumbs/up/6ec35c5fbb43eac0.webp",
+     "ar": 1.7787
+    },
+    {
+     "name": "tib neubau ecke fertig evtl v2.png",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-08_0300/tib neubau ecke fertig evtl v2.png",
+     "size": 69623937,
+     "kind": "image",
+     "key": "tib neubau ecke fertig evtl v2.png",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/383a2d199b4a4f1a8ced/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/383a2d199b4a4f1a8ced/?dl=1",
+     "thumb": "thumbs/up/7f0265f37d4d4520.webp",
+     "ar": 1.7787
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-07T21:28:41+01:00",
    "time": "2026-12-07T21:28:41+01:00",
    "who": "andis",
