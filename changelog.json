@@ -1,6 +1,25 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-08T04:58:12+01:00",
+   "time": "2026-12-08T04:58:12+01:00",
+   "who": "luca",
+   "msg": "Fotoblatt Bestand A3 quer: 6 Fotos (Atrium, Ansicht Nienburger Str., Marstall, Oberlicht, Innenhof Anbau, Arbeitsbereiche), Beschriftung + Plankopf wie Lageplan v7",
+   "files": [
+    {
+     "name": "TIB Fotos Bestand A3 v1.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-08_0458/TIB Fotos Bestand A3 v1.pdf",
+     "size": 5502810,
+     "kind": "pdf",
+     "key": "tib fotos bestand a3 v1.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4931a9191f754334849a/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/4931a9191f754334849a/?dl=1",
+     "thumb": "thumbs/up/e15e62974aab3160.webp",
+     "ar": 1.4139
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-08T04:21:10+01:00",
    "time": "2026-12-08T04:21:10+01:00",
    "who": "luca",
