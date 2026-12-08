@@ -56109,7 +56109,7 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23149,
+   "x": 23947,
    "y": 1485,
    "fmt": "A2"
   },
@@ -56129,8 +56129,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23631.95182223235,
-   "y": 1132.2578793669363,
+   "x": 24561,
+   "y": 1485,
    "fmt": "A2"
   },
   {
@@ -56503,8 +56503,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23713,
-   "y": 191,
+   "x": 24511,
+   "y": 234,
    "w": 544,
    "ar": 1.4141,
    "crop": {
@@ -56529,8 +56529,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23149,
-   "y": 191,
+   "x": 23947,
+   "y": 234,
    "w": 544,
    "ar": 1.4141,
    "crop": {
@@ -56555,8 +56555,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23149,
-   "y": 596,
+   "x": 23947,
+   "y": 639,
    "w": 544,
    "ar": 1.4141,
    "crop": {
@@ -56581,8 +56581,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23713,
-   "y": 596,
+   "x": 24511,
+   "y": 639,
    "w": 544,
    "ar": 1.4141,
    "crop": {
