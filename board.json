@@ -56944,26 +56944,6 @@
    "section": "Hängeplan"
   },
   {
-   "id": "hp:1a20e028fd5:4_Entwurf/Layout/TIB_04_Bestand-Nutzung+Bedarf_A3_v2.pdf",
-   "kind": "pdf",
-   "title": "TIB 04 Bestand-Nutzung+Bedarf A3 v2",
-   "ext": "pdf",
-   "size": 1932870,
-   "date": "17.11.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_04_Bestand-Nutzung%2BBedarf_A3_v2.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_04_Bestand-Nutzung%2BBedarf_A3_v2.pdf&raw=1",
-   "thumb": "thumbs/c8bcfe26332bad37.webp",
-   "ar": 1.4143,
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6e65f2b3cd7746cfa4f4/",
-   "w": 594,
-   "hp": true,
-   "moved": true,
-   "section": "Hängeplan",
-   "x": 25048,
-   "y": 1373,
-   "fmt": "A2"
-  },
-  {
    "id": "hp:1a231d5406e:4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-451x911_v6.pdf",
    "kind": "pdf",
    "title": "TIB 06 Axo-explodiert Sondermass-451x911 v6",
@@ -64750,8 +64730,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23040,
-   "y": 6336,
+   "x": 25355,
+   "y": 308,
    "w": 287,
    "crop": {
     "x": 0,
@@ -64776,8 +64756,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23040,
-   "y": 6880,
+   "x": 25355,
+   "y": 852,
    "w": 287,
    "crop": {
     "x": 0,
@@ -64802,8 +64782,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23040,
-   "y": 6975,
+   "x": 25355,
+   "y": 947,
    "w": 287,
    "crop": {
     "x": 0,
@@ -64828,8 +64808,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23040,
-   "y": 6591,
+   "x": 25355,
+   "y": 563,
    "w": 287,
    "crop": {
     "x": 0,
@@ -64837,6 +64817,27 @@
     "w": 287,
     "ar": 1.8676
    },
+   "upload": true
+  },
+  {
+   "id": "hp:1a20e028fd5:4_Entwurf/Layout/kopie-mxeayu4q0/TIB_04_Bestand-Nutzung+Bedarf_A3_v2.pdf",
+   "kind": "pdf",
+   "title": "TIB 04 Bestand-Nutzung+Bedarf A3 v2",
+   "ext": "pdf",
+   "size": 1932870,
+   "date": "17.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_04_Bestand-Nutzung%2BBedarf_A3_v2.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_04_Bestand-Nutzung%2BBedarf_A3_v2.pdf&raw=1",
+   "thumb": "thumbs/c8bcfe26332bad37.webp",
+   "ar": 1.4143,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6e65f2b3cd7746cfa4f4/",
+   "w": 594,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 25048,
+   "y": 1374,
+   "fmt": "A2",
    "upload": true
   }
  ]
