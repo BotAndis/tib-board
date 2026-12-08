@@ -228,21 +228,21 @@
    "id": "label:Upload · Luca",
    "text": "Upload · Luca",
    "x": 0,
-   "y": -3150,
+   "y": -3260,
    "inbox": true
   },
   {
    "id": "label:Upload · Andis",
    "text": "Upload · Andis",
    "x": 9200,
-   "y": -3150,
+   "y": -3260,
    "inbox": true
   },
   {
    "id": "label:Changelog",
    "text": "Changelog",
    "x": 5600,
-   "y": -3150,
+   "y": -3260,
    "inbox": true
   }
  ],
@@ -55362,6 +55362,44 @@
    "upload": true
   },
   {
+   "id": "up:Luca/2026-12-08_0421/TIB_Perspektive_Convo-Pit_weiss_2560.jpg",
+   "kind": "image",
+   "title": "TIB Perspektive Convo-Pit weiss 2560",
+   "ext": "jpg",
+   "size": 661114,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/d5701629044f484687f0/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d5701629044f484687f0/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d5701629044f484687f0/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "thumb": "thumbs/up/cd7b8dd3961d7e1c.webp",
+   "ar": 1.7787,
+   "msg": "Perspektiven Weißmodell: Convo Pit (Westpark, Modell v19) und Atrium, ohne Materialien",
+   "x": 0,
+   "y": -3010,
+   "w": 2134
+  },
+  {
+   "id": "up:Luca/2026-12-08_0421/TIB_Perspektive_Atrium_weiss_2560.jpg",
+   "kind": "image",
+   "title": "TIB Perspektive Atrium weiss 2560",
+   "ext": "jpg",
+   "size": 455927,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/aeb7a4429e314361811c/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/aeb7a4429e314361811c/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/aeb7a4429e314361811c/",
+   "inbox": "luca",
+   "section": "Upload · Luca",
+   "thumb": "thumbs/up/5136a3205868935f.webp",
+   "ar": 1.7787,
+   "msg": "Perspektiven Weißmodell: Convo Pit (Westpark, Modell v19) und Atrium, ohne Materialien",
+   "x": 2194,
+   "y": -3010,
+   "w": 2134
+  },
+  {
    "id": "up:Luca/2026-12-08_0339/TIB_Fassadenschnitt_Ausschnitt3D_v2.3dm",
    "kind": "file",
    "title": "TIB Fassadenschnitt Ausschnitt3D v2",
@@ -55375,50 +55413,44 @@
    "section": "Upload · Luca",
    "msg": "Fuer Andis: Schnittaxo v2 aus 3D v129 (Blatt v26). Gleicher Ausschnitt X 47,60-58,80, gleicher Blick und Stil wie v1. Neu aus dem Modell: Rundgang +11,55 mit Rost, Rippendecke, Glasgelaender; Attika Anbau 0,54 zurueck bis +12,45; Vorhang haengend (Konsolen), Glas bis Rahmenkante, Naben 4,08/9,78; Aufstockung +0,15; Fugenabdeckung Dach. 3dm + json + PDF grau/RotSchwarz + DXF",
    "x": 0,
-   "y": -2900,
+   "y": -1700,
    "w": 1200
-  },
-  {
-   "id": "up:Luca/2026-12-08_0339/ausschnitt_v2.json",
-   "kind": "file",
-   "title": "ausschnitt v2",
-   "ext": "json",
-   "size": 45281,
-   "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/08095128aa4744a0b00d/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/08095128aa4744a0b00d/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/08095128aa4744a0b00d/",
-   "inbox": "luca",
-   "section": "Upload · Luca",
-   "msg": "Fuer Andis: Schnittaxo v2 aus 3D v129 (Blatt v26). Gleicher Ausschnitt X 47,60-58,80, gleicher Blick und Stil wie v1. Neu aus dem Modell: Rundgang +11,55 mit Rost, Rippendecke, Glasgelaender; Attika Anbau 0,54 zurueck bis +12,45; Vorhang haengend (Konsolen), Glas bis Rahmenkante, Naben 4,08/9,78; Aufstockung +0,15; Fugenabdeckung Dach. 3dm + json + PDF grau/RotSchwarz + DXF",
-   "x": 1260,
-   "y": -2900,
-   "w": 1200
-  },
-  {
-   "id": "up:Luca/2026-12-08_0339/TIB_Fassadenschnitt_Schnittaxo_M1-50_v2.pdf",
-   "kind": "pdf",
-   "title": "TIB Fassadenschnitt Schnittaxo M1-50 v2",
-   "ext": "pdf",
-   "size": 183854,
-   "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/9ce978a472064e9c8754/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9ce978a472064e9c8754/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9ce978a472064e9c8754/",
-   "inbox": "luca",
-   "section": "Upload · Luca",
-   "thumb": "thumbs/up/a058887319bce4e2.webp",
-   "ar": 0.7064,
-   "msg": "Fuer Andis: Schnittaxo v2 aus 3D v129 (Blatt v26). Gleicher Ausschnitt X 47,60-58,80, gleicher Blick und Stil wie v1. Neu aus dem Modell: Rundgang +11,55 mit Rost, Rippendecke, Glasgelaender; Attika Anbau 0,54 zurueck bis +12,45; Vorhang haengend (Konsolen), Glas bis Rahmenkante, Naben 4,08/9,78; Aufstockung +0,15; Fugenabdeckung Dach. 3dm + json + PDF grau/RotSchwarz + DXF",
-   "x": 2520,
-   "y": -2900,
-   "w": 848
   },
   {
    "id": "stack:Upload · Luca:Ältere Uploads",
    "kind": "stack",
    "title": "Ältere Uploads",
    "items": [
+    {
+     "id": "up:Luca/2026-12-08_0339/ausschnitt_v2.json",
+     "kind": "file",
+     "title": "ausschnitt v2",
+     "ext": "json",
+     "size": 45281,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/08095128aa4744a0b00d/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/08095128aa4744a0b00d/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/08095128aa4744a0b00d/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "msg": "Fuer Andis: Schnittaxo v2 aus 3D v129 (Blatt v26). Gleicher Ausschnitt X 47,60-58,80, gleicher Blick und Stil wie v1. Neu aus dem Modell: Rundgang +11,55 mit Rost, Rippendecke, Glasgelaender; Attika Anbau 0,54 zurueck bis +12,45; Vorhang haengend (Konsolen), Glas bis Rahmenkante, Naben 4,08/9,78; Aufstockung +0,15; Fugenabdeckung Dach. 3dm + json + PDF grau/RotSchwarz + DXF"
+    },
+    {
+     "id": "up:Luca/2026-12-08_0339/TIB_Fassadenschnitt_Schnittaxo_M1-50_v2.pdf",
+     "kind": "pdf",
+     "title": "TIB Fassadenschnitt Schnittaxo M1-50 v2",
+     "ext": "pdf",
+     "size": 183854,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/9ce978a472064e9c8754/?dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9ce978a472064e9c8754/",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9ce978a472064e9c8754/",
+     "inbox": "luca",
+     "section": "Upload · Luca",
+     "thumb": "thumbs/up/a058887319bce4e2.webp",
+     "ar": 0.7064,
+     "msg": "Fuer Andis: Schnittaxo v2 aus 3D v129 (Blatt v26). Gleicher Ausschnitt X 47,60-58,80, gleicher Blick und Stil wie v1. Neu aus dem Modell: Rundgang +11,55 mit Rost, Rippendecke, Glasgelaender; Attika Anbau 0,54 zurueck bis +12,45; Vorhang haengend (Konsolen), Glas bis Rahmenkante, Naben 4,08/9,78; Aufstockung +0,15; Fugenabdeckung Dach. 3dm + json + PDF grau/RotSchwarz + DXF"
+    },
     {
      "id": "up:Luca/2026-12-08_0339/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v2.pdf",
      "kind": "pdf",
@@ -58088,8 +58120,8 @@
    ],
    "inbox": "luca",
    "section": "Upload · Luca",
-   "x": 3428,
-   "y": -2900,
+   "x": 1260,
+   "y": -1700,
    "w": 1200
   },
   {
@@ -58106,7 +58138,7 @@
    "section": "Upload · Andis",
    "msg": "Diagramme Dachrand Option C v4: Dachaufsicht mit Türen, Belag 70×70, Abläufen und Fallleitungen; Schnitte Bestand und Anbau, Ansicht Süd, Lastweg, Fuge, Ablauf und Schwelle",
    "x": 9200,
-   "y": -2900,
+   "y": -3010,
    "w": 1200
   },
   {
@@ -58125,7 +58157,7 @@
    "ar": 0.7073,
    "msg": "Tragwerk Aufstockung + Oberlicht v18: Trägerrost HEB 300 läuft bis zur Attika durch (Rundgang), Randträger RHS 300×200 umlaufend, Vorhang hängt an Konsolen, Höhen 3.OG +0,15",
    "x": 10460,
-   "y": -2900,
+   "y": -3010,
    "w": 849
   },
   {
@@ -58144,7 +58176,7 @@
    "ar": 0.7073,
    "msg": "Tragwerk Aufstockung + Oberlicht v18: Trägerrost HEB 300 läuft bis zur Attika durch (Rundgang), Randträger RHS 300×200 umlaufend, Vorhang hängt an Konsolen, Höhen 3.OG +0,15",
    "x": 11369,
-   "y": -2900,
+   "y": -3010,
    "w": 849
   },
   {
@@ -60626,7 +60658,7 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "x": 12278,
-   "y": -2900,
+   "y": -3010,
    "w": 1200
   },
   {
@@ -60637,11 +60669,11 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=301",
+   "url": "html/changelog.html?n=302",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
-   "y": -2900,
+   "y": -3010,
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
