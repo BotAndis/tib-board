@@ -52955,22 +52955,6 @@
      "msg": "Fuer Andis: alle 4 Piktogramme aktueller Stand, M 1:500, je PDF + PNG (Pikto 1 auch DXF). 1 Vorhang Streifen->Paneele, 2 Axo Vorhang mit Fassade, 3 Freiflaechen (60515C), 4 Durchwegung EG-Boden (597D7C, = v2 von 03:10). Ersetzt die Uploads von 03:04/03:10"
     },
     {
-     "id": "up:Luca/2026-12-08_0310/Piktogramm_4_Axo_Verkehrsflaechen_M1-500_v2.pdf",
-     "kind": "pdf",
-     "title": "Piktogramm 4 Axo Verkehrsflaechen M1-500 v2",
-     "ext": "pdf",
-     "size": 511576,
-     "date": "08.12.2026",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/f672088ba2704e888706/?dl=1",
-     "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f672088ba2704e888706/",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f672088ba2704e888706/",
-     "inbox": "luca",
-     "section": "Upload · Luca",
-     "thumb": "thumbs/up/82995f2e57875c01.webp",
-     "ar": 1.8676,
-     "msg": "Pikto 4 Durchwegung v2 (ersetzt 03:04): EG-Boden = ganzer ueberbauter Grundriss inkl. Arkaden, ganzer Nordriegel bis Nordfassade + Durchgang Nord, Hof durchgehend, keine Luecken; mit EG-Plan v92 abgeglichen"
-    },
-    {
      "id": "up:Luca/2026-12-08_0300/innenhof fertig.png",
      "kind": "image",
      "title": "innenhof fertig",
@@ -58094,7 +58078,7 @@
    "size": 0,
    "dl": "html/changelog.html",
    "raw": "html/changelog.html",
-   "url": "html/changelog.html?n=301",
+   "url": "html/changelog.html?n=300",
    "live": true,
    "ar": 1.3333,
    "x": 5600,
