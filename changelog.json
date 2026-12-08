@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-08T04:05:27+01:00",
+   "time": "2026-12-08T04:05:27+01:00",
+   "who": "andis",
+   "msg": "Planstand 2026-12-08, alles in den Entwurf-Reihen unten: Grundrisse mit Notizen vom 07.12. (Master v118), Schnitte v93s, Ansichten v40, Fassadenschnitt v26, Tragwerk v20, neues Farbschema Nutzung, Explo-Axo v14, alle Layoutblätter neu, Modell v129",
+   "files": []
+  },
+  {
    "id": "luca:2026-12-08T03:39:53+01:00",
    "time": "2026-12-08T03:39:53+01:00",
    "who": "luca",
