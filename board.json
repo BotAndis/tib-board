@@ -56409,7 +56409,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 23104,
-   "y": 7630,
+   "y": 7661,
    "w": 420
   },
   {
@@ -56446,7 +56446,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 23104,
-   "y": 7886,
+   "y": 7978,
    "w": 420
   },
   {
@@ -56465,7 +56465,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 23544,
-   "y": 7886,
+   "y": 7978,
    "w": 420
   },
   {
@@ -57019,8 +57019,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22494,
-   "y": 9427,
+   "x": 23544,
+   "y": 9007,
    "w": 420
   },
   {
@@ -57038,8 +57038,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22054,
-   "y": 9427,
+   "x": 23104,
+   "y": 9007,
    "w": 420
   },
   {
@@ -62699,12 +62699,18 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4931a9191f754334849a/",
    "section": "Hängeplan",
    "thumb": "thumbs/up/e15e62974aab3160.webp",
-   "ar": 1.4139,
+   "ar": 1.4175,
    "hp": true,
    "moved": true,
    "x": 23104,
-   "y": 8156.272461939778,
-   "w": 870
+   "y": 8374,
+   "w": 869,
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 869,
+    "ar": 1.4139
+   }
   },
   {
    "id": "hp:mz9wand22:4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz+Schnitte_M1-200_Sondermass-919x343_v12.pdf",
