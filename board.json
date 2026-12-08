@@ -64712,20 +64712,6 @@
    "moved": true,
    "hp": true,
    "section": "Hängeplan"
-  },
-  {
-   "id": "kopie-mxean28l0/ph:mx23f0m9",
-   "kind": "ph",
-   "title": "Perspektivische Schnitt (leer)",
-   "x": 24693,
-   "y": 191,
-   "w": 1305,
-   "ar": 1.3766,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan",
-   "req": "v3",
-   "upload": true
   }
  ]
 }
