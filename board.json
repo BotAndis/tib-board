@@ -59446,18 +59446,6 @@
    "fmt": "A2"
   },
   {
-   "id": "ph:mxealutq",
-   "kind": "ph",
-   "title": "Städtebaulicher schnitt",
-   "x": 18500,
-   "y": 639,
-   "w": 607,
-   "ar": 2.5764,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan"
-  },
-  {
    "id": "hp:mz9wand21:4_Entwurf/Layout/kopie-mxeav90n0/TIB_Fotoblatt-Bestand_Sondermass-860x170_v2.pdf",
    "kind": "pdf",
    "title": "TIB Fotoblatt-Bestand Sondermass-860x170 v2",
@@ -65163,6 +65151,26 @@
    "x": 19610,
    "y": 7885,
    "w": 420,
+   "upload": true
+  },
+  {
+   "id": "hp:mz9wand23:4_Entwurf/Layout/kopie-mxec2or10/TIB_16_Schnitt-Staedtebau_A-A_M1-500_Sondermass-594x236_v2.pdf",
+   "kind": "pdf",
+   "title": "TIB 16 Schnitt-Staedtebau A-A M1-500 Sondermass-594x236 v2",
+   "ext": "pdf",
+   "size": 2728164,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_16_Schnitt-Staedtebau_A-A_M1-500_Sondermass-594x236_v2.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_16_Schnitt-Staedtebau_A-A_M1-500_Sondermass-594x236_v2.pdf&raw=1",
+   "thumb": "thumbs/2fce8cb8adce246c.webp",
+   "ar": 2.5169,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4cac3bf5f14b44318bc3/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 18497,
+   "y": 639,
+   "w": 594,
    "upload": true
   }
  ]
