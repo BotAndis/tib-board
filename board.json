@@ -56490,18 +56490,6 @@
    "y": 4536
   },
   {
-   "id": "ph:mx20lytx",
-   "kind": "ph",
-   "title": "Pikto",
-   "x": 23150,
-   "y": 1010,
-   "w": 375,
-   "ar": 1.2046,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan"
-  },
-  {
    "kind": "image",
    "title": "TIB Perspektive Aussen Westpark-Sitzring 2026-12-01",
    "ext": "jpg",
@@ -56515,8 +56503,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23720,
-   "y": 210,
+   "x": 24995,
+   "y": 681,
    "w": 544,
    "ar": 1.4141,
    "crop": {
@@ -56541,8 +56529,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23148,
-   "y": 205,
+   "x": 24423,
+   "y": 676,
    "w": 544,
    "ar": 1.4141,
    "crop": {
@@ -56567,8 +56555,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23148,
-   "y": 611,
+   "x": 24423,
+   "y": 1082,
    "w": 544,
    "ar": 1.4141,
    "crop": {
@@ -56593,8 +56581,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23720,
-   "y": 611,
+   "x": 24995,
+   "y": 1082,
    "w": 544,
    "ar": 1.4141,
    "crop": {
@@ -56604,19 +56592,6 @@
     "ar": 1.7787
    },
    "req": "v2"
-  },
-  {
-   "id": "kopie-mx230gt00/ph:mx22j10r",
-   "kind": "ph",
-   "title": "Pikto",
-   "x": 23150,
-   "y": 1341,
-   "w": 375,
-   "ar": 1.2046,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan",
-   "upload": true
   },
   {
    "id": "ph:mx23f0m9",
@@ -56762,7 +56737,7 @@
    "ar": 0.7064,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8285fe33efe04e8dbb4c/",
    "x": 22535,
-   "y": 207,
+   "y": 191,
    "w": 594,
    "req": "p5",
    "hp": true,
@@ -56807,19 +56782,6 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan"
-  },
-  {
-   "id": "kopie-mxdzeozb0/ph:mx20lytx",
-   "kind": "ph",
-   "title": "Pikto",
-   "x": 23150,
-   "y": 1672,
-   "w": 375,
-   "ar": 1.5829,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan",
-   "upload": true
   },
   {
    "id": "hp:mz8wand01:4_Entwurf/Layout/TIB_00_Projektbeschreibung_Platzhalter_v1.pdf",
