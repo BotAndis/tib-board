@@ -56423,19 +56423,13 @@
    "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d5701629044f484687f0/",
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d5701629044f484687f0/",
    "thumb": "thumbs/up/cd7b8dd3961d7e1c.webp",
-   "ar": 2.671,
+   "ar": 1.7787,
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
    "x": 23544,
-   "y": 7703,
-   "w": 420,
-   "crop": {
-    "x": 0,
-    "y": 0,
-    "w": 420,
-    "ar": 1.7787
-   }
+   "y": 7624,
+   "w": 420
   },
   {
    "id": "hp:mz8wand22:4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-08.png",
@@ -56452,7 +56446,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 23104,
-   "y": 8020,
+   "y": 7880,
    "w": 420
   },
   {
@@ -56471,7 +56465,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 23544,
-   "y": 8020,
+   "y": 7880,
    "w": 420
   },
   {
@@ -62708,8 +62702,8 @@
    "ar": 1.4175,
    "hp": true,
    "moved": true,
-   "x": 23104,
-   "y": 8374,
+   "x": 23095,
+   "y": 8234,
    "w": 869,
    "crop": {
     "x": 0,
