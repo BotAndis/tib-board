@@ -59472,30 +59472,24 @@
    "upload": true
   },
   {
-   "id": "hp:mz8wand25:4_Entwurf/Piktogramme/kopie-mxeayitn2/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf",
-   "kind": "pdf",
-   "title": "Piktogramm 2 Axo Vorhang-Streifen M1-500 Fassade",
-   "ext": "pdf",
-   "size": 4264946,
+   "id": "hp:mz8wand25:up:Andis/2026-12-08_0750/kopie-tib1/TIB_Pikto_Fassade_Streifen-Paneele-Axo_v1.png",
+   "kind": "image",
+   "title": "TIB Pikto Fassade Streifen-Paneele-Axo v1",
+   "ext": "png",
+   "size": 1560565,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf&raw=1",
-   "thumb": "thumbs/d2c9043c017885ad.webp",
-   "ar": 1.187,
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/234a987540494e91bea6/",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/988989220bcb4180be72/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/988989220bcb4180be72/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/988989220bcb4180be72/",
+   "section": "Hängeplan",
+   "thumb": "thumbs/up/2e91fc45e532ab33.webp",
+   "ar": 1.3783,
    "hp": true,
    "moved": true,
-   "section": "Hängeplan",
+   "upload": true,
    "x": 22535,
    "y": 419,
-   "w": 287,
-   "crop": {
-    "x": 0,
-    "y": 82,
-    "w": 287,
-    "ar": 1.8364
-   },
-   "upload": true
+   "w": 287
   },
   {
    "id": "hp:mz8wand26:4_Entwurf/Piktogramme/kopie-mxeayitn3/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf",
@@ -59581,32 +59575,6 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan"
-  },
-  {
-   "id": "hp:mz8wand24:4_Entwurf/Piktogramme/kopie-mxeayitn1/kopie-mxeb5lye0/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf",
-   "kind": "pdf",
-   "title": "Piktogramm 1 Streifen-zu-Paneelen M1-500",
-   "ext": "pdf",
-   "size": 7557262,
-   "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&raw=1",
-   "thumb": "thumbs/66ee76c34f21fe20.webp",
-   "ar": 3.818,
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/61e436a9a8c0471485bf/",
-   "hp": true,
-   "moved": true,
-   "section": "Hängeplan",
-   "x": 22536,
-   "y": 419,
-   "w": 287,
-   "crop": {
-    "x": 0,
-    "y": -2,
-    "w": 287,
-    "ar": 3.9711
-   },
-   "upload": true
   },
   {
    "id": "uploads/grafik_4.png",
@@ -65235,6 +65203,26 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
+  },
+  {
+   "id": "hp:mz8wand26:up:Andis/2026-12-08_0750/kopie-tib1/TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v3.png",
+   "kind": "image",
+   "title": "TIB Pikto B2 Nach-oben-ruhiger linie-ohne-Treppen v3",
+   "ext": "png",
+   "size": 466002,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/c58ce044f62248fd80bf/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c58ce044f62248fd80bf/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c58ce044f62248fd80bf/",
+   "section": "Hängeplan",
+   "thumb": "thumbs/up/c97e5087358afb3b.webp",
+   "ar": 1.8711,
+   "hp": true,
+   "moved": true,
+   "upload": true,
+   "x": 22842,
+   "y": 419,
+   "w": 287
   }
  ]
 }
