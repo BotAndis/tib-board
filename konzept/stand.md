@@ -1,11 +1,11 @@
-# Entwurf · Stand 2026-12-07
+# Entwurf · Stand 2026-12-08
 
 Bachelorthesis „Die Bibliothek – Vom Archiv zum Kollektivraum“, Studio Kempe Thill, Leibniz Universität Hannover, WiSe 2026/27.
 Umbau und Erweiterung der TIB (Technische Informationsbibliothek, Gebäude 1102) am Welfengarten / Welfenschloss, Hannover.
 
 Es gibt genau einen Entwurf. Pläne, Axonometrien und Modelle sind Darstellungen dieses Entwurfs zum angegebenen Datum.
 
-## Aktuelle Pläne (Planstand 2026-12-07)
+## Aktuelle Pläne (Planstand 2026-12-08)
 
 Grundrisse 2.UG–3.OG aus einem 2D-Master, je Geschoss fünf Darstellungen. Rot-Gelb(-Schwarz): Bestand schwarz, Abriss gelb, Neubau rot. Rot-Schwarz: Bestand schwarz, Neubau rot, ohne Abriss. Ein EG (die frühere EG-Variante 2 ist verworfen).
 
@@ -23,83 +23,85 @@ Dachrand Option C, 2026-12-06 (Master v114, Staffage EG v28 / 1.OG v38 / 2.OG v2
 
 Innenhof, Umgebung und Druckmuster, 2026-12-07 (Master v115, Staffage EG v30, Modell v124, Schnitte West + Mitte v92s, Ansichten v39, Fassadenschnitt + Ansicht Süd v24, Lageplan-Entwurf v15, Vorplatz v16, städtebauliche Schnitte v5): Der Innenhof ist eine Bauminsel mit Hügel und Bäumen in einem hellen Steinring; er steht in Grundriss, Schnitt Mitte und Lageplan. EG-Grundriss, Bodenbeläge und Lageplan zeigen dieselbe Umgebung wie die Axonometrie (Felder des Vorplatzes, Wege, Rasen, Bäume). Das Druckmuster der Fassade ist ein Punktraster „Marmoradern 14, Weich 3, Verlauf stark“ auf dem Glasvorhang Süd, durchlaufend über Bestand und Anbau (113 m); es steht in den Ansichten, im Fassadenschnitt und im 3D-Modell, in Rot-Schwarz rot, sonst grau. Die früheren Alternativen (Marmorierung, Marmormuster, Fassadencollage, Brekzie) entfallen. Städtebauliche Schnitte A–A′ und B–B′, M 1:1000 / 1:500: TIB schwarz geschnitten, geschnittene Nachbargebäude schraffiert, Gelände gerade.
 
+Fuge, Rundgang und Grundrisse, 2026-12-08 (Master v118, Modell v129, Schnitte v93s, Ansichten v40, Fassadenschnitt v26): Die Attika des Anbaus sitzt jetzt direkt an der Fuge, der Belag des Rundgangs läuft bis zur Fuge. Der Rundgang entwässert je Seite über fünf Abläufe DN 50 mit Notabläufen. Die Geländerstreben aus Flachstahl sitzen mittig auf dem Glas. Glasvorhang Süd von +4,11 bis +9,75, das Druckmuster neu gefiltert. Grundrisse mit Geländern an Treppen und Lufträumen, ohne Rohre; Regale als Bauelement bis an die Stützen, mit Stützenverkleidung; 2.OG WC barrierefrei mit Wickeltisch; EG Eingangsbereich Personal und Atrium neu möbliert; Umgebung Nord und West in Draufsicht. Die Nutzungspläne haben ein neues Farbschema.
+
 | Plan | Datum | PDF |
 |---|---|---|
-| 2.UG, Grundriss, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/cdce0c0463e34b77a3ba/) |
-| 2.UG, Nutzung, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/405e006fa1484900b7cb/) |
-| 2.UG, Rot-Gelb, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/22a69240da534f4a9ee3/) |
-| 2.UG, Rot-Gelb + Nutzung, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e9304ce2cb4240c992de/) |
-| 2.UG, Rot-Schwarz, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e91768bb46314cda81fc/) |
-| 1.UG, Grundriss, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/caff18622dd14ab9a5f3/) |
-| 1.UG, Nutzung, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/ba7c80ccea7a485d8eb8/) |
-| 1.UG, Rot-Gelb, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/934756fd200e4915836e/) |
-| 1.UG, Rot-Gelb + Nutzung, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/7df9e7b1c69b482fac0e/) |
-| 1.UG, Rot-Schwarz, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/68aa5f6ae95a475cb840/) |
-| EG, Grundriss, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/101138fa933b4c20bfcb/) |
-| EG, Nutzung, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/28e9e83e483e48cb93fb/) |
-| EG, Rot-Gelb, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/1a50e9e1ca524423a790/) |
-| EG, Rot-Gelb + Nutzung, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b67dcc7a573a4ba28598/) |
-| EG, Rot-Schwarz, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/82f88a6121e34cc49d02/) |
-| 1.OG, Grundriss, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/c64c196d51a84a238326/) |
-| 1.OG, Nutzung, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/447be1ac5b344e07af1d/) |
-| 1.OG, Rot-Gelb, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/22b5bb3b81d64b1e92c7/) |
-| 1.OG, Rot-Gelb + Nutzung, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/94badc0873b64609bc8a/) |
-| 1.OG, Rot-Schwarz, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/7a81c1f6a88743ca9c11/) |
-| 2.OG, Grundriss, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/fe72a24be0c84decb741/) |
-| 2.OG, Nutzung, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/9ca81385ff2f4850aa6a/) |
-| 2.OG, Rot-Gelb, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/bec55d79e9b341c18586/) |
-| 2.OG, Rot-Gelb + Nutzung, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/bd1a862574a547f48d62/) |
-| 2.OG, Rot-Schwarz, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/628191ada61945c3a509/) |
-| 3.OG, Grundriss, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/dd22a5888cba411583f0/) |
-| 3.OG, Nutzung, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/899dee6d79ee4e469a0f/) |
-| 3.OG, Rot-Gelb, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/aa5ba1c6895c44b7a0ab/) |
-| 3.OG, Rot-Gelb + Nutzung, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/38928539c1454f3a961e/) |
-| 3.OG, Rot-Schwarz, M 1:300, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/87fce817c58b4c60b4fe/) |
-| 2.UG, Staffage, M 1:200 (PDF + DXF für Archicad) | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/1cbc5c13e0dd438c9304/) · [DXF](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_2UG_Staffage_Archicad_M1-200_v8.dxf&dl=1) |
-| 2.UG, Staffage, Rot-Schwarz, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/48901d5a2b9a41c3b146/) |
-| 1.UG, Staffage, M 1:200 (PDF + DXF für Archicad) | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/55fecac2eaf3400a8ede/) · [DXF](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_1UG_Staffage_Archicad_M1-200_v7.dxf&dl=1) |
-| 1.UG, Staffage, Rot-Schwarz, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/16f7a3c5c74942259d68/) |
-| EG, Staffage, M 1:200 (PDF + DXF für Archicad) | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/0dec7cb6033e4080a468/) · [DXF](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Staffage_Archicad_M1-200_v30.dxf&dl=1) |
-| EG, Staffage, Rot-Schwarz, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/32c6824df4a74684aed1/) |
-| 1.OG, Staffage, M 1:200 (PDF + DXF für Archicad) | 2026-12-06 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/09d211fdf0664ae4a36e/) · [DXF](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_1OG_Staffage_Archicad_M1-200_v38.dxf&dl=1) |
-| 1.OG, Staffage, Rot-Schwarz, M 1:200 | 2026-12-06 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/6fcd590535bb4ec7a0da/) |
-| 2.OG, Staffage, M 1:200 (PDF + DXF für Archicad) | 2026-12-06 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/6fded4986f504acd9230/) · [DXF](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_2OG_Staffage_Archicad_M1-200_v25.dxf&dl=1) |
-| 2.OG, Staffage, Rot-Schwarz, M 1:200 | 2026-12-06 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e4110a45672e49ceac0c/) |
-| 3.OG, Staffage, M 1:200 (PDF + DXF für Archicad) | 2026-12-06 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/0f5ec80b7f2445b78c77/) · [DXF](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_3OG_Staffage_Archicad_M1-200_v17.dxf&dl=1) |
-| 3.OG, Staffage, Rot-Schwarz, M 1:200 | 2026-12-06 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/5b225e8753b14c6580e2/) |
+| 2.UG, Grundriss, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/41129ee045f4462ca535/) |
+| 2.UG, Nutzung, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/661847e879424e8fa23b/) |
+| 2.UG, Rot-Gelb, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e42174ce5f644c3d89d8/) |
+| 2.UG, Rot-Gelb + Nutzung, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/9492e9a4d3654897a437/) |
+| 2.UG, Rot-Schwarz, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/8b74f15607ec4562bb88/) |
+| 1.UG, Grundriss, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/6b3c3a1cc20047f3a3df/) |
+| 1.UG, Nutzung, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/7ca5d8872c444b118e37/) |
+| 1.UG, Rot-Gelb, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/66acb62d8c6a42418e3b/) |
+| 1.UG, Rot-Gelb + Nutzung, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/3ec4cf4c38a34d61a2e7/) |
+| 1.UG, Rot-Schwarz, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/c05751b8adde41898f28/) |
+| EG, Grundriss, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/8af7ed81169b40418996/) |
+| EG, Nutzung, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/dfffd4bc6e9b4ffd8776/) |
+| EG, Rot-Gelb, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/410e677330f9439ab842/) |
+| EG, Rot-Gelb + Nutzung, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/f116433b1c344d0a9a28/) |
+| EG, Rot-Schwarz, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/fb0a3ff5b77c41e486bf/) |
+| 1.OG, Grundriss, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/c4189caa64fb48b98895/) |
+| 1.OG, Nutzung, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/8198c6a3ad1c487fa24b/) |
+| 1.OG, Rot-Gelb, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/cd12acabb9ca4532aacf/) |
+| 1.OG, Rot-Gelb + Nutzung, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e66cfae73e65474fbb3d/) |
+| 1.OG, Rot-Schwarz, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/54027110c55f4480b40b/) |
+| 2.OG, Grundriss, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/d217d93ea72546d1a624/) |
+| 2.OG, Nutzung, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/d5887fc6e2e34707be7d/) |
+| 2.OG, Rot-Gelb, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/dffdb718f2e84b45ae2a/) |
+| 2.OG, Rot-Gelb + Nutzung, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/70cb73f077b54a3695e2/) |
+| 2.OG, Rot-Schwarz, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/041b97e5a5ba4b73b137/) |
+| 3.OG, Grundriss, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/8c86ddeae98542749f8b/) |
+| 3.OG, Nutzung, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/5a7df5375257492684bb/) |
+| 3.OG, Rot-Gelb, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/23b30e919d2d4be299f7/) |
+| 3.OG, Rot-Gelb + Nutzung, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/31424140337e4d93ae62/) |
+| 3.OG, Rot-Schwarz, M 1:300, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/c8adf57df1ec4602ab4a/) |
+| 2.UG, Staffage, M 1:200 (PDF + DXF für Archicad) | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/0c6912cbbfda4e5595eb/) · [DXF](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_2UG_Staffage_Archicad_M1-200_v10.dxf&dl=1) |
+| 2.UG, Staffage, Rot-Schwarz, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e3ea84d90a304420bdba/) |
+| 1.UG, Staffage, M 1:200 (PDF + DXF für Archicad) | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/a342869b0ce149708a17/) · [DXF](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_1UG_Staffage_Archicad_M1-200_v9.dxf&dl=1) |
+| 1.UG, Staffage, Rot-Schwarz, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/4f4714ce881d4e91b5ab/) |
+| EG, Staffage, M 1:200 (PDF + DXF für Archicad) | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/774b4aec8c9042e9b602/) · [DXF](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Staffage_Archicad_M1-200_v32.dxf&dl=1) |
+| EG, Staffage, Rot-Schwarz, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b91f3c58bf5f4b77b710/) |
+| 1.OG, Staffage, M 1:200 (PDF + DXF für Archicad) | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b055a6aa8d5746bf90c9/) · [DXF](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_1OG_Staffage_Archicad_M1-200_v41.dxf&dl=1) |
+| 1.OG, Staffage, Rot-Schwarz, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/527a7b10a83745b097cb/) |
+| 2.OG, Staffage, M 1:200 (PDF + DXF für Archicad) | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/104777ba7b224d57a085/) · [DXF](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_2OG_Staffage_Archicad_M1-200_v29.dxf&dl=1) |
+| 2.OG, Staffage, Rot-Schwarz, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b3bd57d56ceb44c79d6c/) |
+| 3.OG, Staffage, M 1:200 (PDF + DXF für Archicad) | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/61317256976048819a84/) · [DXF](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_3OG_Staffage_Archicad_M1-200_v20.dxf&dl=1) |
+| 3.OG, Staffage, Rot-Schwarz, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/bf4e8b52a2d945caa1d7/) |
 | A3-Set: Grundrisse 2.UG–3.OG Rot-Schwarz mit Staffage (M 1:300), Schnitt Ost, Ansichten (M 1:400), Axonometrien | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/cf066959bfe64a07a285/) |
-| Axonometrie Umbau, explodiert | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/5a50eefc0085463fab96/) |
+| Axonometrie Umbau, explodiert | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/f83abdaec74b4874b899/) |
 | Axonometrie Südost, A1 | 2026-11-24 | [PNG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SO_A1_v20.png&raw=1) |
 | Axonometrie Südost, Neubau, A1 | 2026-11-24 | [PNG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SO-Neubau_A1_v20.png&raw=1) |
 | Axonometrie Südwest, A1 | 2026-11-24 | [PNG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW_A1_v20.png&raw=1) |
 | Axonometrie Südwest, Rot-Schwarz, A1 | 2026-11-24 | [PNG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-RotSchwarz_A1_v21.png&raw=1) |
 | Axonometrie Südwest, Rot-Gelb-Schwarz, A1 | 2026-11-24 | [PNG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-RotGelb_A1_v20.png&raw=1) |
 | Axonometrie Geschosse, A1 | 2026-11-24 | [PNG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-Geschosse_A1_v18.png&raw=1) |
-| Flächenbilanz Nutzungsflächen Ist / Soll, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/2f7ffada3f104ed9a9ce/) |
-| Schnitt Ost, zwei Tafeln, Rot-Schwarz mit Staffage, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/d8c8da4644c044d484e1/) |
-| Schnitte West + Mitte, Rot-Schwarz mit Staffage, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/6037f7f587f84a72aba5/) |
-| Schnitte West + Mitte, schematisch, Rot-Schwarz, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/d2696d058ab547ac9e08/) |
-| Schnitt Ost, zwei Tafeln, Rot-Gelb-Schwarz, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b03fa049d9d8490e9841/) |
-| Schnitte West + Mitte, Rot-Gelb-Schwarz, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e3cef7a4a5794f5f803e/) |
-| Schnitte West + Mitte, schematisch, Rot-Gelb-Schwarz, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/c689f0a6c93e447eaa9b/) |
-| Schnitt A-A, Rot-Schwarz, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/cb4d895f612d45eb8aca/) |
-| Schnitt A-A, Rot-Gelb-Schwarz, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/c1e57899c4134f4daa5b/) |
+| Flächenbilanz Nutzungsflächen Ist / Soll, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/148aeee504fb42c0bd2e/) |
+| Schnitt Ost, zwei Tafeln, Rot-Schwarz mit Staffage, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/8720db3793f547048ae5/) |
+| Schnitte West + Mitte, Rot-Schwarz mit Staffage, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/21c2468092454e549d08/) |
+| Schnitte West + Mitte, schematisch, Rot-Schwarz, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/88239bfe854544edba3e/) |
+| Schnitt Ost, zwei Tafeln, Rot-Gelb-Schwarz, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/a2c65b95b2754ff0b5bc/) |
+| Schnitte West + Mitte, Rot-Gelb-Schwarz, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/c58d8ab2ba794bca810e/) |
+| Schnitte West + Mitte, schematisch, Rot-Gelb-Schwarz, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/72fb2cd9f8bf477b812c/) |
+| Schnitt A-A, Rot-Schwarz, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/23cbba39580945cea5ba/) |
+| Schnitt A-A, Rot-Gelb-Schwarz, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/5e2082b6c2644dd09fa8/) |
 | Städtebaulicher Schnitt A–A′, M 1:1000 / 1:500 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/87679c7516cb45e2a385/) |
 | Städtebaulicher Schnitt B–B′, M 1:1000 / 1:500 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/9959d9e53e63460091d7/) |
-| Ansichten Nord / Ost / Süd / West, mit Druckmuster, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/2d8beac6ebb14650b9f7/) |
-| Ansichten Nord / Ost / Süd / West, Rot-Schwarz, mit Druckmuster, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/c7b4e4e951af433d99f3/) |
-| Ansichten, mit Schatten, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e49f56c1f56e4abd9d43/) |
-| Ansichten, Rot-Schwarz, mit Schatten, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/5404b9a2566b4a83aa3f/) |
-| Fassadenschnitt Südfassade, Schnitt + Ansicht, Rot-Schwarz, M 1:50 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b848e92aa63844f59c0d/) |
-| Fassadenschnitt Südfassade, Schnitt + Ansicht, Schwarz-Weiß, M 1:50 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/a5544e98728a41a5b1ad/) |
-| Fassadenschnitt Südfassade, Schnitt + Ansicht, Rot-Schwarz, mit Schatten, M 1:50 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/647a8bbd3f81494e9a63/) |
-| Fassadenschnitt Südfassade, Schnitt + Ansicht, Schwarz-Weiß, mit Schatten, M 1:50 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/5232be4559dd46099f1f/) |
+| Ansichten Nord / Ost / Süd / West, mit Druckmuster, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/fb93b3d19a444601a186/) |
+| Ansichten Nord / Ost / Süd / West, Rot-Schwarz, mit Druckmuster, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/6201147b8aaa414c9c0e/) |
+| Ansichten, mit Schatten, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/a09fdad8ae2c4fefbd1f/) |
+| Ansichten, Rot-Schwarz, mit Schatten, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/4717776525254b29b286/) |
+| Fassadenschnitt Südfassade, Schnitt + Ansicht, Rot-Schwarz, M 1:50 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/ad15a5074c6e459e895c/) |
+| Fassadenschnitt Südfassade, Schnitt + Ansicht, Schwarz-Weiß, M 1:50 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/8941dc340da34584b72f/) |
+| Fassadenschnitt Südfassade, Schnitt + Ansicht, Rot-Schwarz, mit Schatten, M 1:50 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/bef0b13b818a41bb8419/) |
+| Fassadenschnitt Südfassade, Schnitt + Ansicht, Schwarz-Weiß, mit Schatten, M 1:50 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/ceb082f825de4121b198/) |
 | Fassadenschnitt, Schnittaxonometrie, Rot-Schwarz, M 1:50 | 2026-12-05 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b795a83f313d43438674/) |
-| Tragwerk Aufstockung + Oberlicht, Lastabtrag, Schwarz-Weiß | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/289061ee1fa1412581c7/) |
-| Tragwerk Aufstockung + Oberlicht, Lastabtrag, Farbe | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/19cb2b6eba9d410a8761/) |
-| Tragwerk Aufstockung + Oberlicht, Lastabtrag, Schwarz-Weiß, schwarze Linien | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/5d934b0439234f5182cd/) |
+| Tragwerk Aufstockung + Oberlicht, Lastabtrag, Schwarz-Weiß | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/9630eeacb5eb4076a810/) |
+| Tragwerk Aufstockung + Oberlicht, Lastabtrag, Farbe | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/3e0edcc3a38244af8cda/) |
+| Tragwerk Aufstockung + Oberlicht, Lastabtrag, Schwarz-Weiß, schwarze Linien | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/02c6ee2217454c9fac94/) |
 | Axonometrie Südwest mit Umgebung, Sondermaß 841 x 474 | 2026-12-05 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/197f9bd97c6947e18725/) |
-| EG Bodenbeläge mit Schraffur, M 1:200 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/0ab98a5a8f784917b82f/) |
+| EG Bodenbeläge mit Schraffur, M 1:200 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b1524ddb573541749918/) |
 | Perspektive außen, Ecke Neubau | 2026-12-01 | [JPG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-01.jpg&raw=1) |
 | Perspektive außen, Westpark mit Sitzring | 2026-12-01 | [JPG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Westpark-Sitzring_2026-12-01.jpg&raw=1) |
 | Perspektive außen, von der Stadtbahn | 2026-12-01 | [JPG](https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Stadtbahn_2026-12-01.jpg&raw=1) |
@@ -110,39 +112,39 @@ Innenhof, Umgebung und Druckmuster, 2026-12-07 (Master v115, Staffage EG v30, Mo
 | Lageplan-Entwurf, Ausschnitt TIB, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/5c483db491e941109103/) |
 | Lageplan-Entwurf, Vorplatz mit Schnittlinien, M 1:500, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/6607e7f468564674aa01/) |
 | Lageplan-Entwurf Welfengarten, Skizze | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/729965917a284eabac57/) |
-| Lageplan Dachaufsicht, M 1:500 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/fa1cd75be9e8480baad9/) |
+| Lageplan Dachaufsicht, M 1:500 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b6549de4b22f4f999522/) |
 | Lageplan Welfengarten, Ausschnitt TIB, A3 | 2026-11-03 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/d4b27c5559bd421186cc/) |
 | Freiraum Vorplatz + Innenhof, Analyse, M 1:1000 | 2026-11-13 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e008e11e6e91400fb64b/) |
 | Freiraum Option 1, Baumreihen, Lageplan M 1:500 + Innenhof M 1:200 | 2026-11-13 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/87b626e693f046829ce5/) |
 | Freiraum Option 2, Inseln, Lageplan M 1:500 + Innenhof M 1:200 | 2026-11-13 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/179e20e875ef4553afce/) |
 | Freiraum Option 3, Rasenfelder, Lageplan M 1:500 + Innenhof M 1:200 | 2026-11-13 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/bad5023ab5e045d09d6f/) |
 | Freiraum, Vergleich der drei Optionen, M 1:1000 | 2026-11-13 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b229be8de9244bfabd7a/) |
-| Layout: Grundrisse, Schnitte, Ansichten, M 1:200, Übergröße | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/0452bcac17c24c758632/) |
-| Layout: Grundrisse, Schnitte, Ansichten, M 1:200, A0 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/5431683a666b42dc866b/) |
-| Layout: Grundrisse, Schnitte, Ansichten, M 1:200, A1 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/ef327eb4f11f4d879af3/) |
-| Layout: Grundrisse EG, 1.OG, 2.OG, M 1:200, A0 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/ef872033c6cd4017b58b/) |
-| Layout: Grundrisse 3.OG, 1.UG, 2.UG, M 1:200, A0 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/4cfbee8c49d74ec2bedf/) |
+| Layout: Grundrisse, Schnitte, Ansichten, M 1:200, Übergröße | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/0b8a039fe2aa4c668f11/) |
+| Layout: Grundrisse, Schnitte, Ansichten, M 1:200, A0 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/2759fd4f80614ef0886a/) |
+| Layout: Grundrisse, Schnitte, Ansichten, M 1:200, A1 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/c8174986d90c48dc9b7d/) |
+| Layout: Grundrisse EG, 1.OG, 2.OG, M 1:200, A0 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/d8f6d1e69e164ca5a259/) |
+| Layout: Grundrisse 3.OG, 1.UG, 2.UG, M 1:200, A0 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/adef65278a62428ca34b/) |
 | Layout: Schnitte mittig, M 1:200, A1 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/28686238ba4a4f98b41f/) |
-| Layout: Schnitte, x-gleich mit Ansicht Nord, M 1:200, A1 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/d082aeeed6b64c138808/) |
-| Layout: Ansichten, M 1:200, A1 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e9851eef895d444b88b1/) |
-| Layout: Final: Grundrisse EG, 1.OG, 2.OG, Rot-Schwarz, M 1:200, A0 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/8ab4406b75ee41a8bb73/) |
-| Layout: Final: Grundrisse 3.OG, 1.UG, 2.UG, Rot-Schwarz, M 1:200, A0 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/708b24207571418aabe3/) |
-| Layout: Final: Schnitte, Rot-Schwarz, M 1:200, A1 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/64346df6f566458c9d62/) |
-| Layout: Final: Ansichten, Rot-Schwarz, M 1:200, A1 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/59790ae68c9e4f49985f/) |
+| Layout: Schnitte, x-gleich mit Ansicht Nord, M 1:200, A1 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/5d88f8f7193b4b228637/) |
+| Layout: Ansichten, M 1:200, A1 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/6c211325d56043498364/) |
+| Layout: Final: Grundrisse EG, 1.OG, 2.OG, Rot-Schwarz, M 1:200, A0 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/087a2d928937480fba88/) |
+| Layout: Final: Grundrisse 3.OG, 1.UG, 2.UG, Rot-Schwarz, M 1:200, A0 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/9b62621e204b43b8b57c/) |
+| Layout: Final: Schnitte, Rot-Schwarz, M 1:200, A1 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/36d8453104f64b52955f/) |
+| Layout: Final: Ansichten, Rot-Schwarz, M 1:200, A1 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e8946fdc3923432989ca/) |
 | Layout: Final: Axonometrie Südwest, Rot-Schwarz, Sondermaß 841 x 474 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/be38546e54754c2bb180/) |
-| Layout: Schnitt Ost, M 1:200, Sondermaß 860 x 751 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/4eea480e3cd949569972/) |
-| Layout: Umbau Rot-Gelb-Schwarz, M 1:200, A2 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/5b7ae715e2cd41c1b19c/) |
-| Layout: Umbau Rot-Gelb-Schwarz mit Schnitten, M 1:200, Übergröße 420 x 771 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/3356a217049c455d884c/) |
-| Layout: Nutzung, M 1:200, A2 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/201be9d643e04b7daeb8/) |
+| Layout: Schnitt Ost, M 1:200, Sondermaß 860 x 751 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/559c5b5cd3004a0381a2/) |
+| Layout: Umbau Rot-Gelb-Schwarz, M 1:200, A2 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b97ca962bd714aaba259/) |
+| Layout: Umbau Rot-Gelb-Schwarz mit Schnitten, M 1:200, Übergröße 420 x 771 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/e3a4dad78bd84529b113/) |
+| Layout: Nutzung, M 1:200, A2 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b80b8f91bf4c4d9b8432/) |
 | Layout: Bestand Nutzung und Flächenbedarf, A3 | 2026-11-17 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/6e65f2b3cd7746cfa4f4/) |
 | Layout: Axonometrie Südwest, A2 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/cc8fb23886dd412caf5f/) |
 | Layout: Axonometrie Südwest, A3 | 2026-11-26 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/9d86bb36542240a8bce9/) |
-| Layout: Lageplan, M 1:500, A3 | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/0eb19c91721744529289/) |
-| Layout: Lageplan gesamt, M 1:2500, A3 hoch | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/c699b4ec31504776bac7/) |
+| Layout: Lageplan, M 1:500, A3 | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b493688326b14edf96db/) |
+| Layout: Lageplan gesamt, M 1:2500, A3 hoch | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/d1ec946324894e52a612/) |
 | Layout: Referenzen 1/2, A3 | 2026-11-17 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/3061efa3896e4f0aa40a/) |
 | Layout: Referenzen 2/2, A3 | 2026-11-17 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/a4c7a0568f7c4cb39e11/) |
-| Layout: Einzelblätter, jeder Plan ein Blatt, M 1:200, DIN (Sammel-PDF) | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/8464b6eaa78244c18bb9/) |
-| Layout: Einzelblätter, jeder Plan ein Blatt, M 1:200, Übergröße (Sammel-PDF) | 2026-12-07 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/b5837d3938e8407e830f/) |
+| Layout: Einzelblätter, jeder Plan ein Blatt, M 1:200, DIN (Sammel-PDF) | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/f6bb18660f9e43478f52/) |
+| Layout: Einzelblätter, jeder Plan ein Blatt, M 1:200, Übergröße (Sammel-PDF) | 2026-12-08 | [PDF](https://seafile.cloud.uni-hannover.de/seafhttp/f/ecef51db563f40658023/) |
 
 ## Archiv
 
