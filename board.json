@@ -60608,7 +60608,7 @@
      "inbox": "luca",
      "section": "Upload · Luca",
      "thumb": "thumbs/up/80868128e78f7eea.webp",
-     "ar": 1.0,
+     "ar": 1,
      "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu"
     },
     {
@@ -65216,13 +65216,19 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c58ce044f62248fd80bf/",
    "section": "Hängeplan",
    "thumb": "thumbs/up/c97e5087358afb3b.webp",
-   "ar": 1.8711,
+   "ar": 1.3783,
    "hp": true,
    "moved": true,
    "upload": true,
    "x": 22842,
    "y": 419,
-   "w": 287
+   "w": 287,
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 287,
+    "ar": 1.8711
+   }
   }
  ]
 }
