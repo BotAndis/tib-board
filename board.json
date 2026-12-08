@@ -57143,16 +57143,15 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23020,
-   "y": 8472,
-   "w": 297,
+   "x": 22054,
+   "y": 7654,
+   "w": 287,
    "crop": {
     "x": 0,
-    "y": 25,
-    "w": 297,
+    "y": 24,
+    "w": 287,
     "ar": 1.8676
-   },
-   "fmt": "A4"
+   }
   },
   {
    "id": "hp:mz8wand04:4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_A-A_M1-1000+1-500_v5.pdf",
@@ -57539,13 +57538,13 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23020,
-   "y": 8982,
-   "w": 297,
+   "x": 22054,
+   "y": 8150,
+   "w": 287,
    "crop": {
     "x": 0,
     "y": -2,
-    "w": 297,
+    "w": 287,
     "ar": 3.9711
    }
   },
@@ -57564,16 +57563,15 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23020,
-   "y": 9094,
-   "w": 297,
+   "x": 22054,
+   "y": 8259,
+   "w": 287,
    "crop": {
     "x": 0,
-    "y": 24,
-    "w": 297,
+    "y": 23,
+    "w": 287,
     "ar": 1.8364
-   },
-   "fmt": "A4"
+   }
   },
   {
    "id": "hp:mz8wand26:4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf",
@@ -57590,16 +57588,15 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23020,
-   "y": 8728,
-   "w": 297,
+   "x": 22054,
+   "y": 7903,
+   "w": 287,
    "crop": {
     "x": 0,
-    "y": 25,
-    "w": 297,
+    "y": 24,
+    "w": 287,
     "ar": 1.8676
-   },
-   "fmt": "A4"
+   }
   },
   {
    "id": "ph:mz8wand27",
@@ -58095,8 +58092,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23456,
-   "y": 9007,
+   "x": 23020,
+   "y": 8892.000000000002,
    "w": 420
   },
   {
@@ -58114,8 +58111,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23456,
-   "y": 8690,
+   "x": 23020,
+   "y": 8575.000000000002,
    "w": 420
   },
   {
@@ -58415,8 +58412,8 @@
    "ar": 1.4175,
    "hp": true,
    "moved": true,
-   "x": 23456,
-   "y": 8374,
+   "x": 23020,
+   "y": 8259,
    "w": 420,
    "crop": {
     "x": 0,
