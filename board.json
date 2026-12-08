@@ -55911,24 +55911,17 @@
    "section": "Hängeplan"
   },
   {
-   "id": "hp:1a245c2d4e4:4_Entwurf/Ansichten/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v36.pdf",
+   "id": "hp:1a253e73927:4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_Sondermass-841x842_v14.pdf",
    "kind": "pdf",
-   "title": "TIB Ansichten M1-200 Baeume-transparent RotSchwarz v36",
+   "title": "TIB 14 Ansichten RotSchwarz M1-200 Sondermass-841x842 v14",
    "ext": "pdf",
-   "size": 4223665,
-   "date": "05.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Ansichten/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v36.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Ansichten/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_v36.pdf&raw=1",
-   "thumb": "thumbs/37bca1f48bf79bb8.webp",
-   "ar": 1.4157,
-   "dxf": [
-    {
-     "label": "DXF für Archicad",
-     "name": "TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_Archicad_v36.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Ansichten/TIB_Ansichten_M1-200_Baeume-transparent_RotSchwarz_Archicad_v36.dxf&dl=1"
-    }
-   ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ecba86d645f4b6fb38a/",
+   "size": 8026277,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_Sondermass-841x842_v14.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_Sondermass-841x842_v14.pdf&raw=1",
+   "thumb": "thumbs/722801e30beff8d3.webp",
+   "ar": 0.9991,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bd5128d5a3d749e28023/",
    "x": 20338,
    "y": 201,
    "w": 841,
@@ -56036,17 +56029,24 @@
    "section": "Hängeplan"
   },
   {
-   "id": "ph:mxd9crw6",
-   "kind": "ph",
-   "title": "Schnitte (wie davor halt auch)",
+   "id": "hp:1a253e73928:4_Entwurf/Layout/TIB_13_Schnitte_RotSchwarz_M1-200_Sondermass-841x842_v13.pdf",
+   "kind": "pdf",
+   "title": "TIB 13 Schnitte RotSchwarz M1-200 Sondermass-841x842 v13",
+   "ext": "pdf",
+   "size": 4720476,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_13_Schnitte_RotSchwarz_M1-200_Sondermass-841x842_v13.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_13_Schnitte_RotSchwarz_M1-200_Sondermass-841x842_v13.pdf&raw=1",
+   "thumb": "thumbs/a03e93fdf24239f4.webp",
+   "ar": 0.9991,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/659c352446194928be4d/",
    "x": 20338,
-   "y": 815,
+   "y": 1063,
    "w": 841,
-   "ar": 0.7688,
-   "moved": true,
+   "req": "p3",
    "hp": true,
-   "section": "Hängeplan",
-   "req": "p3"
+   "moved": true,
+   "section": "Hängeplan"
   },
   {
    "id": "kopie-mxdzeozb0/ph:mx20lytx",
