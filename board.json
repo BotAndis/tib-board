@@ -23,6 +23,15 @@
    "y": 3602,
    "w": 4796,
    "h": 1828
+  },
+  {
+   "id": "wall:Layout · alle Pläne · 2026-12-08",
+   "title": "Layout · alle Pläne · 2026-12-08",
+   "x": 17466,
+   "y": 7500,
+   "w": 6786,
+   "h": 4781,
+   "gap": 20
   }
  ],
  "labels": [
@@ -156,61 +165,67 @@
    "id": "label:Möblierung + Nutzung",
    "text": "Möblierung + Nutzung",
    "x": 0,
-   "y": 35900
+   "y": 37210
   },
   {
    "id": "label:Entwurf · Perspektiven",
    "text": "Entwurf · Perspektiven",
    "x": 9200,
-   "y": 35900
+   "y": 37210
   },
   {
    "id": "label:Möbelbestand",
    "text": "Möbelbestand",
    "x": 0,
-   "y": 40350
+   "y": 41660
+  },
+  {
+   "id": "label:Entwurf · Piktogramme",
+   "text": "Entwurf · Piktogramme",
+   "x": 9200,
+   "y": 41660
   },
   {
    "id": "label:Raumprogramm",
    "text": "Raumprogramm",
    "x": 0,
-   "y": 42180
+   "y": 43490
   },
   {
    "id": "label:Fotos",
    "text": "Fotos",
    "x": 0,
-   "y": 43110
+   "y": 44420
   },
   {
    "id": "label:3D-Modelle",
    "text": "3D-Modelle",
    "x": 0,
-   "y": 44340
+   "y": 45650
   },
   {
    "id": "label:Vorlagen · Archicad",
    "text": "Vorlagen · Archicad",
    "x": 0,
-   "y": 45270
+   "y": 46580
   },
   {
    "id": "label:3D-Druck · Bestand",
    "text": "3D-Druck · Bestand",
    "x": 0,
-   "y": 46200
+   "y": 47510
   },
   {
    "id": "label:Entwurf · Volumenstudien",
    "text": "Archiv · Vorübung 2 · Volumenstudie",
    "x": 9200,
-   "y": 46200
+   "y": 47510
   },
   {
    "id": "label:Neu / unsortiert",
    "text": "Neu / unsortiert",
    "x": 0,
-   "y": 47130
+   "y": 48440
   },
   {
    "id": "label:Zeitplan",
@@ -2485,21 +2500,21 @@
    "w": 532
   },
   {
-   "id": "4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-420x911_v3.pdf",
+   "id": "4_Entwurf/Layout/TIB_06_Axo-explodiert_A2-hoch_v4.pdf",
    "kind": "pdf",
-   "title": "TIB 06 Axo-explodiert Sondermass-420x911 v3",
+   "title": "TIB 06 Axo-explodiert A2-hoch v4",
    "ext": "pdf",
-   "size": 4741989,
+   "size": 4741990,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-420x911_v3.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-420x911_v3.pdf&raw=1",
-   "thumb": "thumbs/b3c04185a63ec717.webp",
-   "ar": 0.4618,
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/23c6dd2c89bd441c83f0/",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_A2-hoch_v4.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_A2-hoch_v4.pdf&raw=1",
+   "thumb": "thumbs/af91dd3e9a48ab9b.webp",
+   "ar": 0.7073,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a011929db0e34c9683e5/",
    "section": "Entwurf · Layout",
    "x": 11723.060000000001,
    "y": 250,
-   "w": 139
+   "w": 212
   },
   {
    "id": "4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz_M1-200_A0_v12.pdf",
@@ -2514,7 +2529,7 @@
    "ar": 1.4121,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9b62621e204b43b8b57c/",
    "section": "Entwurf · Layout",
-   "x": 11901.6,
+   "x": 11975.25,
    "y": 250,
    "w": 424
   },
@@ -2531,7 +2546,7 @@
    "ar": 2.9491,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8ed2f0d5519f45328c7e/",
    "section": "Entwurf · Layout",
-   "x": 12365.23,
+   "x": 12438.880000000001,
    "y": 250,
    "w": 885
   },
@@ -2548,7 +2563,7 @@
    "ar": 2.9491,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fa0ad59f95e04c5080f8/",
    "section": "Entwurf · Layout",
-   "x": 13289.960000000001,
+   "x": 13363.61,
    "y": 250,
    "w": 885
   },
@@ -2570,6 +2585,23 @@
    "w": 425
   },
   {
+   "id": "4_Entwurf/Layout/TIB_Fassadenschnitt+Oberlicht_594x1682_RotSchwarz_v8.pdf",
+   "kind": "pdf",
+   "title": "TIB Fassadenschnitt+Oberlicht 594x1682 RotSchwarz v8",
+   "ext": "pdf",
+   "size": 2600548,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Fassadenschnitt%2BOberlicht_594x1682_RotSchwarz_v8.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Fassadenschnitt%2BOberlicht_594x1682_RotSchwarz_v8.pdf&raw=1",
+   "thumb": "thumbs/5653e38bf1d7bedf.webp",
+   "ar": 0.3536,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6762ab20adb74c8da748/",
+   "section": "Entwurf · Layout",
+   "x": 9664.71,
+   "y": 660,
+   "w": 106
+  },
+  {
    "id": "4_Entwurf/Layout/Boehm-Andis_Ingui-Luca_Ba-thesis-zw-stand.pdf",
    "kind": "pdf",
    "title": "Boehm-Andis Ingui-Luca Ba-thesis-zw-stand",
@@ -2582,9 +2614,26 @@
    "ar": 1.7771,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/54e6148d7df04c4eb5a1/",
    "section": "Entwurf · Layout",
-   "x": 9664.71,
+   "x": 9810.79,
    "y": 660,
    "w": 2133
+  },
+  {
+   "id": "4_Entwurf/Layout/TIB_00_Projektbeschreibung_Platzhalter_v1.pdf",
+   "kind": "pdf",
+   "title": "TIB 00 Projektbeschreibung Platzhalter v1",
+   "ext": "pdf",
+   "size": 1023751,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_00_Projektbeschreibung_Platzhalter_v1.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_00_Projektbeschreibung_Platzhalter_v1.pdf&raw=1",
+   "thumb": "thumbs/1fc3491d16dc2636.webp",
+   "ar": 0.7073,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5eda8f34f51d47d7843d/",
+   "section": "Entwurf · Layout",
+   "x": 11983.31,
+   "y": 660,
+   "w": 212
   },
   {
    "id": "4_Entwurf/Layout/TIB_00_Titel_Die-TIB_103x420_v1.pdf",
@@ -2599,7 +2648,7 @@
    "ar": 0.2455,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e628a3db42f14e15a3f9/",
    "section": "Entwurf · Layout",
-   "x": 11837.23,
+   "x": 12235.5,
    "y": 660,
    "w": 74
   },
@@ -2616,7 +2665,7 @@
    "ar": 1.4139,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b493688326b14edf96db/",
    "section": "Entwurf · Layout",
-   "x": 11950.880000000001,
+   "x": 12349.15,
    "y": 660,
    "w": 424
   },
@@ -2633,7 +2682,7 @@
    "ar": 0.7073,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d1ec946324894e52a612/",
    "section": "Entwurf · Layout",
-   "x": 12415.05,
+   "x": 12813.32,
    "y": 660,
    "w": 212
   },
@@ -2650,7 +2699,7 @@
    "ar": 1.4139,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3061efa3896e4f0aa40a/",
    "section": "Entwurf · Layout",
-   "x": 12667.24,
+   "x": 13065.51,
    "y": 660,
    "w": 424
   },
@@ -2667,7 +2716,7 @@
    "ar": 1.4139,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a4c7a0568f7c4cb39e11/",
    "section": "Entwurf · Layout",
-   "x": 13131.41,
+   "x": 13529.68,
    "y": 660,
    "w": 424
   },
@@ -2684,8 +2733,8 @@
    "ar": 1.4986,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b6549de4b22f4f999522/",
    "section": "Entwurf · Layout",
-   "x": 13595.58,
-   "y": 660,
+   "x": 9200,
+   "y": 1970,
    "w": 450
   },
   {
@@ -2701,8 +2750,8 @@
    "ar": 0.85,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/39456bff44114bc79ca5/",
    "section": "Entwurf · Layout",
-   "x": 14085.16,
-   "y": 660,
+   "x": 9689.58,
+   "y": 1970,
    "w": 255
   },
   {
@@ -2868,7 +2917,7 @@
     }
    ],
    "section": "Entwurf · Layout",
-   "x": 9200,
+   "x": 9984.58,
    "y": 1970,
    "w": 300
   },
@@ -2882,6 +2931,32 @@
      "kind": "stack",
      "title": "Andere Formate",
      "items": [
+      {
+       "id": "4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz-Schnittlinien_M1-200_A0_v11.pdf",
+       "kind": "pdf",
+       "title": "TIB 12 Grundrisse-3OG-UG RotSchwarz-Schnittlinien M1-200 A0 v11",
+       "ext": "pdf",
+       "size": 5495059,
+       "date": "08.12.2026",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz-Schnittlinien_M1-200_A0_v11.pdf&dl=1",
+       "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz-Schnittlinien_M1-200_A0_v11.pdf&raw=1",
+       "thumb": "thumbs/b2ce3a33677fef75.webp",
+       "ar": 1.4121,
+       "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/45e1e97f3601494a8912/"
+      },
+      {
+       "id": "4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz-Schnittlinien_M1-200_A0_v11.pdf",
+       "kind": "pdf",
+       "title": "TIB 11 Grundrisse-EG-2OG RotSchwarz-Schnittlinien M1-200 A0 v11",
+       "ext": "pdf",
+       "size": 15505508,
+       "date": "08.12.2026",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz-Schnittlinien_M1-200_A0_v11.pdf&dl=1",
+       "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz-Schnittlinien_M1-200_A0_v11.pdf&raw=1",
+       "thumb": "thumbs/696384709f212079.webp",
+       "ar": 1.4121,
+       "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c41dbd2d8b1d40f89b09/"
+      },
       {
        "id": "4_Entwurf/Layout/TIB_15_Schnitt-Ost_M1-200_Sondermass-860x751_v9.pdf",
        "kind": "pdf",
@@ -3076,32 +3151,6 @@
        "thumb": "thumbs/6ce9ed6a0cc0782c.webp",
        "ar": 1.4139,
        "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cc8fb23886dd412caf5f/"
-      },
-      {
-       "id": "4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz-Schnittlinien_M1-200_A0_v10.pdf",
-       "kind": "pdf",
-       "title": "TIB 12 Grundrisse-3OG-UG RotSchwarz-Schnittlinien M1-200 A0 v10",
-       "ext": "pdf",
-       "size": 3325346,
-       "date": "26.11.2026",
-       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz-Schnittlinien_M1-200_A0_v10.pdf&dl=1",
-       "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz-Schnittlinien_M1-200_A0_v10.pdf&raw=1",
-       "thumb": "thumbs/31b63f8c56f3701b.webp",
-       "ar": 1.4121,
-       "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f8213364a0da4864b954/"
-      },
-      {
-       "id": "4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz-Schnittlinien_M1-200_A0_v10.pdf",
-       "kind": "pdf",
-       "title": "TIB 11 Grundrisse-EG-2OG RotSchwarz-Schnittlinien M1-200 A0 v10",
-       "ext": "pdf",
-       "size": 3771449,
-       "date": "26.11.2026",
-       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz-Schnittlinien_M1-200_A0_v10.pdf&dl=1",
-       "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz-Schnittlinien_M1-200_A0_v10.pdf&raw=1",
-       "thumb": "thumbs/db64a97f76625d00.webp",
-       "ar": 1.4121,
-       "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fb414e316e7848f0ab10/"
       }
      ]
     },
@@ -3460,7 +3509,7 @@
    ],
    "ar": 2,
    "section": "Entwurf · Layout",
-   "x": 9540.0,
+   "x": 10324.58,
    "y": 1970,
    "w": 600
   },
@@ -3469,6 +3518,32 @@
    "kind": "stack",
    "title": "Ältere Versionen",
    "items": [
+    {
+     "id": "4_Entwurf/Layout/Ältere Versionen/TIB_Fassadenschnitt+Oberlicht_594x1682_RotSchwarz_v7.pdf",
+     "kind": "pdf",
+     "title": "TIB Fassadenschnitt+Oberlicht 594x1682 RotSchwarz v7",
+     "ext": "pdf",
+     "size": 2600548,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/%C3%84ltere%20Versionen/TIB_Fassadenschnitt%2BOberlicht_594x1682_RotSchwarz_v7.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/%C3%84ltere%20Versionen/TIB_Fassadenschnitt%2BOberlicht_594x1682_RotSchwarz_v7.pdf&raw=1",
+     "thumb": "thumbs/d540d9a19c401a06.webp",
+     "ar": 0.3536,
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d1dead54d8d14241ac2c/"
+    },
+    {
+     "id": "4_Entwurf/Layout/Ältere Versionen/TIB_06_Axo-explodiert_Sondermass-420x911_v3.pdf",
+     "kind": "pdf",
+     "title": "TIB 06 Axo-explodiert Sondermass-420x911 v3",
+     "ext": "pdf",
+     "size": 4741989,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/%C3%84ltere%20Versionen/TIB_06_Axo-explodiert_Sondermass-420x911_v3.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/%C3%84ltere%20Versionen/TIB_06_Axo-explodiert_Sondermass-420x911_v3.pdf&raw=1",
+     "thumb": "thumbs/a85e20585277e321.webp",
+     "ar": 0.4618,
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/429e0419dcf741d69b50/"
+    },
     {
      "id": "4_Entwurf/Layout/Ältere Versionen/TIB_03_Nutzung_M1-200_A2_v13.pdf",
      "kind": "pdf",
@@ -5834,6 +5909,32 @@
      "thumb": "thumbs/84fb8de61a085369.webp",
      "ar": 1.4157,
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/deab08cbbe09477284ca/"
+    },
+    {
+     "id": "4_Entwurf/Layout/Ältere Versionen/TIB_12_Grundrisse-3OG-UG_RotSchwarz-Schnittlinien_M1-200_A0_v10.pdf",
+     "kind": "pdf",
+     "title": "TIB 12 Grundrisse-3OG-UG RotSchwarz-Schnittlinien M1-200 A0 v10",
+     "ext": "pdf",
+     "size": 3325346,
+     "date": "26.11.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/%C3%84ltere%20Versionen/TIB_12_Grundrisse-3OG-UG_RotSchwarz-Schnittlinien_M1-200_A0_v10.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/%C3%84ltere%20Versionen/TIB_12_Grundrisse-3OG-UG_RotSchwarz-Schnittlinien_M1-200_A0_v10.pdf&raw=1",
+     "thumb": "thumbs/36c04e0304824216.webp",
+     "ar": 1.4121,
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ac6bd44139914eab89cc/"
+    },
+    {
+     "id": "4_Entwurf/Layout/Ältere Versionen/TIB_11_Grundrisse-EG-2OG_RotSchwarz-Schnittlinien_M1-200_A0_v10.pdf",
+     "kind": "pdf",
+     "title": "TIB 11 Grundrisse-EG-2OG RotSchwarz-Schnittlinien M1-200 A0 v10",
+     "ext": "pdf",
+     "size": 3771449,
+     "date": "26.11.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/%C3%84ltere%20Versionen/TIB_11_Grundrisse-EG-2OG_RotSchwarz-Schnittlinien_M1-200_A0_v10.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/%C3%84ltere%20Versionen/TIB_11_Grundrisse-EG-2OG_RotSchwarz-Schnittlinien_M1-200_A0_v10.pdf&raw=1",
+     "thumb": "thumbs/782469d1eb7bade1.webp",
+     "ar": 1.4121,
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/02021aaa95464e918b74/"
     },
     {
      "id": "4_Entwurf/Layout/Ältere Versionen/TIB_12_Grundrisse-3OG-UG_RotSchwarz_M1-200_A0_v10.pdf",
@@ -9893,7 +9994,7 @@
     }
    ],
    "section": "Entwurf · Layout",
-   "x": 10180.0,
+   "x": 10964.58,
    "y": 1970,
    "w": 300
   },
@@ -10683,161 +10784,161 @@
    "w": 848
   },
   {
-   "id": "4_Entwurf/Grundrisse/TIB_Entwurf-EG_Grundriss_M1-300_A3_v117.pdf",
+   "id": "4_Entwurf/Grundrisse/TIB_Entwurf-EG_Grundriss_M1-300_A3_v119.pdf",
    "kind": "pdf",
-   "title": "TIB Entwurf-EG Grundriss M1-300 A3 v117",
+   "title": "TIB Entwurf-EG Grundriss M1-300 A3 v119",
    "ext": "pdf",
-   "size": 1838856,
+   "size": 1842636,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Grundriss_M1-300_A3_v117.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Grundriss_M1-300_A3_v117.pdf&raw=1",
-   "thumb": "thumbs/2e398c3335160df2.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Grundriss_M1-300_A3_v119.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Grundriss_M1-300_A3_v119.pdf&raw=1",
+   "thumb": "thumbs/1fb786bad4c78e3a.webp",
    "ar": 0.7073,
    "dxf": [
     {
      "label": "DXF für Archicad M 1:200",
-     "name": "TIB_Entwurf-EG_Archicad_M1-200_v117.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Archicad_M1-200_v117.dxf&dl=1"
+     "name": "TIB_Entwurf-EG_Archicad_M1-200_v119.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Archicad_M1-200_v119.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8af7ed81169b40418996/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/55cd406e426c4319944e/",
    "section": "Entwurf · Grundrisse",
    "x": 9200,
    "y": 11280,
    "w": 849
   },
   {
-   "id": "4_Entwurf/Grundrisse/TIB_Entwurf-EG_Nutzung_M1-300_A3_v117.pdf",
+   "id": "4_Entwurf/Grundrisse/TIB_Entwurf-EG_Nutzung_M1-300_A3_v119.pdf",
    "kind": "pdf",
-   "title": "TIB Entwurf-EG Nutzung M1-300 A3 v117",
+   "title": "TIB Entwurf-EG Nutzung M1-300 A3 v119",
    "ext": "pdf",
-   "size": 1854362,
+   "size": 1858324,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Nutzung_M1-300_A3_v117.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Nutzung_M1-300_A3_v117.pdf&raw=1",
-   "thumb": "thumbs/3dc1a26e4733b12b.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Nutzung_M1-300_A3_v119.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Nutzung_M1-300_A3_v119.pdf&raw=1",
+   "thumb": "thumbs/c03535b6ffcffd5b.webp",
    "ar": 0.7073,
    "dxf": [
     {
      "label": "DXF für Archicad M 1:200",
-     "name": "TIB_Entwurf-EG_Archicad_M1-200_v117.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Archicad_M1-200_v117.dxf&dl=1"
+     "name": "TIB_Entwurf-EG_Archicad_M1-200_v119.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Archicad_M1-200_v119.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dfffd4bc6e9b4ffd8776/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5764a5d752fd4812a0a5/",
    "section": "Entwurf · Grundrisse",
    "x": 10088.76,
    "y": 11280,
    "w": 849
   },
   {
-   "id": "4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotGelb_M1-300_A3_v117.pdf",
+   "id": "4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotGelb_M1-300_A3_v119.pdf",
    "kind": "pdf",
-   "title": "TIB Entwurf-EG RotGelb M1-300 A3 v117",
+   "title": "TIB Entwurf-EG RotGelb M1-300 A3 v119",
    "ext": "pdf",
-   "size": 1939388,
+   "size": 1943238,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotGelb_M1-300_A3_v117.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotGelb_M1-300_A3_v117.pdf&raw=1",
-   "thumb": "thumbs/b993845de0f9fb7c.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotGelb_M1-300_A3_v119.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotGelb_M1-300_A3_v119.pdf&raw=1",
+   "thumb": "thumbs/47348e4419d7b524.webp",
    "ar": 0.7073,
    "dxf": [
     {
      "label": "DXF für Archicad M 1:200",
-     "name": "TIB_Entwurf-EG_Archicad_M1-200_v117.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Archicad_M1-200_v117.dxf&dl=1"
+     "name": "TIB_Entwurf-EG_Archicad_M1-200_v119.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Archicad_M1-200_v119.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/410e677330f9439ab842/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/67a3339e20dd4675b173/",
    "section": "Entwurf · Grundrisse",
    "x": 10977.52,
    "y": 11280,
    "w": 849
   },
   {
-   "id": "4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotGelb-Nutzung_M1-300_A3_v117.pdf",
+   "id": "4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotGelb-Nutzung_M1-300_A3_v119.pdf",
    "kind": "pdf",
-   "title": "TIB Entwurf-EG RotGelb-Nutzung M1-300 A3 v117",
+   "title": "TIB Entwurf-EG RotGelb-Nutzung M1-300 A3 v119",
    "ext": "pdf",
-   "size": 1954955,
+   "size": 1958918,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotGelb-Nutzung_M1-300_A3_v117.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotGelb-Nutzung_M1-300_A3_v117.pdf&raw=1",
-   "thumb": "thumbs/32b3c59b47a3f2f3.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotGelb-Nutzung_M1-300_A3_v119.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotGelb-Nutzung_M1-300_A3_v119.pdf&raw=1",
+   "thumb": "thumbs/1e9c2933cc50fae2.webp",
    "ar": 0.7073,
    "dxf": [
     {
      "label": "DXF für Archicad M 1:200",
-     "name": "TIB_Entwurf-EG_Archicad_M1-200_v117.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Archicad_M1-200_v117.dxf&dl=1"
+     "name": "TIB_Entwurf-EG_Archicad_M1-200_v119.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Archicad_M1-200_v119.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f116433b1c344d0a9a28/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fdefb69852624bbe95e0/",
    "section": "Entwurf · Grundrisse",
    "x": 11866.279999999999,
    "y": 11280,
    "w": 849
   },
   {
-   "id": "4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v117.pdf",
+   "id": "4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v119.pdf",
    "kind": "pdf",
-   "title": "TIB Entwurf-EG RotSchwarz M1-300 A3 v117",
+   "title": "TIB Entwurf-EG RotSchwarz M1-300 A3 v119",
    "ext": "pdf",
-   "size": 1840041,
+   "size": 1843968,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v117.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v117.pdf&raw=1",
-   "thumb": "thumbs/25e409ec3f517255.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v119.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v119.pdf&raw=1",
+   "thumb": "thumbs/4c16c9bf091d600b.webp",
    "ar": 0.7073,
    "dxf": [
     {
      "label": "DXF für Archicad M 1:200",
-     "name": "TIB_Entwurf-EG_Archicad_M1-200_v117.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Archicad_M1-200_v117.dxf&dl=1"
+     "name": "TIB_Entwurf-EG_Archicad_M1-200_v119.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-EG_Archicad_M1-200_v119.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fb0a3ff5b77c41e486bf/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/50981f562d674c0b9bc0/",
    "section": "Entwurf · Grundrisse",
    "x": 12755.04,
    "y": 11280,
    "w": 849
   },
   {
-   "id": "4_Entwurf/Grundrisse/TIB_EG_Staffage_M1-200_v32.pdf",
+   "id": "4_Entwurf/Grundrisse/TIB_EG_Staffage_M1-200_v33.pdf",
    "kind": "pdf",
-   "title": "TIB EG Staffage M1-200 v32",
+   "title": "TIB EG Staffage M1-200 v33",
    "ext": "pdf",
-   "size": 5919755,
+   "size": 5922553,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Staffage_M1-200_v32.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Staffage_M1-200_v32.pdf&raw=1",
-   "thumb": "thumbs/dfc8bc20d610a566.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Staffage_M1-200_v33.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Staffage_M1-200_v33.pdf&raw=1",
+   "thumb": "thumbs/af5cbe5a270e9bdb.webp",
    "ar": 0.7782,
    "dxf": [
     {
      "label": "DXF für Archicad M 1:200",
-     "name": "TIB_EG_Staffage_Archicad_M1-200_v32.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Staffage_Archicad_M1-200_v32.dxf&dl=1"
+     "name": "TIB_EG_Staffage_Archicad_M1-200_v33.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Staffage_Archicad_M1-200_v33.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/774b4aec8c9042e9b602/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7bdc121923634e138440/",
    "section": "Entwurf · Grundrisse",
    "x": 13643.8,
    "y": 11280,
    "w": 934
   },
   {
-   "id": "4_Entwurf/Grundrisse/TIB_EG_Staffage-RotSchwarz_M1-200_v23.pdf",
+   "id": "4_Entwurf/Grundrisse/TIB_EG_Staffage-RotSchwarz_M1-200_v24.pdf",
    "kind": "pdf",
-   "title": "TIB EG Staffage-RotSchwarz M1-200 v23",
+   "title": "TIB EG Staffage-RotSchwarz M1-200 v24",
    "ext": "pdf",
-   "size": 5647600,
+   "size": 5652250,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Staffage-RotSchwarz_M1-200_v23.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Staffage-RotSchwarz_M1-200_v23.pdf&raw=1",
-   "thumb": "thumbs/b9d47ecfc7d1c4bf.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Staffage-RotSchwarz_M1-200_v24.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Staffage-RotSchwarz_M1-200_v24.pdf&raw=1",
+   "thumb": "thumbs/eb38b4a8a75180ca.webp",
    "ar": 0.7064,
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b91f3c58bf5f4b77b710/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f19963de745749e08671/",
    "section": "Entwurf · Grundrisse",
    "x": 14617.64,
    "y": 11280,
@@ -11327,14 +11428,14 @@
    "w": 848
   },
   {
-   "id": "4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_M1-200_v6.dxf",
+   "id": "4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_M1-200_v7.dxf",
    "kind": "file",
-   "title": "TIB EG Bodenbelaege M1-200 v6",
+   "title": "TIB EG Bodenbelaege M1-200 v7",
    "ext": "dxf",
-   "size": 26627710,
+   "size": 26627709,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_M1-200_v6.dxf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_M1-200_v6.dxf&raw=1",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_M1-200_v7.dxf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_M1-200_v7.dxf&raw=1",
    "section": "Entwurf · Grundrisse",
    "x": 9200,
    "y": 16520,
@@ -11437,17 +11538,17 @@
    "w": 424
   },
   {
-   "id": "4_Entwurf/Grundrisse/TIB_Entwurf_A3-Set_Grundrisse-Staffage-RotSchwarz_Schnitt_Ansichten_Axo_A3_v13.pdf",
+   "id": "4_Entwurf/Grundrisse/TIB_Entwurf_A3-Set_Grundrisse-Staffage-RotSchwarz_Schnitt_Ansichten_Axo_A3_v14.pdf",
    "kind": "pdf",
-   "title": "TIB Entwurf A3-Set Grundrisse-Staffage-RotSchwarz Schnitt Ansichten Axo A3 v13",
+   "title": "TIB Entwurf A3-Set Grundrisse-Staffage-RotSchwarz Schnitt Ansichten Axo A3 v14",
    "ext": "pdf",
-   "size": 32928708,
-   "date": "07.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf_A3-Set_Grundrisse-Staffage-RotSchwarz_Schnitt_Ansichten_Axo_A3_v13.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf_A3-Set_Grundrisse-Staffage-RotSchwarz_Schnitt_Ansichten_Axo_A3_v13.pdf&raw=1",
-   "thumb": "thumbs/736bdcded1c30d9b.webp",
+   "size": 42795127,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf_A3-Set_Grundrisse-Staffage-RotSchwarz_Schnitt_Ansichten_Axo_A3_v14.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf_A3-Set_Grundrisse-Staffage-RotSchwarz_Schnitt_Ansichten_Axo_A3_v14.pdf&raw=1",
+   "thumb": "thumbs/d011fc030bc2d132.webp",
    "ar": 0.7073,
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/cf066959bfe64a07a285/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ab913acf354e4c6c9a26/",
    "section": "Entwurf · Grundrisse",
    "x": 12113.82,
    "y": 16520,
@@ -11495,41 +11596,41 @@
    "w": 849
   },
   {
-   "id": "4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v6.pdf",
+   "id": "4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v7.pdf",
    "kind": "pdf",
-   "title": "TIB EG Bodenbelaege mit Schraffur M1-200 v6",
+   "title": "TIB EG Bodenbelaege mit Schraffur M1-200 v7",
    "ext": "pdf",
-   "size": 5647602,
+   "size": 5652252,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v6.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v6.pdf&raw=1",
-   "thumb": "thumbs/d86ef43c29787622.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v7.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v7.pdf&raw=1",
+   "thumb": "thumbs/e12c5191803eaf6e.webp",
    "ar": 0.7064,
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b1524ddb573541749918/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c9a108dc1f16400fb2ec/",
    "section": "Entwurf · Grundrisse",
    "x": 12257.8,
    "y": 17830,
    "w": 848
   },
   {
-   "id": "4_Entwurf/Grundrisse/TIB_Entwurf-Flaechenbilanz_A3_v118.pdf",
+   "id": "4_Entwurf/Grundrisse/TIB_Entwurf-Flaechenbilanz_A3_v119.pdf",
    "kind": "pdf",
-   "title": "TIB Entwurf-Flaechenbilanz A3 v118",
+   "title": "TIB Entwurf-Flaechenbilanz A3 v119",
    "ext": "pdf",
-   "size": 1147501,
+   "size": 1147500,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-Flaechenbilanz_A3_v118.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-Flaechenbilanz_A3_v118.pdf&raw=1",
-   "thumb": "thumbs/f777123414563237.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-Flaechenbilanz_A3_v119.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-Flaechenbilanz_A3_v119.pdf&raw=1",
+   "thumb": "thumbs/48527bc6e967ea50.webp",
    "ar": 1.4139,
    "dxf": [
     {
      "label": "DXF für Archicad M 1:200",
-     "name": "TIB_Entwurf-Flaechenbilanz_Archicad_M1-200_v118.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-Flaechenbilanz_Archicad_M1-200_v118.dxf&dl=1"
+     "name": "TIB_Entwurf-Flaechenbilanz_Archicad_M1-200_v119.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-Flaechenbilanz_Archicad_M1-200_v119.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/148aeee504fb42c0bd2e/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/94ed6baafc054414b48e/",
    "section": "Entwurf · Grundrisse",
    "x": 9200,
    "y": 19140,
@@ -11540,6 +11641,26 @@
    "kind": "stack",
    "title": "Ältere Versionen",
    "items": [
+    {
+     "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_EG_Staffage_M1-200_v32.pdf",
+     "kind": "pdf",
+     "title": "TIB EG Staffage M1-200 v32",
+     "ext": "pdf",
+     "size": 5919755,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_EG_Staffage_M1-200_v32.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_EG_Staffage_M1-200_v32.pdf&raw=1",
+     "thumb": "thumbs/d514365169477771.webp",
+     "ar": 0.7782,
+     "dxf": [
+      {
+       "label": "DXF für Archicad M 1:200",
+       "name": "TIB_EG_Staffage_Archicad_M1-200_v32.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_EG_Staffage_Archicad_M1-200_v32.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/03fd64c6d4e1438e906e/"
+    },
     {
      "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_2OG_Staffage_M1-200_v28.pdf",
      "kind": "pdf",
@@ -11599,6 +11720,26 @@
       }
      ],
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e2a8729b8b4440e788b5/"
+    },
+    {
+     "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_Entwurf-Flaechenbilanz_A3_v118.pdf",
+     "kind": "pdf",
+     "title": "TIB Entwurf-Flaechenbilanz A3 v118",
+     "ext": "pdf",
+     "size": 1147501,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-Flaechenbilanz_A3_v118.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-Flaechenbilanz_A3_v118.pdf&raw=1",
+     "thumb": "thumbs/4a1bfacc2fe955b7.webp",
+     "ar": 1.4139,
+     "dxf": [
+      {
+       "label": "DXF für Archicad M 1:200",
+       "name": "TIB_Entwurf-Flaechenbilanz_Archicad_M1-200_v118.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-Flaechenbilanz_Archicad_M1-200_v118.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/da438745ab99481880c7/"
     },
     {
      "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_2OG_Staffage_M1-200_v27.pdf",
@@ -11681,6 +11822,32 @@
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1fab1cf9113d4c8388e9/"
     },
     {
+     "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_EG_Staffage-RotSchwarz_M1-200_v23.pdf",
+     "kind": "pdf",
+     "title": "TIB EG Staffage-RotSchwarz M1-200 v23",
+     "ext": "pdf",
+     "size": 5647600,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_EG_Staffage-RotSchwarz_M1-200_v23.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_EG_Staffage-RotSchwarz_M1-200_v23.pdf&raw=1",
+     "thumb": "thumbs/5f538bb07b472724.webp",
+     "ar": 0.7064,
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/75f4e67993044977ac60/"
+    },
+    {
+     "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v6.pdf",
+     "kind": "pdf",
+     "title": "TIB EG Bodenbelaege mit Schraffur M1-200 v6",
+     "ext": "pdf",
+     "size": 5647602,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v6.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v6.pdf&raw=1",
+     "thumb": "thumbs/1050eca82d4efe31.webp",
+     "ar": 0.7064,
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a30020d341064ae08e07/"
+    },
+    {
      "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_Entwurf-Flaechenbilanz_A3_v117.pdf",
      "kind": "pdf",
      "title": "TIB Entwurf-Flaechenbilanz A3 v117",
@@ -11699,6 +11866,106 @@
       }
      ],
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/49ac3cf57a8d4a0cacf7/"
+    },
+    {
+     "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v117.pdf",
+     "kind": "pdf",
+     "title": "TIB Entwurf-EG RotSchwarz M1-300 A3 v117",
+     "ext": "pdf",
+     "size": 1840041,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v117.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_RotSchwarz_M1-300_A3_v117.pdf&raw=1",
+     "thumb": "thumbs/af2a3ff5619f7fea.webp",
+     "ar": 0.7073,
+     "dxf": [
+      {
+       "label": "DXF für Archicad M 1:200",
+       "name": "TIB_Entwurf-EG_Archicad_M1-200_v117.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_Archicad_M1-200_v117.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e858833227cd43baa5dc/"
+    },
+    {
+     "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_Entwurf-EG_RotGelb_M1-300_A3_v117.pdf",
+     "kind": "pdf",
+     "title": "TIB Entwurf-EG RotGelb M1-300 A3 v117",
+     "ext": "pdf",
+     "size": 1939388,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_RotGelb_M1-300_A3_v117.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_RotGelb_M1-300_A3_v117.pdf&raw=1",
+     "thumb": "thumbs/a446de08dde0066b.webp",
+     "ar": 0.7073,
+     "dxf": [
+      {
+       "label": "DXF für Archicad M 1:200",
+       "name": "TIB_Entwurf-EG_Archicad_M1-200_v117.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_Archicad_M1-200_v117.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/600bdae088fc4ca99e45/"
+    },
+    {
+     "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_Entwurf-EG_RotGelb-Nutzung_M1-300_A3_v117.pdf",
+     "kind": "pdf",
+     "title": "TIB Entwurf-EG RotGelb-Nutzung M1-300 A3 v117",
+     "ext": "pdf",
+     "size": 1954955,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_RotGelb-Nutzung_M1-300_A3_v117.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_RotGelb-Nutzung_M1-300_A3_v117.pdf&raw=1",
+     "thumb": "thumbs/1211c225e36b3129.webp",
+     "ar": 0.7073,
+     "dxf": [
+      {
+       "label": "DXF für Archicad M 1:200",
+       "name": "TIB_Entwurf-EG_Archicad_M1-200_v117.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_Archicad_M1-200_v117.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0bdb4171c64c4cfea57e/"
+    },
+    {
+     "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_Entwurf-EG_Nutzung_M1-300_A3_v117.pdf",
+     "kind": "pdf",
+     "title": "TIB Entwurf-EG Nutzung M1-300 A3 v117",
+     "ext": "pdf",
+     "size": 1854362,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_Nutzung_M1-300_A3_v117.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_Nutzung_M1-300_A3_v117.pdf&raw=1",
+     "thumb": "thumbs/56b9e638c72f1b99.webp",
+     "ar": 0.7073,
+     "dxf": [
+      {
+       "label": "DXF für Archicad M 1:200",
+       "name": "TIB_Entwurf-EG_Archicad_M1-200_v117.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_Archicad_M1-200_v117.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/be35d8f53e0e431aa1fd/"
+    },
+    {
+     "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_Entwurf-EG_Grundriss_M1-300_A3_v117.pdf",
+     "kind": "pdf",
+     "title": "TIB Entwurf-EG Grundriss M1-300 A3 v117",
+     "ext": "pdf",
+     "size": 1838856,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_Grundriss_M1-300_A3_v117.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_Grundriss_M1-300_A3_v117.pdf&raw=1",
+     "thumb": "thumbs/1505feb0106f28eb.webp",
+     "ar": 0.7073,
+     "dxf": [
+      {
+       "label": "DXF für Archicad M 1:200",
+       "name": "TIB_Entwurf-EG_Archicad_M1-200_v117.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf-EG_Archicad_M1-200_v117.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ac064aaa7ffc4d8599d0/"
     },
     {
      "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_Entwurf-2OG_RotSchwarz_M1-300_A3_v117.pdf",
@@ -12597,6 +12864,19 @@
       }
      ],
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3a2f7b6255e742b3b70e/"
+    },
+    {
+     "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_Entwurf_A3-Set_Grundrisse-Staffage-RotSchwarz_Schnitt_Ansichten_Axo_A3_v13.pdf",
+     "kind": "pdf",
+     "title": "TIB Entwurf A3-Set Grundrisse-Staffage-RotSchwarz Schnitt Ansichten Axo A3 v13",
+     "ext": "pdf",
+     "size": 32928708,
+     "date": "07.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf_A3-Set_Grundrisse-Staffage-RotSchwarz_Schnitt_Ansichten_Axo_A3_v13.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/%C3%84ltere%20Versionen/TIB_Entwurf_A3-Set_Grundrisse-Staffage-RotSchwarz_Schnitt_Ansichten_Axo_A3_v13.pdf&raw=1",
+     "thumb": "thumbs/4f792f68d053a7bc.webp",
+     "ar": 0.7073,
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/da212df046014d26bfb5/"
     },
     {
      "id": "4_Entwurf/Grundrisse/Ältere Versionen/TIB_2UG_Staffage-RotSchwarz_M1-200_v7.pdf",
@@ -37436,48 +37716,48 @@
    "w": 1699
   },
   {
-   "id": "4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_v93s.pdf",
+   "id": "4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_v94s.pdf",
    "kind": "pdf",
-   "title": "TIB Schnitt-Ost Zweitafel M1-200 RotGelbSchwarz v93s",
+   "title": "TIB Schnitt-Ost Zweitafel M1-200 RotGelbSchwarz v94s",
    "ext": "pdf",
-   "size": 1911095,
+   "size": 1907538,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_v93s.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_v93s.pdf&raw=1",
-   "thumb": "thumbs/1779f77c6bc29b0a.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_v94s.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_v94s.pdf&raw=1",
+   "thumb": "thumbs/03158c5438a426af.webp",
    "ar": 1.4157,
    "dxf": [
     {
      "label": "DXF für Archicad",
-     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v93s.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v93s.dxf&dl=1"
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v94s.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v94s.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a2c65b95b2754ff0b5bc/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/95db1d74b29b4edab775/",
    "section": "Entwurf · Schnitte",
    "x": 9200,
    "y": 22280,
    "w": 1699
   },
   {
-   "id": "4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v93s.pdf",
+   "id": "4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v94s.pdf",
    "kind": "pdf",
-   "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v93s",
+   "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v94s",
    "ext": "pdf",
-   "size": 1872364,
+   "size": 1869024,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v93s.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v93s.pdf&raw=1",
-   "thumb": "thumbs/3c007e355857f9c7.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v94s.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v94s.pdf&raw=1",
+   "thumb": "thumbs/078fca0dd818c57f.webp",
    "ar": 1.4157,
    "dxf": [
     {
      "label": "DXF für Archicad",
-     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf&dl=1"
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v94s.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v94s.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8720db3793f547048ae5/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/026a177148394f8eb8d5/",
    "section": "Entwurf · Schnitte",
    "x": 10938.84,
    "y": 22280,
@@ -37616,6 +37896,91 @@
    "kind": "stack",
    "title": "Ältere Versionen",
    "items": [
+    {
+     "id": "4_Entwurf/Schnitte/Ältere Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v93s.pdf",
+     "kind": "pdf",
+     "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v93s",
+     "ext": "pdf",
+     "size": 1872364,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v93s.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v93s.pdf&raw=1",
+     "thumb": "thumbs/4aa046fe9155d12e.webp",
+     "ar": 1.4157,
+     "dxf": [
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v86s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v86s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v87s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v87s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v88s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v88s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v89s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v89s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v90s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v90s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d9a333ed5b4c4cfa8515/"
+    },
+    {
+     "id": "4_Entwurf/Schnitte/Ältere Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_v93s.pdf",
+     "kind": "pdf",
+     "title": "TIB Schnitt-Ost Zweitafel M1-200 RotGelbSchwarz v93s",
+     "ext": "pdf",
+     "size": 1911095,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_v93s.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_v93s.pdf&raw=1",
+     "thumb": "thumbs/a6ce0ce261c6e0d8.webp",
+     "ar": 1.4157,
+     "dxf": [
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v89s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v89s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v90s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v90s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v91s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v91s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v93s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v93s.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5826fafbdfe24bb7a8d9/"
+    },
     {
      "id": "4_Entwurf/Schnitte/Ältere Versionen/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v92s.pdf",
      "kind": "pdf",
@@ -38253,6 +38618,11 @@
        "label": "DXF für Archicad",
        "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf",
        "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf&dl=1"
       }
      ],
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/04e6d19775734e81b39e/"
@@ -38283,6 +38653,11 @@
        "label": "DXF für Archicad",
        "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v91s.dxf",
        "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v91s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v93s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v93s.dxf&dl=1"
       }
      ],
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ebd335ad063847a5a2f3/"
@@ -38423,6 +38798,11 @@
        "label": "DXF für Archicad",
        "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v91s.dxf",
        "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v91s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v93s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v93s.dxf&dl=1"
       }
      ],
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c7b11b2284f54e439eae/"
@@ -38568,6 +38948,11 @@
        "label": "DXF für Archicad",
        "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf",
        "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf&dl=1"
       }
      ],
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/12447ff473ba4254b086/"
@@ -38713,6 +39098,11 @@
        "label": "DXF für Archicad",
        "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf",
        "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf&dl=1"
       }
      ],
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2c8c6013da49454da394/"
@@ -38813,6 +39203,11 @@
        "label": "DXF für Archicad",
        "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v91s.dxf",
        "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v91s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v93s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotGelbSchwarz_Archicad_v93s.dxf&dl=1"
       }
      ],
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/78cc5bce731b441b9940/"
@@ -38958,6 +39353,11 @@
        "label": "DXF für Archicad",
        "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf",
        "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf&dl=1"
       }
      ],
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a977fa0b8dcd433bb176/"
@@ -39103,6 +39503,11 @@
        "label": "DXF für Archicad",
        "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf",
        "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf&dl=1"
       }
      ],
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/194febd77a0043f4a5c6/"
@@ -39148,6 +39553,11 @@
        "label": "DXF für Archicad",
        "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf",
        "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v91s.dxf&dl=1"
+      },
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/%C3%84ltere%20Versionen/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v93s.dxf&dl=1"
       }
      ],
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0b7e798da5724793be00/"
@@ -45621,166 +46031,184 @@
    "w": 300
   },
   {
-   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v26.pdf",
+   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_Archicad_v1.dxf",
+   "kind": "file",
+   "title": "TIB Fassadenschnitt Schnittaxo M1-50 RotSchwarz Archicad v1",
+   "ext": "dxf",
+   "size": 1137776,
+   "date": "05.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_Archicad_v1.dxf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_Archicad_v1.dxf&raw=1",
+   "section": "Entwurf · Details",
+   "x": 9200,
+   "y": 33010,
+   "w": 300
+  },
+  {
+   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_Archicad_v1.dxf",
+   "kind": "file",
+   "title": "TIB Fassadenschnitt Schnittaxo M1-50 Archicad v1",
+   "ext": "dxf",
+   "size": 1139610,
+   "date": "05.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_Archicad_v1.dxf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_Archicad_v1.dxf&raw=1",
+   "section": "Entwurf · Details",
+   "x": 9540.0,
+   "y": 33010,
+   "w": 300
+  },
+  {
+   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.dxf",
+   "kind": "file",
+   "title": "TIB Fassadenschnitt Schnittaxo M1-50 v1",
+   "ext": "dxf",
+   "size": 1153881,
+   "date": "05.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.dxf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.dxf&raw=1",
+   "section": "Entwurf · Details",
+   "x": 9880.0,
+   "y": 33010,
+   "w": 300
+  },
+  {
+   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v27.pdf",
    "kind": "pdf",
-   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v26",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v27",
    "ext": "pdf",
    "size": 1992082,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v26.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v26.pdf&raw=1",
-   "thumb": "thumbs/eae57c0760fcde93.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v27.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v27.pdf&raw=1",
+   "thumb": "thumbs/3572c42bf95486cd.webp",
    "ar": 0.7064,
    "dxf": [
     {
      "label": "DXF für Archicad",
-     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_Archicad_v26.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_Archicad_v26.dxf&dl=1"
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_Archicad_v27.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_Archicad_v27.dxf&dl=1"
     },
     {
      "label": "DXF",
-     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v26.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_v26.dxf&dl=1"
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v27.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_v27.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ad15a5074c6e459e895c/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/73e9a6a9f9ff4075896b/",
    "section": "Entwurf · Details",
-   "x": 9200,
+   "x": 10220.0,
    "y": 33010,
    "w": 848
   },
   {
-   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v26_Schatten.pdf",
+   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v27_Schatten.pdf",
    "kind": "pdf",
-   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v26 Schatten",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v27 Schatten",
    "ext": "pdf",
    "size": 2005580,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v26_Schatten.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v26_Schatten.pdf&raw=1",
-   "thumb": "thumbs/ced47065b5b910df.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v27_Schatten.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v27_Schatten.pdf&raw=1",
+   "thumb": "thumbs/9190d12069f28a6a.webp",
    "ar": 0.7064,
    "dxf": [
     {
      "label": "DXF für Archicad",
-     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v26_Schatten_Archicad.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v26_Schatten_Archicad.dxf&dl=1"
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v27_Schatten_Archicad.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v27_Schatten_Archicad.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bef0b13b818a41bb8419/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a1b25c9f9e634910b429/",
    "section": "Entwurf · Details",
-   "x": 10087.68,
+   "x": 11107.68,
    "y": 33010,
    "w": 848
   },
   {
-   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v1.pdf",
+   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v2.pdf",
    "kind": "pdf",
-   "title": "TIB Fassadenschnitt Schnittaxo M1-50 RotSchwarz v1",
+   "title": "TIB Fassadenschnitt Schnittaxo M1-50 RotSchwarz v2",
    "ext": "pdf",
-   "size": 180203,
-   "date": "05.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v1.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v1.pdf&raw=1",
-   "thumb": "thumbs/3201e4cfff35a134.webp",
+   "size": 184531,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v2.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v2.pdf&raw=1",
+   "thumb": "thumbs/ecdf63a2309cfea3.webp",
    "ar": 0.7064,
-   "dxf": [
-    {
-     "label": "DXF für Archicad",
-     "name": "TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_Archicad_v1.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_Archicad_v1.dxf&dl=1"
-    },
-    {
-     "label": "DXF",
-     "name": "TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.dxf&dl=1"
-    }
-   ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b795a83f313d43438674/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9d0be26f3a284d51bade/",
    "section": "Entwurf · Details",
-   "x": 10975.36,
+   "x": 11995.36,
    "y": 33010,
    "w": 848
   },
   {
-   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v26.pdf",
+   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v27.pdf",
    "kind": "pdf",
-   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v26",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v27",
    "ext": "pdf",
    "size": 1988504,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v26.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v26.pdf&raw=1",
-   "thumb": "thumbs/ab169005f0c52193.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v27.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v27.pdf&raw=1",
+   "thumb": "thumbs/12fc3a292ab7608c.webp",
    "ar": 0.7064,
    "dxf": [
     {
      "label": "DXF für Archicad",
-     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_Archicad_v26.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_Archicad_v26.dxf&dl=1"
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_Archicad_v27.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_Archicad_v27.dxf&dl=1"
     },
     {
      "label": "DXF",
-     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v26.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_v26.dxf&dl=1"
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v27.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_v27.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8941dc340da34584b72f/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3b36d78f5d47443192a8/",
    "section": "Entwurf · Details",
-   "x": 11863.04,
+   "x": 12883.04,
    "y": 33010,
    "w": 848
   },
   {
-   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v26_Schatten.pdf",
+   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v27_Schatten.pdf",
    "kind": "pdf",
-   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v26 Schatten",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v27 Schatten",
    "ext": "pdf",
    "size": 2002002,
    "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v26_Schatten.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v26_Schatten.pdf&raw=1",
-   "thumb": "thumbs/76ca87a1640cf698.webp",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v27_Schatten.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v27_Schatten.pdf&raw=1",
+   "thumb": "thumbs/5899ae8e51197486.webp",
    "ar": 0.7064,
    "dxf": [
     {
      "label": "DXF für Archicad",
-     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v26_Schatten_Archicad.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v26_Schatten_Archicad.dxf&dl=1"
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v27_Schatten_Archicad.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v27_Schatten_Archicad.dxf&dl=1"
     }
    ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ceb082f825de4121b198/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3cf1c32a493848dc9fe1/",
    "section": "Entwurf · Details",
-   "x": 12750.720000000001,
-   "y": 33010,
+   "x": 9200,
+   "y": 34320,
    "w": 848
   },
   {
-   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.pdf",
+   "id": "4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v2.pdf",
    "kind": "pdf",
-   "title": "TIB Fassadenschnitt Schnittaxo M1-50 v1",
+   "title": "TIB Fassadenschnitt Schnittaxo M1-50 v2",
    "ext": "pdf",
-   "size": 179556,
-   "date": "05.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.pdf&raw=1",
-   "thumb": "thumbs/0358f5453a425323.webp",
+   "size": 183854,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v2.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v2.pdf&raw=1",
+   "thumb": "thumbs/471642621ba56ad9.webp",
    "ar": 0.7064,
-   "dxf": [
-    {
-     "label": "DXF für Archicad",
-     "name": "TIB_Fassadenschnitt_Schnittaxo_M1-50_Archicad_v1.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_Archicad_v1.dxf&dl=1"
-    },
-    {
-     "label": "DXF",
-     "name": "TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.dxf",
-     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.dxf&dl=1"
-    }
-   ],
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/76bdb8b8e1e047a78293/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/989867304d174b94b3f2/",
    "section": "Entwurf · Details",
-   "x": 9200,
+   "x": 10087.68,
    "y": 34320,
    "w": 848
   },
@@ -45804,7 +46232,7 @@
    ],
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8afd44977cb64ba78641/",
    "section": "Entwurf · Details",
-   "x": 10087.68,
+   "x": 10975.36,
    "y": 34320,
    "w": 848
   },
@@ -45821,7 +46249,7 @@
    "ar": 0.7073,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3e0edcc3a38244af8cda/",
    "section": "Entwurf · Details",
-   "x": 10975.36,
+   "x": 11863.04,
    "y": 34320,
    "w": 849
   },
@@ -45838,7 +46266,7 @@
    "ar": 0.7073,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/02c6ee2217454c9fac94/",
    "section": "Entwurf · Details",
-   "x": 11864.119999999999,
+   "x": 12751.8,
    "y": 34320,
    "w": 849
   },
@@ -45855,8 +46283,8 @@
    "ar": 0.7073,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9630eeacb5eb4076a810/",
    "section": "Entwurf · Details",
-   "x": 12752.880000000001,
-   "y": 34320,
+   "x": 9200,
+   "y": 35630,
    "w": 849
   },
   {
@@ -45864,6 +46292,96 @@
    "kind": "stack",
    "title": "Ältere Versionen",
    "items": [
+    {
+     "id": "4_Entwurf/Details/Ältere Versionen/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v26_Schatten.pdf",
+     "kind": "pdf",
+     "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v26 Schatten",
+     "ext": "pdf",
+     "size": 2002002,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v26_Schatten.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v26_Schatten.pdf&raw=1",
+     "thumb": "thumbs/71e24ec6f3e5a7ca.webp",
+     "ar": 0.7064,
+     "dxf": [
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v26_Schatten_Archicad.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v26_Schatten_Archicad.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5899f584967545d3af09/"
+    },
+    {
+     "id": "4_Entwurf/Details/Ältere Versionen/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v26_Schatten.pdf",
+     "kind": "pdf",
+     "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v26 Schatten",
+     "ext": "pdf",
+     "size": 2005580,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v26_Schatten.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v26_Schatten.pdf&raw=1",
+     "thumb": "thumbs/2bb23004cb473534.webp",
+     "ar": 0.7064,
+     "dxf": [
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v26_Schatten_Archicad.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v26_Schatten_Archicad.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9c67f21f07a341738a47/"
+    },
+    {
+     "id": "4_Entwurf/Details/Ältere Versionen/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v26.pdf",
+     "kind": "pdf",
+     "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v26",
+     "ext": "pdf",
+     "size": 1992082,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v26.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v26.pdf&raw=1",
+     "thumb": "thumbs/d92566b1b6829fc7.webp",
+     "ar": 0.7064,
+     "dxf": [
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_Archicad_v26.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_Archicad_v26.dxf&dl=1"
+      },
+      {
+       "label": "DXF",
+       "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v26.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_v26.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/28b1b1f3c5c5498a90e1/"
+    },
+    {
+     "id": "4_Entwurf/Details/Ältere Versionen/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v26.pdf",
+     "kind": "pdf",
+     "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht SW v26",
+     "ext": "pdf",
+     "size": 1988504,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v26.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_v26.pdf&raw=1",
+     "thumb": "thumbs/5930d884995e2b80.webp",
+     "ar": 0.7064,
+     "dxf": [
+      {
+       "label": "DXF für Archicad",
+       "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_Archicad_v26.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_SW_Archicad_v26.dxf&dl=1"
+      },
+      {
+       "label": "DXF",
+       "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v26.dxf",
+       "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_v26.dxf&dl=1"
+      }
+     ],
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/17972ed656284431b8ba/"
+    },
     {
      "id": "4_Entwurf/Details/Ältere Versionen/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_SW_v25_Schatten.pdf",
      "kind": "pdf",
@@ -46393,6 +46911,32 @@
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bacd2ffd14ac4fc6a675/"
     },
     {
+     "id": "4_Entwurf/Details/Ältere Versionen/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v1.pdf",
+     "kind": "pdf",
+     "title": "TIB Fassadenschnitt Schnittaxo M1-50 RotSchwarz v1",
+     "ext": "pdf",
+     "size": 180203,
+     "date": "05.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v1.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v1.pdf&raw=1",
+     "thumb": "thumbs/926dc7c13c40a4c8.webp",
+     "ar": 0.7064,
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6f6388eccbed440fb070/"
+    },
+    {
+     "id": "4_Entwurf/Details/Ältere Versionen/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.pdf",
+     "kind": "pdf",
+     "title": "TIB Fassadenschnitt Schnittaxo M1-50 v1",
+     "ext": "pdf",
+     "size": 179556,
+     "date": "05.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.pdf&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/%C3%84ltere%20Versionen/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.pdf&raw=1",
+     "thumb": "thumbs/37819352566efe4e.webp",
+     "ar": 0.7064,
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/490d23fd8f7345379ea8/"
+    },
+    {
      "id": "4_Entwurf/Details/Ältere Versionen/TIB_Oberlicht_Tragwerk+Fusspunkt_M1-100_1-10_v3.pdf",
      "kind": "pdf",
      "title": "TIB Oberlicht Tragwerk+Fusspunkt M1-100 1-10 v3",
@@ -46414,8 +46958,8 @@
     }
    ],
    "section": "Entwurf · Details",
-   "x": 13641.64,
-   "y": 34320,
+   "x": 10088.76,
+   "y": 35630,
    "w": 300
   },
   {
@@ -46432,7 +46976,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e93fd1ebc7524efe9a7e/",
    "section": "Möblierung + Nutzung",
    "x": 0,
-   "y": 36150,
+   "y": 37460,
    "w": 424
   },
   {
@@ -46456,7 +47000,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/25f03c28f0cc4d5da6df/",
    "section": "Möblierung + Nutzung",
    "x": 464.16999999999996,
-   "y": 36150,
+   "y": 37460,
    "w": 424
   },
   {
@@ -46480,7 +47024,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4dd961c156054f7ba9f0/",
    "section": "Möblierung + Nutzung",
    "x": 928.3399999999999,
-   "y": 36150,
+   "y": 37460,
    "w": 424
   },
   {
@@ -46504,7 +47048,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/48ba8a90c0ff4b3abd81/",
    "section": "Möblierung + Nutzung",
    "x": 1392.5099999999998,
-   "y": 36150,
+   "y": 37460,
    "w": 424
   },
   {
@@ -46528,7 +47072,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/16b4b2ec8ebd4f6aa596/",
    "section": "Möblierung + Nutzung",
    "x": 1856.6799999999998,
-   "y": 36150,
+   "y": 37460,
    "w": 424
   },
   {
@@ -46552,8 +47096,40 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/32c5becf5bd145cc9cb2/",
    "section": "Möblierung + Nutzung",
    "x": 2320.85,
-   "y": 36150,
+   "y": 37460,
    "w": 424
+  },
+  {
+   "id": "4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-08.png",
+   "kind": "image",
+   "title": "TIB Perspektive Aussen Ecke-Neubau 2026-12-08",
+   "ext": "png",
+   "size": 69623937,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-08.png&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-08.png&raw=1",
+   "thumb": "thumbs/bc648a0654627173.webp",
+   "ar": 1.7778,
+   "section": "Entwurf · Perspektiven",
+   "x": 9200,
+   "y": 37460,
+   "w": 533
+  },
+  {
+   "id": "4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-08.png",
+   "kind": "image",
+   "title": "TIB Perspektive Innenhof 2026-12-08",
+   "ext": "png",
+   "size": 62898635,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-08.png&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-08.png&raw=1",
+   "thumb": "thumbs/2e8bca330ebfe3a9.webp",
+   "ar": 1.7778,
+   "section": "Entwurf · Perspektiven",
+   "x": 9773.34,
+   "y": 37460,
+   "w": 533
   },
   {
    "id": "4_Entwurf/Perspektiven/TIB_Perspektive_Innen_Atrium_2026-12-01.jpg",
@@ -46567,24 +47143,8 @@
    "thumb": "thumbs/d0fe2ddbd0d2a734.webp",
    "ar": 1.7778,
    "section": "Entwurf · Perspektiven",
-   "x": 9200,
-   "y": 36150,
-   "w": 2133
-  },
-  {
-   "id": "4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-01.jpg",
-   "kind": "image",
-   "title": "TIB Perspektive Innenhof 2026-12-01",
-   "ext": "jpg",
-   "size": 1182757,
-   "date": "05.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-01.jpg&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-01.jpg&raw=1",
-   "thumb": "thumbs/52f19c913287724b.webp",
-   "ar": 1.7778,
-   "section": "Entwurf · Perspektiven",
-   "x": 11373.36,
-   "y": 36150,
+   "x": 10346.68,
+   "y": 37460,
    "w": 2133
   },
   {
@@ -46600,7 +47160,7 @@
    "ar": 1.7778,
    "section": "Entwurf · Perspektiven",
    "x": 9200,
-   "y": 37460,
+   "y": 38770,
    "w": 2133
   },
   {
@@ -46616,7 +47176,7 @@
    "ar": 1.7778,
    "section": "Entwurf · Perspektiven",
    "x": 11373.36,
-   "y": 37460,
+   "y": 38770,
    "w": 2133
   },
   {
@@ -46632,24 +47192,43 @@
    "ar": 1.7778,
    "section": "Entwurf · Perspektiven",
    "x": 9200,
-   "y": 38770,
+   "y": 40080,
    "w": 2133
   },
   {
-   "id": "4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-01.jpg",
-   "kind": "image",
-   "title": "TIB Perspektive Aussen Ecke-Neubau 2026-12-01",
-   "ext": "jpg",
-   "size": 1409266,
-   "date": "05.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-01.jpg&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-01.jpg&raw=1",
-   "thumb": "thumbs/f0fa4c1ce2e2a3f6.webp",
-   "ar": 1.7778,
+   "id": "stack:Entwurf · Perspektiven:Ältere Versionen",
+   "kind": "stack",
+   "title": "Ältere Versionen",
+   "items": [
+    {
+     "id": "4_Entwurf/Perspektiven/Ältere Versionen/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-01.jpg",
+     "kind": "image",
+     "title": "TIB Perspektive Aussen Ecke-Neubau 2026-12-01",
+     "ext": "jpg",
+     "size": 1409266,
+     "date": "05.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/%C3%84ltere%20Versionen/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-01.jpg&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/%C3%84ltere%20Versionen/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-01.jpg&raw=1",
+     "thumb": "thumbs/477a861a97421210.webp",
+     "ar": 1.7778
+    },
+    {
+     "id": "4_Entwurf/Perspektiven/Ältere Versionen/TIB_Perspektive_Innenhof_2026-12-01.jpg",
+     "kind": "image",
+     "title": "TIB Perspektive Innenhof 2026-12-01",
+     "ext": "jpg",
+     "size": 1182757,
+     "date": "05.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/%C3%84ltere%20Versionen/TIB_Perspektive_Innenhof_2026-12-01.jpg&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/%C3%84ltere%20Versionen/TIB_Perspektive_Innenhof_2026-12-01.jpg&raw=1",
+     "thumb": "thumbs/a156859964ec20ae.webp",
+     "ar": 1.7778
+    }
+   ],
    "section": "Entwurf · Perspektiven",
    "x": 11373.36,
-   "y": 38770,
-   "w": 2133
+   "y": 40080,
+   "w": 300
   },
   {
    "id": "2_Bestand_eigene-Pläne/Möbelbestand/TIB_1102_Moebelbestand_Inventar_A3_v5.pdf",
@@ -46665,7 +47244,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7bbf91ee561742eb804a/",
    "section": "Möbelbestand",
    "x": 0,
-   "y": 40600,
+   "y": 41910,
    "w": 1697
   },
   {
@@ -46682,7 +47261,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3ebdcf14307b43f28a80/",
    "section": "Möbelbestand",
    "x": 1736.6799999999998,
-   "y": 40600,
+   "y": 41910,
    "w": 424
   },
   {
@@ -46699,7 +47278,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7b1f59736cf54e46bd44/",
    "section": "Möbelbestand",
    "x": 2200.85,
-   "y": 40600,
+   "y": 41910,
    "w": 424
   },
   {
@@ -46716,7 +47295,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8cf2c7c5f65246ed9ae0/",
    "section": "Möbelbestand",
    "x": 2665.02,
-   "y": 40600,
+   "y": 41910,
    "w": 424
   },
   {
@@ -46733,7 +47312,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f5aefd5f790a4de69da9/",
    "section": "Möbelbestand",
    "x": 3129.19,
-   "y": 40600,
+   "y": 41910,
    "w": 424
   },
   {
@@ -46750,7 +47329,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6f8ea0c273a84c31bd43/",
    "section": "Möbelbestand",
    "x": 3593.36,
-   "y": 40600,
+   "y": 41910,
    "w": 424
   },
   {
@@ -46821,7 +47400,7 @@
    ],
    "section": "Möbelbestand",
    "x": 4057.53,
-   "y": 40600,
+   "y": 41910,
    "w": 300
   },
   {
@@ -47079,7 +47658,134 @@
    ],
    "section": "Möbelbestand",
    "x": 4397.530000000001,
-   "y": 40600,
+   "y": 41910,
+   "w": 300
+  },
+  {
+   "id": "4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 2 Axo Vorhang-Streifen M1-500 Fassade",
+   "ext": "pdf",
+   "size": 4264946,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf&raw=1",
+   "thumb": "thumbs/d2c9043c017885ad.webp",
+   "ar": 1.8364,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/234a987540494e91bea6/",
+   "section": "Entwurf · Piktogramme",
+   "x": 9200,
+   "y": 41910,
+   "w": 551
+  },
+  {
+   "id": "4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 3 Axo Freiflaechen M1-500",
+   "ext": "pdf",
+   "size": 510793,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf&raw=1",
+   "thumb": "thumbs/cf99c276a11739a1.webp",
+   "ar": 1.8676,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/394d64526f2f48449b1f/",
+   "section": "Entwurf · Piktogramme",
+   "x": 9790.92,
+   "y": 41910,
+   "w": 560
+  },
+  {
+   "id": "4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 4 Axo Verkehrsflaechen M1-500",
+   "ext": "pdf",
+   "size": 511576,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf&raw=1",
+   "thumb": "thumbs/a53a30f8b1b618b5.webp",
+   "ar": 1.8676,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0e6388814a0f40749db1/",
+   "section": "Entwurf · Piktogramme",
+   "x": 10391.2,
+   "y": 41910,
+   "w": 560
+  },
+  {
+   "id": "4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 1 Streifen-zu-Paneelen M1-500",
+   "ext": "pdf",
+   "size": 7557262,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&raw=1",
+   "thumb": "thumbs/66ee76c34f21fe20.webp",
+   "ar": 3.9711,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/61e436a9a8c0471485bf/",
+   "section": "Entwurf · Piktogramme",
+   "x": 10991.48,
+   "y": 41910,
+   "w": 1191
+  },
+  {
+   "id": "stack:Entwurf · Piktogramme:PNG",
+   "kind": "stack",
+   "title": "PNG",
+   "items": [
+    {
+     "id": "4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.png",
+     "kind": "image",
+     "title": "Piktogramm 1 Streifen-zu-Paneelen M1-500",
+     "ext": "png",
+     "size": 4447730,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.png&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.png&raw=1",
+     "thumb": "thumbs/367da6072c6fb330.webp",
+     "ar": 3.9779
+    },
+    {
+     "id": "4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.png",
+     "kind": "image",
+     "title": "Piktogramm 2 Axo Vorhang-Streifen M1-500 Fassade",
+     "ext": "png",
+     "size": 948394,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.png&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.png&raw=1",
+     "thumb": "thumbs/6e932d436865fc9f.webp",
+     "ar": 1.8367
+    },
+    {
+     "id": "4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.png",
+     "kind": "image",
+     "title": "Piktogramm 3 Axo Freiflaechen M1-500",
+     "ext": "png",
+     "size": 687781,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.png&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.png&raw=1",
+     "thumb": "thumbs/26e00d058c9ba6aa.webp",
+     "ar": 1.8701
+    },
+    {
+     "id": "4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.png",
+     "kind": "image",
+     "title": "Piktogramm 4 Axo Verkehrsflaechen M1-500",
+     "ext": "png",
+     "size": 762900,
+     "date": "08.12.2026",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.png&dl=1",
+     "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.png&raw=1",
+     "thumb": "thumbs/b8f8130fd0e17fe4.webp",
+     "ar": 1.8701
+    }
+   ],
+   "section": "Entwurf · Piktogramme",
+   "x": 12222.81,
+   "y": 41910,
    "w": 300
   },
   {
@@ -47094,7 +47800,7 @@
    "url": "html/flaechen-editor.html",
    "section": "Raumprogramm",
    "x": 0,
-   "y": 42430,
+   "y": 43740,
    "w": 300
   },
   {
@@ -47118,7 +47824,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f5d42ff6dcae416d8483/",
    "section": "Raumprogramm",
    "x": 340.0,
-   "y": 42430,
+   "y": 43740,
    "w": 425
   },
   {
@@ -47142,7 +47848,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dba8c620fbaa43bf94bc/",
    "section": "Raumprogramm",
    "x": 804.71,
-   "y": 42430,
+   "y": 43740,
    "w": 425
   },
   {
@@ -47159,7 +47865,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/02c389917bad41ba8961/",
    "section": "Raumprogramm",
    "x": 1269.42,
-   "y": 42430,
+   "y": 43740,
    "w": 425
   },
   {
@@ -47176,7 +47882,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5f6a830fe5c2468a8461/",
    "section": "Raumprogramm",
    "x": 1734.13,
-   "y": 42430,
+   "y": 43740,
    "w": 425
   },
   {
@@ -47193,7 +47899,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dde1bf11beec432eb53c/",
    "section": "Raumprogramm",
    "x": 2198.84,
-   "y": 42430,
+   "y": 43740,
    "w": 425
   },
   {
@@ -47250,7 +47956,7 @@
    ],
    "section": "Raumprogramm",
    "x": 2663.55,
-   "y": 42430,
+   "y": 43740,
    "w": 300
   },
   {
@@ -47360,7 +48066,7 @@
    ],
    "section": "Raumprogramm",
    "x": 3003.55,
-   "y": 42430,
+   "y": 43740,
    "w": 300
   },
   {
@@ -47755,7 +48461,7 @@
    ],
    "section": "Fotos",
    "x": 0,
-   "y": 43360,
+   "y": 44670,
    "w": 600
   },
   {
@@ -49350,7 +50056,7 @@
    ],
    "section": "Fotos",
    "x": 640.0,
-   "y": 43360,
+   "y": 44670,
    "w": 600
   },
   {
@@ -49601,7 +50307,7 @@
    ],
    "section": "Fotos",
    "x": 1280.0,
-   "y": 43360,
+   "y": 44670,
    "w": 600
   },
   {
@@ -50008,7 +50714,7 @@
    ],
    "section": "Fotos",
    "x": 1920.0,
-   "y": 43360,
+   "y": 44670,
    "w": 600
   },
   {
@@ -50127,7 +50833,7 @@
    ],
    "section": "Fotos",
    "x": 2560.0,
-   "y": 43360,
+   "y": 44670,
    "w": 600
   },
   {
@@ -50186,7 +50892,7 @@
    ],
    "section": "Fotos",
    "x": 3200.0,
-   "y": 43360,
+   "y": 44670,
    "w": 600
   },
   {
@@ -50257,7 +50963,7 @@
    ],
    "section": "Fotos",
    "x": 3840.0,
-   "y": 43360,
+   "y": 44670,
    "w": 600
   },
   {
@@ -50273,7 +50979,7 @@
    "ar": 1.7143,
    "section": "3D-Modelle",
    "x": 0,
-   "y": 44590,
+   "y": 45900,
    "w": 514
   },
   {
@@ -50288,7 +50994,7 @@
    "url": "html/modell-ansichten/index.html",
    "section": "3D-Modelle",
    "x": 554.29,
-   "y": 44590,
+   "y": 45900,
    "w": 300
   },
   {
@@ -50611,7 +51317,7 @@
    ],
    "section": "3D-Modelle",
    "x": 894.29,
-   "y": 44590,
+   "y": 45900,
    "w": 300
   },
   {
@@ -50692,7 +51398,7 @@
    ],
    "section": "3D-Modelle",
    "x": 1234.29,
-   "y": 44590,
+   "y": 45900,
    "w": 300
   },
   {
@@ -50763,7 +51469,7 @@
    ],
    "section": "3D-Modelle",
    "x": 1574.29,
-   "y": 44590,
+   "y": 45900,
    "w": 300
   },
   {
@@ -50777,7 +51483,7 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX-NEA.tpl&raw=1",
    "section": "Vorlagen · Archicad",
    "x": 0,
-   "y": 45520,
+   "y": 46830,
    "w": 300
   },
   {
@@ -50791,7 +51497,7 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX-NEA%20DXF.xml&raw=1",
    "section": "Vorlagen · Archicad",
    "x": 340.0,
-   "y": 45520,
+   "y": 46830,
    "w": 300
   },
   {
@@ -50805,7 +51511,7 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX_NEA.tpl&raw=1",
    "section": "Vorlagen · Archicad",
    "x": 680.0,
-   "y": 45520,
+   "y": 46830,
    "w": 300
   },
   {
@@ -50819,7 +51525,7 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/6_3D-Druck/Bestand_M1-500/druck%20bestand%20tib%20getrennt.3mf&raw=1",
    "section": "3D-Druck · Bestand",
    "x": 0,
-   "y": 46450,
+   "y": 47760,
    "w": 300
   },
   {
@@ -50834,7 +51540,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/05b34aed64764d94b33a/",
    "section": "3D-Druck · Bestand",
    "x": 340.0,
-   "y": 46450,
+   "y": 47760,
    "w": 300
   },
   {
@@ -50849,7 +51555,7 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/32be4ce2d8f9463c92dc/",
    "section": "3D-Druck · Bestand",
    "x": 680.0,
-   "y": 46450,
+   "y": 47760,
    "w": 300
   },
   {
@@ -53325,7 +54031,7 @@
    "ar": 2,
    "section": "Entwurf · Volumenstudien",
    "x": 9200,
-   "y": 46450,
+   "y": 47760,
    "w": 600
   },
   {
@@ -54222,7 +54928,7 @@
    "ar": 2,
    "section": "Entwurf · Volumenstudien",
    "x": 9840,
-   "y": 46450,
+   "y": 47760,
    "w": 600
   },
   {
@@ -54236,7 +54942,7 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/5_3D-Modelle/Entwurf_Detailmodell/%C3%84ltere%20Versionen/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v111.3dm&raw=1",
    "section": "Neu / unsortiert",
    "x": 0,
-   "y": 47380,
+   "y": 48690,
    "w": 300
   },
   {
@@ -54250,7 +54956,7 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/5_3D-Modelle/Entwurf_Detailmodell/%C3%84ltere%20Versionen/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v121.3dm&raw=1",
    "section": "Neu / unsortiert",
    "x": 340.0,
-   "y": 47380,
+   "y": 48690,
    "w": 300
   },
   {
@@ -60677,6 +61383,1115 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
+  },
+  {
+   "id": "hp:mz8wand01:4_Entwurf/Layout/TIB_00_Projektbeschreibung_Platzhalter_v1.pdf",
+   "kind": "pdf",
+   "title": "TIB 00 Projektbeschreibung Platzhalter v1",
+   "ext": "pdf",
+   "size": 1023751,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_00_Projektbeschreibung_Platzhalter_v1.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_00_Projektbeschreibung_Platzhalter_v1.pdf&raw=1",
+   "thumb": "thumbs/1fc3491d16dc2636.webp",
+   "ar": 0.7073,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5eda8f34f51d47d7843d/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 17566,
+   "y": 7600,
+   "w": 210
+  },
+  {
+   "id": "hp:mz8wand02:4_Entwurf/Layout/TIB_07_Lageplan_M1-500_A3_v7.pdf",
+   "kind": "pdf",
+   "title": "TIB 07 Lageplan M1-500 A3 v7",
+   "ext": "pdf",
+   "size": 2793004,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_07_Lageplan_M1-500_A3_v7.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_07_Lageplan_M1-500_A3_v7.pdf&raw=1",
+   "thumb": "thumbs/f56588df08875106.webp",
+   "ar": 1.4139,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b493688326b14edf96db/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 17796,
+   "y": 7600,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand03:4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 4 Axo Verkehrsflaechen M1-500",
+   "ext": "pdf",
+   "size": 511576,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf&raw=1",
+   "thumb": "thumbs/a53a30f8b1b618b5.webp",
+   "ar": 1.8676,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0e6388814a0f40749db1/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 17566,
+   "y": 7917,
+   "w": 281
+  },
+  {
+   "id": "hp:mz8wand04:4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_A-A_M1-1000+1-500_v5.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt-Staedtebau A-A M1-1000+1-500 v5",
+   "ext": "pdf",
+   "size": 2820381,
+   "date": "07.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_A-A_M1-1000%2B1-500_v5.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_A-A_M1-1000%2B1-500_v5.pdf&raw=1",
+   "thumb": "thumbs/8a0479d9c52473b2.webp",
+   "ar": 1.4139,
+   "dxf": [
+    {
+     "label": "DXF für Archicad",
+     "name": "TIB_Schnitt-Staedtebau_A-A_M1-1000+1-500_Archicad_v5.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_A-A_M1-1000%2B1-500_Archicad_v5.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/87679c7516cb45e2a385/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 17867,
+   "y": 7917,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand05:4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_B-B_M1-1000+1-500_v5.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt-Staedtebau B-B M1-1000+1-500 v5",
+   "ext": "pdf",
+   "size": 1661535,
+   "date": "07.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_B-B_M1-1000%2B1-500_v5.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_B-B_M1-1000%2B1-500_v5.pdf&raw=1",
+   "thumb": "thumbs/79a09cd1f8c47ab5.webp",
+   "ar": 1.4139,
+   "dxf": [
+    {
+     "label": "DXF für Archicad",
+     "name": "TIB_Schnitt-Staedtebau_B-B_M1-1000+1-500_Archicad_v5.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_B-B_M1-1000%2B1-500_Archicad_v5.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9959d9e53e63460091d7/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 18307,
+   "y": 7917,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand06:4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz_M1-200_A2_v11.pdf",
+   "kind": "pdf",
+   "title": "TIB 02 Umbau RotGelbSchwarz M1-200 A2 v11",
+   "ext": "pdf",
+   "size": 7022043,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz_M1-200_A2_v11.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz_M1-200_A2_v11.pdf&raw=1",
+   "thumb": "thumbs/7a8f1bf0b9c8b40a.webp",
+   "ar": 0.7073,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b97ca962bd714aaba259/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 17566,
+   "y": 8234,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand07:4_Entwurf/Layout/TIB_03_Nutzung_M1-200_A2_v14.pdf",
+   "kind": "pdf",
+   "title": "TIB 03 Nutzung M1-200 A2 v14",
+   "ext": "pdf",
+   "size": 6953229,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_03_Nutzung_M1-200_A2_v14.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_03_Nutzung_M1-200_A2_v14.pdf&raw=1",
+   "thumb": "thumbs/f3778bb251aaca14.webp",
+   "ar": 0.7073,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b80b8f91bf4c4d9b8432/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 18006,
+   "y": 8234,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand08:4_Entwurf/Layout/TIB_06_Axo-explodiert_A2-hoch_v4.pdf",
+   "kind": "pdf",
+   "title": "TIB 06 Axo-explodiert A2-hoch v4",
+   "ext": "pdf",
+   "size": 4741990,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_A2-hoch_v4.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_A2-hoch_v4.pdf&raw=1",
+   "thumb": "thumbs/af91dd3e9a48ab9b.webp",
+   "ar": 0.7073,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a011929db0e34c9683e5/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 18446,
+   "y": 8234,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand09:4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz-Schnittlinien_M1-200_A0_v11.pdf",
+   "kind": "pdf",
+   "title": "TIB 11 Grundrisse-EG-2OG RotSchwarz-Schnittlinien M1-200 A0 v11",
+   "ext": "pdf",
+   "size": 15505508,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz-Schnittlinien_M1-200_A0_v11.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz-Schnittlinien_M1-200_A0_v11.pdf&raw=1",
+   "thumb": "thumbs/696384709f212079.webp",
+   "ar": 1.4121,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c41dbd2d8b1d40f89b09/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 18886,
+   "y": 7600,
+   "w": 1189
+  },
+  {
+   "id": "hp:mz8wand10:4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz-Schnittlinien_M1-200_A0_v11.pdf",
+   "kind": "pdf",
+   "title": "TIB 12 Grundrisse-3OG-UG RotSchwarz-Schnittlinien M1-200 A0 v11",
+   "ext": "pdf",
+   "size": 5495059,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz-Schnittlinien_M1-200_A0_v11.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz-Schnittlinien_M1-200_A0_v11.pdf&raw=1",
+   "thumb": "thumbs/b2ce3a33677fef75.webp",
+   "ar": 1.4121,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/45e1e97f3601494a8912/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 18886,
+   "y": 8462,
+   "w": 1189
+  },
+  {
+   "id": "hp:mz8wand11:4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v12.pdf",
+   "kind": "pdf",
+   "title": "TIB 14 Ansichten RotSchwarz M1-200 A1 v12",
+   "ext": "pdf",
+   "size": 8850468,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v12.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v12.pdf&raw=1",
+   "thumb": "thumbs/86a10044eaae8047.webp",
+   "ar": 1.4157,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e8946fdc3923432989ca/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 20095,
+   "y": 7600,
+   "w": 841
+  },
+  {
+   "id": "hp:mz8wand12:4_Entwurf/Layout/TIB_13_Schnitt-West_RotSchwarz_M1-200_Sondermass-841x285_v11.pdf",
+   "kind": "pdf",
+   "title": "TIB 13 Schnitt-West RotSchwarz M1-200 Sondermass-841x285 v11",
+   "ext": "pdf",
+   "size": 3599395,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_13_Schnitt-West_RotSchwarz_M1-200_Sondermass-841x285_v11.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_13_Schnitt-West_RotSchwarz_M1-200_Sondermass-841x285_v11.pdf&raw=1",
+   "thumb": "thumbs/d96504c6cd4e98de.webp",
+   "ar": 2.9491,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fa0ad59f95e04c5080f8/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 20095,
+   "y": 8214,
+   "w": 841
+  },
+  {
+   "id": "hp:mz8wand13:4_Entwurf/Layout/TIB_13_Schnitt-Mitte_RotSchwarz_M1-200_Sondermass-841x285_v11.pdf",
+   "kind": "pdf",
+   "title": "TIB 13 Schnitt-Mitte RotSchwarz M1-200 Sondermass-841x285 v11",
+   "ext": "pdf",
+   "size": 3599387,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_13_Schnitt-Mitte_RotSchwarz_M1-200_Sondermass-841x285_v11.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_13_Schnitt-Mitte_RotSchwarz_M1-200_Sondermass-841x285_v11.pdf&raw=1",
+   "thumb": "thumbs/03e4f67cd8f050f2.webp",
+   "ar": 2.9491,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8ed2f0d5519f45328c7e/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 20095,
+   "y": 8519,
+   "w": 841
+  },
+  {
+   "id": "hp:mz8wand14:4_Entwurf/Layout/TIB_15_Schnitt-Ost_M1-200_Sondermass-841x478_v13.pdf",
+   "kind": "pdf",
+   "title": "TIB 15 Schnitt-Ost M1-200 Sondermass-841x478 v13",
+   "ext": "pdf",
+   "size": 2979646,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_15_Schnitt-Ost_M1-200_Sondermass-841x478_v13.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_15_Schnitt-Ost_M1-200_Sondermass-841x478_v13.pdf&raw=1",
+   "thumb": "thumbs/955ee165620a5a5e.webp",
+   "ar": 1.7572,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5070c905ee164d14bc46/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 20095,
+   "y": 8824,
+   "w": 841
+  },
+  {
+   "id": "hp:mz8wand15:4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v94s.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt-Ost Zweitafel M1-200 RotSchwarz v94s",
+   "ext": "pdf",
+   "size": 1869024,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v94s.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_v94s.pdf&raw=1",
+   "thumb": "thumbs/078fca0dd818c57f.webp",
+   "ar": 1.4157,
+   "dxf": [
+    {
+     "label": "DXF für Archicad",
+     "name": "TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v94s.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Ost_Zweitafel_M1-200_RotSchwarz_Archicad_v94s.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/026a177148394f8eb8d5/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 20956,
+   "y": 7600,
+   "w": 841
+  },
+  {
+   "id": "hp:mz8wand16:4_Entwurf/Schnitte/TIB_Schnitt_A-A_M1-200_RotSchwarz_v3.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt A-A M1-200 RotSchwarz v3",
+   "ext": "pdf",
+   "size": 98724,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_A-A_M1-200_RotSchwarz_v3.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_A-A_M1-200_RotSchwarz_v3.pdf&raw=1",
+   "thumb": "thumbs/1e78a6808bc0b1c8.webp",
+   "ar": 1.4139,
+   "dxf": [
+    {
+     "label": "DXF für Archicad",
+     "name": "TIB_Schnitt_A-A_M1-200_RotSchwarz_Archicad_v3.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_A-A_M1-200_RotSchwarz_Archicad_v3.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/23cbba39580945cea5ba/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 20956,
+   "y": 8214,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand17:4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v2.pdf",
+   "kind": "pdf",
+   "title": "TIB Fassadenschnitt Schnittaxo M1-50 RotSchwarz v2",
+   "ext": "pdf",
+   "size": 184531,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v2.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v2.pdf&raw=1",
+   "thumb": "thumbs/ecdf63a2309cfea3.webp",
+   "ar": 0.7064,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9d0be26f3a284d51bade/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 21817,
+   "y": 7600,
+   "w": 594
+  },
+  {
+   "id": "hp:mz8wand18:4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v6.pdf",
+   "kind": "pdf",
+   "title": "TIB 05 Axo-SW RotSchwarz Sondermass-841x474 v6",
+   "ext": "pdf",
+   "size": 7840486,
+   "date": "26.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v6.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_05_Axo-SW_RotSchwarz_Sondermass-841x474_v6.pdf&raw=1",
+   "thumb": "thumbs/c9becffe94ec5f17.webp",
+   "ar": 1.7742,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/be38546e54754c2bb180/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 21817,
+   "y": 8461,
+   "w": 841
+  },
+  {
+   "id": "hp:mz8wand19:4_Entwurf/Layout/TIB_Fassadenschnitt+Oberlicht_594x1682_RotSchwarz_v8.pdf",
+   "kind": "pdf",
+   "title": "TIB Fassadenschnitt+Oberlicht 594x1682 RotSchwarz v8",
+   "ext": "pdf",
+   "size": 2600548,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Fassadenschnitt%2BOberlicht_594x1682_RotSchwarz_v8.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Fassadenschnitt%2BOberlicht_594x1682_RotSchwarz_v8.pdf&raw=1",
+   "thumb": "thumbs/5653e38bf1d7bedf.webp",
+   "ar": 0.3536,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6762ab20adb74c8da748/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 22678,
+   "y": 7600,
+   "w": 594
+  },
+  {
+   "id": "hp:mz8wand20:4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-08.png",
+   "kind": "image",
+   "title": "TIB Perspektive Aussen Ecke-Neubau 2026-12-08",
+   "ext": "png",
+   "size": 69623937,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-08.png&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-08.png&raw=1",
+   "thumb": "thumbs/bc648a0654627173.webp",
+   "ar": 1.7778,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23292,
+   "y": 7600,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand21:4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Westpark-Sitzring_2026-12-01.jpg",
+   "kind": "image",
+   "title": "TIB Perspektive Aussen Westpark-Sitzring 2026-12-01",
+   "ext": "jpg",
+   "size": 1556956,
+   "date": "05.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Westpark-Sitzring_2026-12-01.jpg&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Westpark-Sitzring_2026-12-01.jpg&raw=1",
+   "thumb": "thumbs/5d0cf687e940979b.webp",
+   "ar": 1.7778,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23732,
+   "y": 7600,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand22:4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-08.png",
+   "kind": "image",
+   "title": "TIB Perspektive Innenhof 2026-12-08",
+   "ext": "png",
+   "size": 62898635,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-08.png&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-08.png&raw=1",
+   "thumb": "thumbs/2e8bca330ebfe3a9.webp",
+   "ar": 1.7778,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23292,
+   "y": 7856,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand23:4_Entwurf/Perspektiven/TIB_Perspektive_Innen_Atrium_2026-12-01.jpg",
+   "kind": "image",
+   "title": "TIB Perspektive Innen Atrium 2026-12-01",
+   "ext": "jpg",
+   "size": 455927,
+   "date": "05.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innen_Atrium_2026-12-01.jpg&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innen_Atrium_2026-12-01.jpg&raw=1",
+   "thumb": "thumbs/d0fe2ddbd0d2a734.webp",
+   "ar": 1.7778,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23732,
+   "y": 7856,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand24:4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 1 Streifen-zu-Paneelen M1-500",
+   "ext": "pdf",
+   "size": 7557262,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&raw=1",
+   "thumb": "thumbs/66ee76c34f21fe20.webp",
+   "ar": 3.9711,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/61e436a9a8c0471485bf/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23292,
+   "y": 8112,
+   "w": 250
+  },
+  {
+   "id": "hp:mz8wand25:4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 2 Axo Vorhang-Streifen M1-500 Fassade",
+   "ext": "pdf",
+   "size": 4264946,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf&raw=1",
+   "thumb": "thumbs/d2c9043c017885ad.webp",
+   "ar": 1.8364,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/234a987540494e91bea6/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23292,
+   "y": 8195,
+   "w": 304
+  },
+  {
+   "id": "hp:mz8wand26:4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 3 Axo Freiflaechen M1-500",
+   "ext": "pdf",
+   "size": 510793,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf&raw=1",
+   "thumb": "thumbs/cf99c276a11739a1.webp",
+   "ar": 1.8676,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/394d64526f2f48449b1f/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23292,
+   "y": 8381,
+   "w": 281
+  },
+  {
+   "id": "ph:mz8wand27",
+   "kind": "ph",
+   "title": "Weitere Pläne",
+   "x": 17566,
+   "y": 9604,
+   "w": 841,
+   "ar": 4.205,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan"
+  },
+  {
+   "id": "hp:mz8wand28:4_Entwurf/Axonometrie/TIB_Entwurf_Axo-Geschosse_A1_v18.png",
+   "kind": "image",
+   "title": "TIB Entwurf Axo-Geschosse A1 v18",
+   "ext": "png",
+   "size": 2161546,
+   "date": "26.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-Geschosse_A1_v18.png&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-Geschosse_A1_v18.png&raw=1",
+   "thumb": "thumbs/106d00ae36f69a75.webp",
+   "ar": 0.7069,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 17566,
+   "y": 9824,
+   "w": 841
+  },
+  {
+   "id": "hp:mz8wand29:4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz_M1-200_A0_v12.pdf",
+   "kind": "pdf",
+   "title": "TIB 11 Grundrisse-EG-2OG RotSchwarz M1-200 A0 v12",
+   "ext": "pdf",
+   "size": 15486495,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz_M1-200_A0_v12.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_11_Grundrisse-EG-2OG_RotSchwarz_M1-200_A0_v12.pdf&raw=1",
+   "thumb": "thumbs/f3bff6b0f4d274ff.webp",
+   "ar": 1.4121,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/087a2d928937480fba88/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 18427,
+   "y": 9824,
+   "w": 1189
+  },
+  {
+   "id": "hp:mz8wand30:4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz_M1-200_A0_v12.pdf",
+   "kind": "pdf",
+   "title": "TIB 12 Grundrisse-3OG-UG RotSchwarz M1-200 A0 v12",
+   "ext": "pdf",
+   "size": 5476049,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz_M1-200_A0_v12.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_12_Grundrisse-3OG-UG_RotSchwarz_M1-200_A0_v12.pdf&raw=1",
+   "thumb": "thumbs/00f946c17c506f92.webp",
+   "ar": 1.4121,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9b62621e204b43b8b57c/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 19636,
+   "y": 9824,
+   "w": 1189
+  },
+  {
+   "id": "hp:mz8wand31:4_Entwurf/Layout/TIB_01_Grundrisse-Schnitte-Ansichten_A0_M1-200_v14.pdf",
+   "kind": "pdf",
+   "title": "TIB 01 Grundrisse-Schnitte-Ansichten A0 M1-200 v14",
+   "ext": "pdf",
+   "size": 17011053,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_01_Grundrisse-Schnitte-Ansichten_A0_M1-200_v14.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_01_Grundrisse-Schnitte-Ansichten_A0_M1-200_v14.pdf&raw=1",
+   "thumb": "thumbs/a753fd50775fae27.webp",
+   "ar": 1.4121,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2759fd4f80614ef0886a/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 20845,
+   "y": 9824,
+   "w": 1189
+  },
+  {
+   "id": "hp:mz8wand32:4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v7.pdf",
+   "kind": "pdf",
+   "title": "TIB EG Bodenbelaege mit Schraffur M1-200 v7",
+   "ext": "pdf",
+   "size": 5652252,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v7.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v7.pdf&raw=1",
+   "thumb": "thumbs/e12c5191803eaf6e.webp",
+   "ar": 0.7064,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c9a108dc1f16400fb2ec/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 22054,
+   "y": 9824,
+   "w": 594
+  },
+  {
+   "id": "hp:mz8wand33:4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_v27.pdf",
+   "kind": "pdf",
+   "title": "TIB Fassadenschnitt M1-50 Schnitt+Ansicht RotSchwarz v27",
+   "ext": "pdf",
+   "size": 1992082,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v27.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v27.pdf&raw=1",
+   "thumb": "thumbs/3572c42bf95486cd.webp",
+   "ar": 0.7064,
+   "dxf": [
+    {
+     "label": "DXF für Archicad",
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_RotSchwarz_Archicad_v27.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_Archicad_v27.dxf&dl=1"
+    },
+    {
+     "label": "DXF",
+     "name": "TIB_Fassadenschnitt_M1-50_Schnitt+Ansicht_v27.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_v27.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/73e9a6a9f9ff4075896b/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 22668,
+   "y": 9824,
+   "w": 594
+  },
+  {
+   "id": "hp:mz8wand34:4_Entwurf/Details/TIB_Oberlicht_Tragwerk+Fusspunkt_M1-100_1-10_v4.pdf",
+   "kind": "pdf",
+   "title": "TIB Oberlicht Tragwerk+Fusspunkt M1-100 1-10 v4",
+   "ext": "pdf",
+   "size": 113440,
+   "date": "07.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Oberlicht_Tragwerk%2BFusspunkt_M1-100_1-10_v4.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Oberlicht_Tragwerk%2BFusspunkt_M1-100_1-10_v4.pdf&raw=1",
+   "thumb": "thumbs/097cc1045b9f70e0.webp",
+   "ar": 0.7064,
+   "dxf": [
+    {
+     "label": "DXF für Archicad",
+     "name": "TIB_Oberlicht_Tragwerk+Fusspunkt_M1-100_1-10_Archicad_v4.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Oberlicht_Tragwerk%2BFusspunkt_M1-100_1-10_Archicad_v4.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8afd44977cb64ba78641/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23282,
+   "y": 9824,
+   "w": 594
+  },
+  {
+   "id": "hp:mz8wand35:4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz+Schnitte_M1-200_Uebergroesse-420x771_v13.pdf",
+   "kind": "pdf",
+   "title": "TIB 02 Umbau RotGelbSchwarz+Schnitte M1-200 Uebergroesse-420x771 v13",
+   "ext": "pdf",
+   "size": 9481617,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz%2BSchnitte_M1-200_Uebergroesse-420x771_v13.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz%2BSchnitte_M1-200_Uebergroesse-420x771_v13.pdf&raw=1",
+   "thumb": "thumbs/6b2b06f19b1ff8c4.webp",
+   "ar": 0.5455,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e3a4dad78bd84529b113/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 17566,
+   "y": 11034,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand36:4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SO-Neubau_A1_v20.png",
+   "kind": "image",
+   "title": "TIB Entwurf Axo-SO-Neubau A1 v20",
+   "ext": "png",
+   "size": 4716898,
+   "date": "26.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SO-Neubau_A1_v20.png&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SO-Neubau_A1_v20.png&raw=1",
+   "thumb": "thumbs/83166592e8be87f8.webp",
+   "ar": 1.4145,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 18006,
+   "y": 11034,
+   "w": 841
+  },
+  {
+   "id": "hp:mz8wand37:4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SO_A1_v20.png",
+   "kind": "image",
+   "title": "TIB Entwurf Axo-SO A1 v20",
+   "ext": "png",
+   "size": 3974454,
+   "date": "26.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SO_A1_v20.png&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SO_A1_v20.png&raw=1",
+   "thumb": "thumbs/f848ceb665cf675e.webp",
+   "ar": 1.4145,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 18867,
+   "y": 11034,
+   "w": 841
+  },
+  {
+   "id": "hp:mz8wand38:4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-RotGelb_A1_v20.png",
+   "kind": "image",
+   "title": "TIB Entwurf Axo-SW-RotGelb A1 v20",
+   "ext": "png",
+   "size": 5140099,
+   "date": "26.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-RotGelb_A1_v20.png&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-RotGelb_A1_v20.png&raw=1",
+   "thumb": "thumbs/8c15b0c929958028.webp",
+   "ar": 1.4145,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 19728,
+   "y": 11034,
+   "w": 841
+  },
+  {
+   "id": "hp:mz8wand39:4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-RotSchwarz_A1_v21.png",
+   "kind": "image",
+   "title": "TIB Entwurf Axo-SW-RotSchwarz A1 v21",
+   "ext": "png",
+   "size": 7940396,
+   "date": "26.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-RotSchwarz_A1_v21.png&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-RotSchwarz_A1_v21.png&raw=1",
+   "thumb": "thumbs/a32ec9305eb0de43.webp",
+   "ar": 1.4145,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 20589,
+   "y": 11034,
+   "w": 841
+  },
+  {
+   "id": "hp:mz8wand40:4_Entwurf/Schnitte/TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_v93s.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt West+Mitte schematisch M1-200 RotSchwarz v93s",
+   "ext": "pdf",
+   "size": 567305,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_RotSchwarz_v93s.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_RotSchwarz_v93s.pdf&raw=1",
+   "thumb": "thumbs/43e9d0e7ed46cbf7.webp",
+   "ar": 1.4157,
+   "dxf": [
+    {
+     "label": "DXF für Archicad",
+     "name": "TIB_Schnitt_West+Mitte_schematisch_M1-200_RotSchwarz_Archicad_v93s.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt_West%2BMitte_schematisch_M1-200_RotSchwarz_Archicad_v93s.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/88239bfe854544edba3e/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 21450,
+   "y": 11034,
+   "w": 841
+  },
+  {
+   "id": "hp:mz8wand41:4_Entwurf/Layout/TIB_08_Lageplan-gesamt_M1-2500_A3-hoch_v5.pdf",
+   "kind": "pdf",
+   "title": "TIB 08 Lageplan-gesamt M1-2500 A3-hoch v5",
+   "ext": "pdf",
+   "size": 22034065,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_08_Lageplan-gesamt_M1-2500_A3-hoch_v5.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_08_Lageplan-gesamt_M1-2500_A3-hoch_v5.pdf&raw=1",
+   "thumb": "thumbs/1f549a4985124002.webp",
+   "ar": 0.7073,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d1ec946324894e52a612/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 22311,
+   "y": 11034,
+   "w": 297
+  },
+  {
+   "id": "hp:mz8wand42:4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan-Entwurf_Skizze_v15_2.pdf",
+   "kind": "pdf",
+   "title": "LP 1100 Welfengarten Lageplan-Entwurf Skizze v15 2",
+   "ext": "pdf",
+   "size": 20894961,
+   "date": "07.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan-Entwurf_Skizze_v15_2.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan-Entwurf_Skizze_v15_2.pdf&raw=1",
+   "thumb": "thumbs/e9a35327a3ec0e39.webp",
+   "ar": 0.7073,
+   "dxf": [
+    {
+     "label": "DXF für Archicad M 1:2500",
+     "name": "LP_1100_Welfengarten_Lageplan-Entwurf_Skizze_Archicad_M1-2500_v15_2.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan-Entwurf_Skizze_Archicad_M1-2500_v15_2.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/729965917a284eabac57/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 22628,
+   "y": 11034,
+   "w": 297
+  },
+  {
+   "id": "hp:mz8wand43:4_Entwurf/Details/TIB_Tragwerk_Aufstockung+Oberlicht_Lastabtrag_Beschriftet_Farbe_v20.pdf",
+   "kind": "pdf",
+   "title": "TIB Tragwerk Aufstockung+Oberlicht Lastabtrag Beschriftet Farbe v20",
+   "ext": "pdf",
+   "size": 80690,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Tragwerk_Aufstockung%2BOberlicht_Lastabtrag_Beschriftet_Farbe_v20.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Tragwerk_Aufstockung%2BOberlicht_Lastabtrag_Beschriftet_Farbe_v20.pdf&raw=1",
+   "thumb": "thumbs/803c2e955cd68598.webp",
+   "ar": 0.7073,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3e0edcc3a38244af8cda/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 22945,
+   "y": 11034,
+   "w": 297
+  },
+  {
+   "id": "hp:mz8wand44:4_Entwurf/Layout/TIB_00_Titel_Die-TIB_103x420_v1.pdf",
+   "kind": "pdf",
+   "title": "TIB 00 Titel Die-TIB 103x420 v1",
+   "ext": "pdf",
+   "size": 559913,
+   "date": "17.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_00_Titel_Die-TIB_103x420_v1.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_00_Titel_Die-TIB_103x420_v1.pdf&raw=1",
+   "thumb": "thumbs/2bc7a8e51cee9047.webp",
+   "ar": 0.2455,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e628a3db42f14e15a3f9/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23262,
+   "y": 11034,
+   "w": 103
+  },
+  {
+   "id": "hp:mz8wand45:4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan-Entwurf_Vorplatz_M1-500_A3_v16.pdf",
+   "kind": "pdf",
+   "title": "LP 1100 Welfengarten Lageplan-Entwurf Vorplatz M1-500 A3 v16",
+   "ext": "pdf",
+   "size": 1782539,
+   "date": "07.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan-Entwurf_Vorplatz_M1-500_A3_v16.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan-Entwurf_Vorplatz_M1-500_A3_v16.pdf&raw=1",
+   "thumb": "thumbs/8e9a71d895ad3442.webp",
+   "ar": 1.4139,
+   "dxf": [
+    {
+     "label": "DXF für Archicad",
+     "name": "LP_1100_Welfengarten_Lageplan-Entwurf_Vorplatz_M1-500_A3_Archicad_v16.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan-Entwurf_Vorplatz_M1-500_A3_Archicad_v16.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6607e7f468564674aa01/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23385,
+   "y": 11034,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand46:4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan-Entwurf_Ausschnitt-TIB_A3_v15_2.pdf",
+   "kind": "pdf",
+   "title": "LP 1100 Welfengarten Lageplan-Entwurf Ausschnitt-TIB A3 v15 2",
+   "ext": "pdf",
+   "size": 687705,
+   "date": "07.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan-Entwurf_Ausschnitt-TIB_A3_v15_2.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan-Entwurf_Ausschnitt-TIB_A3_v15_2.pdf&raw=1",
+   "thumb": "thumbs/b6dfbbde643a9e0d.webp",
+   "ar": 1.4139,
+   "dxf": [
+    {
+     "label": "DXF für Archicad M 1:750",
+     "name": "LP_1100_Welfengarten_Lageplan-Entwurf_Ausschnitt-TIB_A3_Archicad_M1-750_v15_2.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan-Entwurf_Ausschnitt-TIB_A3_Archicad_M1-750_v15_2.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5c483db491e941109103/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 17566,
+   "y": 11824,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand47:4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan_Ausschnitt-TIB_A3_v1.pdf",
+   "kind": "pdf",
+   "title": "LP 1100 Welfengarten Lageplan Ausschnitt-TIB A3 v1",
+   "ext": "pdf",
+   "size": 3183859,
+   "date": "03.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan_Ausschnitt-TIB_A3_v1.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Lageplan/LP_1100_Welfengarten_Lageplan_Ausschnitt-TIB_A3_v1.pdf&raw=1",
+   "thumb": "thumbs/8e33fc0162b24926.webp",
+   "ar": 1.4139,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d4b27c5559bd421186cc/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 18006,
+   "y": 11824,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand48:4_Entwurf/Grundrisse/TIB_Entwurf-Flaechenbilanz_A3_v119.pdf",
+   "kind": "pdf",
+   "title": "TIB Entwurf-Flaechenbilanz A3 v119",
+   "ext": "pdf",
+   "size": 1147500,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-Flaechenbilanz_A3_v119.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-Flaechenbilanz_A3_v119.pdf&raw=1",
+   "thumb": "thumbs/48527bc6e967ea50.webp",
+   "ar": 1.4139,
+   "dxf": [
+    {
+     "label": "DXF für Archicad M 1:200",
+     "name": "TIB_Entwurf-Flaechenbilanz_Archicad_M1-200_v119.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Grundrisse/TIB_Entwurf-Flaechenbilanz_Archicad_M1-200_v119.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/94ed6baafc054414b48e/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 18446,
+   "y": 11824,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand49:4_Entwurf/Layout/TIB_04_Bestand-Nutzung+Bedarf_A3_v2.pdf",
+   "kind": "pdf",
+   "title": "TIB 04 Bestand-Nutzung+Bedarf A3 v2",
+   "ext": "pdf",
+   "size": 1932870,
+   "date": "17.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_04_Bestand-Nutzung%2BBedarf_A3_v2.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_04_Bestand-Nutzung%2BBedarf_A3_v2.pdf&raw=1",
+   "thumb": "thumbs/c8bcfe26332bad37.webp",
+   "ar": 1.4139,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6e65f2b3cd7746cfa4f4/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 18886,
+   "y": 11824,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand50:4_Entwurf/Layout/TIB_09_Referenzen-1_A3_v4.pdf",
+   "kind": "pdf",
+   "title": "TIB 09 Referenzen-1 A3 v4",
+   "ext": "pdf",
+   "size": 3281146,
+   "date": "17.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_09_Referenzen-1_A3_v4.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_09_Referenzen-1_A3_v4.pdf&raw=1",
+   "thumb": "thumbs/2f3973b80c0b94b6.webp",
+   "ar": 1.4139,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/3061efa3896e4f0aa40a/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 19326,
+   "y": 11824,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand51:4_Entwurf/Layout/TIB_09_Referenzen-2_A3_v4.pdf",
+   "kind": "pdf",
+   "title": "TIB 09 Referenzen-2 A3 v4",
+   "ext": "pdf",
+   "size": 2823079,
+   "date": "17.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_09_Referenzen-2_A3_v4.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_09_Referenzen-2_A3_v4.pdf&raw=1",
+   "thumb": "thumbs/707faa66ca808bea.webp",
+   "ar": 1.4139,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a4c7a0568f7c4cb39e11/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 19766,
+   "y": 11824,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand52:4_Entwurf/Layout/TIB_Lageplan-Dachaufsicht_M1-500_v4.pdf",
+   "kind": "pdf",
+   "title": "TIB Lageplan-Dachaufsicht M1-500 v4",
+   "ext": "pdf",
+   "size": 301581,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Lageplan-Dachaufsicht_M1-500_v4.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Lageplan-Dachaufsicht_M1-500_v4.pdf&raw=1",
+   "thumb": "thumbs/a9f373b19eff963a.webp",
+   "ar": 1.4986,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b6549de4b22f4f999522/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 20206,
+   "y": 11824,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand53:4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Schlosstreppe_2026-12-01.jpg",
+   "kind": "image",
+   "title": "TIB Perspektive Aussen Schlosstreppe 2026-12-01",
+   "ext": "jpg",
+   "size": 850435,
+   "date": "05.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Schlosstreppe_2026-12-01.jpg&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Schlosstreppe_2026-12-01.jpg&raw=1",
+   "thumb": "thumbs/c2152c0279b0eb9e.webp",
+   "ar": 1.7778,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 20646,
+   "y": 11824,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand54:4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Stadtbahn_2026-12-01.jpg",
+   "kind": "image",
+   "title": "TIB Perspektive Aussen Stadtbahn 2026-12-01",
+   "ext": "jpg",
+   "size": 1205113,
+   "date": "05.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Stadtbahn_2026-12-01.jpg&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Stadtbahn_2026-12-01.jpg&raw=1",
+   "thumb": "thumbs/fbe39cc9bb2f72e2.webp",
+   "ar": 1.7778,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 21086,
+   "y": 11824,
+   "w": 420
+  },
+  {
+   "id": "hp:mz8wand55:4_Entwurf/Layout/TIB_Lageplan_M1-2000_v1.pdf",
+   "kind": "pdf",
+   "title": "TIB Lageplan M1-2000 v1",
+   "ext": "pdf",
+   "size": 1506059,
+   "date": "28.11.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Lageplan_M1-2000_v1.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Lageplan_M1-2000_v1.pdf&raw=1",
+   "thumb": "thumbs/f76f166091795c46.webp",
+   "ar": 0.85,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/39456bff44114bc79ca5/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 21526,
+   "y": 11824,
+   "w": 130
   }
  ]
 }

@@ -130,6 +130,8 @@ SECTIONS = [
                           ("open", [f"{D}/{t}/*"] + [f"{D}/Axonometrie/*"] * (t == "Grundrisse")),
                           ("stack", O, [f"{D}/{t}/{O}/*", *[f"{D}/{x}/{O}/*" for x in ("Axonometrie", "Erweiterung")] * (t == "Grundrisse")])])
       for t in ("Grundrisse", "Schnitte", "Ansichten", "Lageplan", "Details", "Perspektiven")],
+    ("Entwurf · Piktogramme", [("open", [f"{D}/Piktogramme/*.pdf"]), ("stack", "PNG", [f"{D}/Piktogramme/*"]),
+                               ("stack", O, [f"{D}/Piktogramme/{O}/*"])]),
     ("3D-Modelle", [
         ("open", [f"{M}/Modell-Ansichten_Web/index.html", f"{M}/Bestandsmodell/*.png"]),
         ("stack", "Modell Uni · Ansichten", [f"{M}/Bestandsmodell_Uni/*.png"]),
@@ -164,7 +166,7 @@ GRID = [
     ("Referenzen", None),
     *[(t, f"Entwurf · {t}") for t in ("Grundrisse", "Schnitte", "Ansichten", "Lageplan", "Details")],
     ("Möblierung + Nutzung", "Entwurf · Perspektiven"),
-    ("Möbelbestand", None),
+    ("Möbelbestand", "Entwurf · Piktogramme"),
     ("Raumprogramm", None),
     ("Fotos", None),
     ("3D-Modelle", None),
