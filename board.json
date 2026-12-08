@@ -59441,8 +59441,8 @@
    "id": "ph:mxeb7si8",
    "kind": "ph",
    "title": "Pikto",
-   "x": 22841,
-   "y": 419,
+   "x": 24132,
+   "y": -78,
    "w": 288,
    "ar": 1.1947,
    "moved": true,
@@ -64908,13 +64908,19 @@
    "inbox": "andis",
    "section": "Upload · Andis",
    "thumb": "thumbs/up/85b7db9435e3404c.webp",
-   "ar": 1.2162,
+   "ar": 1.4324,
    "msg": "Pikto B2 Nach oben ruhiger im Linienstil von Lucas Piktos, mit Treppen (Ruheräume) und ohne Treppen",
-   "x": 17621,
-   "y": -1203,
-   "w": 1459,
+   "x": 22829,
+   "y": 414,
+   "w": 354,
    "moved": true,
-   "upload": true
+   "upload": true,
+   "crop": {
+    "x": 0,
+    "y": -44,
+    "w": 354,
+    "ar": 1.2162
+   }
   }
  ]
 }
