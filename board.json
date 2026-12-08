@@ -56408,8 +56408,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23104,
-   "y": 7661,
+   "x": 22228,
+   "y": 9324,
    "w": 420
   },
   {
@@ -56427,8 +56427,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23544,
-   "y": 7630,
+   "x": 22668,
+   "y": 9324,
    "w": 420
   },
   {
@@ -56445,8 +56445,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23104,
-   "y": 7978,
+   "x": 22228,
+   "y": 9641,
    "w": 420
   },
   {
@@ -56464,8 +56464,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23544,
-   "y": 7978,
+   "x": 22668,
+   "y": 9641,
    "w": 420
   },
   {
@@ -62750,6 +62750,32 @@
    "x": 17566,
    "y": 9189,
    "w": 594
+  },
+  {
+   "id": "hp:mz9wand21:up:Luca/2026-12-08_0458/kopie-mxe7rhqs0/TIB Fotos Bestand A3 v1.pdf",
+   "kind": "pdf",
+   "title": "TIB Fotos Bestand A3 v1",
+   "ext": "pdf",
+   "size": 5502810,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/4931a9191f754334849a/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4931a9191f754334849a/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4931a9191f754334849a/",
+   "section": "Hängeplan",
+   "thumb": "thumbs/up/e15e62974aab3160.webp",
+   "ar": 1.4175,
+   "hp": true,
+   "moved": true,
+   "x": 23095,
+   "y": 7734,
+   "w": 869,
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 869,
+    "ar": 1.4139
+   },
+   "upload": true
   }
  ]
 }
