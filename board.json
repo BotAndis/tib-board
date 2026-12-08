@@ -56109,21 +56109,21 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf&raw=1",
    "thumb": "thumbs/a53a30f8b1b618b5.webp",
-   "ar": 1.4141,
+   "ar": 1.4143,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0e6388814a0f40749db1/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21926,
-   "y": 7531,
-   "w": 420,
+   "x": 21988,
+   "y": 7575,
+   "w": 297,
    "crop": {
     "x": 0,
-    "y": 36,
-    "w": 420,
+    "y": 25,
+    "w": 297,
     "ar": 1.8676
    },
-   "fmt": "A3"
+   "fmt": "A4"
   },
   {
    "id": "hp:mz8wand04:4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_A-A_M1-1000+1-500_v5.pdf",
@@ -56510,21 +56510,21 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf&raw=1",
    "thumb": "thumbs/d2c9043c017885ad.webp",
-   "ar": 1.4141,
+   "ar": 1.4143,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/234a987540494e91bea6/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21926,
-   "y": 8165,
-   "w": 420,
+   "x": 21988,
+   "y": 8209,
+   "w": 297,
    "crop": {
     "x": 0,
-    "y": 34,
-    "w": 420,
+    "y": 24,
+    "w": 297,
     "ar": 1.8364
    },
-   "fmt": "A3"
+   "fmt": "A4"
   },
   {
    "id": "hp:mz8wand26:4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf",
