@@ -62783,19 +62783,6 @@
    "x": 17566,
    "y": 9189,
    "w": 594
-  },
-  {
-   "id": "ph:mxe7yehc",
-   "kind": "ph",
-   "title": "Platzhalter",
-   "fmt": "A3",
-   "x": 21625.521515050306,
-   "y": 8021.732125735394,
-   "w": 297,
-   "ar": 0.7071,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan"
   }
  ]
 }
