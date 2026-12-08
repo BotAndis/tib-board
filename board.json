@@ -57295,7 +57295,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v18.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_M1-50_Schnitt%2BAnsicht_RotSchwarz_v18.pdf&raw=1",
    "thumb": "thumbs/a80826912885ba27.webp",
-   "ar": 0.7064,
+   "ar": 0.7063,
    "dxf": [
     {
      "label": "DXF für Archicad",
@@ -57310,12 +57310,13 @@
    ],
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/76ecd07efda0454c970b/",
    "x": 22535,
-   "y": 1068,
+   "y": 1063,
    "w": 594,
    "req": "p5",
    "hp": true,
    "moved": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "fmt": "A1"
   },
   {
    "id": "hp:1a253e73928:4_Entwurf/Layout/TIB_13_Schnitte_RotSchwarz_M1-200_Sondermass-841x842_v17.pdf",
@@ -64717,7 +64718,7 @@
    "hp": true,
    "moved": true,
    "x": 22535,
-   "y": 202,
+   "y": 191,
    "w": 594,
    "crop": {
     "x": 0,
@@ -64733,6 +64734,110 @@
    },
    "upload": true,
    "fmt": "A1"
+  },
+  {
+   "id": "hp:mz8wand03:4_Entwurf/Piktogramme/kopie-mxeayitn0/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 4 Axo Verkehrsflaechen M1-500",
+   "ext": "pdf",
+   "size": 511576,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf&raw=1",
+   "thumb": "thumbs/a53a30f8b1b618b5.webp",
+   "ar": 1.4143,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0e6388814a0f40749db1/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23040,
+   "y": 6336,
+   "w": 287,
+   "crop": {
+    "x": 0,
+    "y": 24,
+    "w": 287,
+    "ar": 1.8676
+   },
+   "upload": true
+  },
+  {
+   "id": "hp:mz8wand24:4_Entwurf/Piktogramme/kopie-mxeayitn1/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 1 Streifen-zu-Paneelen M1-500",
+   "ext": "pdf",
+   "size": 7557262,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&raw=1",
+   "thumb": "thumbs/66ee76c34f21fe20.webp",
+   "ar": 3.818,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/61e436a9a8c0471485bf/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23040,
+   "y": 6880,
+   "w": 287,
+   "crop": {
+    "x": 0,
+    "y": -2,
+    "w": 287,
+    "ar": 3.9711
+   },
+   "upload": true
+  },
+  {
+   "id": "hp:mz8wand25:4_Entwurf/Piktogramme/kopie-mxeayitn2/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 2 Axo Vorhang-Streifen M1-500 Fassade",
+   "ext": "pdf",
+   "size": 4264946,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf&raw=1",
+   "thumb": "thumbs/d2c9043c017885ad.webp",
+   "ar": 1.4143,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/234a987540494e91bea6/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23040,
+   "y": 6975,
+   "w": 287,
+   "crop": {
+    "x": 0,
+    "y": 23,
+    "w": 287,
+    "ar": 1.8364
+   },
+   "upload": true
+  },
+  {
+   "id": "hp:mz8wand26:4_Entwurf/Piktogramme/kopie-mxeayitn3/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 3 Axo Freiflaechen M1-500",
+   "ext": "pdf",
+   "size": 510793,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf&raw=1",
+   "thumb": "thumbs/cf99c276a11739a1.webp",
+   "ar": 1.4143,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/394d64526f2f48449b1f/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23040,
+   "y": 6591,
+   "w": 287,
+   "crop": {
+    "x": 0,
+    "y": 24,
+    "w": 287,
+    "ar": 1.8676
+   },
+   "upload": true
   }
  ]
 }
