@@ -64737,25 +64737,6 @@
    "upload": true
   },
   {
-   "id": "hp:1a25449c6d1:4_Entwurf/Details/TIB_Details_Oberlicht+Schnittaxo+Fassadenschnitt_RotSchwarz_Sondermass-594x1103_v2.pdf",
-   "kind": "pdf",
-   "title": "TIB Details Oberlicht+Schnittaxo+Fassadenschnitt RotSchwarz Sondermass-594x1103 v2",
-   "ext": "pdf",
-   "size": 2727920,
-   "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Details_Oberlicht%2BSchnittaxo%2BFassadenschnitt_RotSchwarz_Sondermass-594x1103_v2.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Details_Oberlicht%2BSchnittaxo%2BFassadenschnitt_RotSchwarz_Sondermass-594x1103_v2.pdf&raw=1",
-   "thumb": "thumbs/dcd47d5a59c267ee.webp",
-   "ar": 0.5385,
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a53537d0a4034a21b7c4/",
-   "x": 22535,
-   "y": 2450,
-   "w": 594,
-   "hp": true,
-   "moved": true,
-   "section": "Hängeplan"
-  },
-  {
    "id": "hp:1a25449c6d2:4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo+Schnitt_M1-50_RotSchwarz_Sondermass-594x1224_v2.pdf",
    "kind": "pdf",
    "title": "TIB Fassadenschnitt Schnittaxo+Schnitt M1-50 RotSchwarz Sondermass-594x1224 v2",
