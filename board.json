@@ -64799,6 +64799,18 @@
     "ar": 1.6031
    },
    "fmt": "A2"
+  },
+  {
+   "id": "ph:mxealauv",
+   "kind": "ph",
+   "title": "Bestandbilder",
+   "x": 23149,
+   "y": 1068,
+   "w": 1188,
+   "ar": 2.992,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
