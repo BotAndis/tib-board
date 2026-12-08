@@ -52489,7 +52489,7 @@
    "dl": "uploads/TIB_Pikto_B1_Zwei-Haeuser-zwei-Mitten_acryl_weiss_v2.png",
    "raw": "uploads/TIB_Pikto_B1_Zwei-Haeuser-zwei-Mitten_acryl_weiss_v2.png",
    "url": "uploads/TIB_Pikto_B1_Zwei-Haeuser-zwei-Mitten_acryl_weiss_v2.png",
-   "x": 24423,
+   "x": 24427,
    "y": 532,
    "w": 280,
    "moved": true,
@@ -52533,7 +52533,7 @@
    "dl": "uploads/TIB_Pikto_D6_Schnitt-durch-die-Mitte_riso_weiss_v2.png",
    "raw": "uploads/TIB_Pikto_D6_Schnitt-durch-die-Mitte_riso_weiss_v2.png",
    "url": "uploads/TIB_Pikto_D6_Schnitt-durch-die-Mitte_riso_weiss_v2.png",
-   "x": 24723,
+   "x": 24727,
    "y": 316,
    "w": 280,
    "moved": true,
@@ -52577,7 +52577,7 @@
    "dl": "uploads/TIB_Pikto_A5_Verbinden_riso_weiss_v3.png",
    "raw": "uploads/TIB_Pikto_A5_Verbinden_riso_weiss_v3.png",
    "url": "uploads/TIB_Pikto_A5_Verbinden_riso_weiss_v3.png",
-   "x": 24423,
+   "x": 24427,
    "y": 316,
    "w": 280,
    "moved": true,
@@ -52585,7 +52585,13 @@
    "ar": 1.5,
    "thumb": "uploads/thumbs/TIB_Pikto_A5_Verbinden_riso_weiss_v3.png.webp",
    "hp": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "ar": 1.5
+   }
   },
   {
    "id": "uploads/TIB_Pikto_C2a_Vorher-Nachher_papier_weiss_v2.png",
@@ -52596,7 +52602,7 @@
    "dl": "uploads/TIB_Pikto_C2a_Vorher-Nachher_papier_weiss_v2.png",
    "raw": "uploads/TIB_Pikto_C2a_Vorher-Nachher_papier_weiss_v2.png",
    "url": "uploads/TIB_Pikto_C2a_Vorher-Nachher_papier_weiss_v2.png",
-   "x": 24723,
+   "x": 24727,
    "y": 532,
    "w": 280,
    "moved": true,
