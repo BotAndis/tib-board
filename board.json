@@ -65137,6 +65137,33 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan"
+  },
+  {
+   "id": "hp:mz8wand04:4_Entwurf/Schnitte/kopie-mxec2ldk0/TIB_Schnitt-Staedtebau_A-A_M1-1000+1-500_v5.pdf",
+   "kind": "pdf",
+   "title": "TIB Schnitt-Staedtebau A-A M1-1000+1-500 v5",
+   "ext": "pdf",
+   "size": 2820381,
+   "date": "07.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_A-A_M1-1000%2B1-500_v5.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_A-A_M1-1000%2B1-500_v5.pdf&raw=1",
+   "thumb": "thumbs/8a0479d9c52473b2.webp",
+   "ar": 1.4139,
+   "dxf": [
+    {
+     "label": "DXF für Archicad",
+     "name": "TIB_Schnitt-Staedtebau_A-A_M1-1000+1-500_Archicad_v5.dxf",
+     "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_A-A_M1-1000%2B1-500_Archicad_v5.dxf&dl=1"
+    }
+   ],
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/87679c7516cb45e2a385/",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 19610,
+   "y": 7885,
+   "w": 420,
+   "upload": true
   }
  ]
 }
