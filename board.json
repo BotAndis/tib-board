@@ -56412,8 +56412,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23292,
-   "y": 7600,
+   "x": 23104,
+   "y": 7630,
    "w": 420
   },
   {
@@ -56431,8 +56431,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23732,
-   "y": 7600,
+   "x": 23544,
+   "y": 7630,
    "w": 420
   },
   {
@@ -56449,8 +56449,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23292,
-   "y": 7856,
+   "x": 23104,
+   "y": 7886,
    "w": 420
   },
   {
@@ -56468,8 +56468,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23732,
-   "y": 7856,
+   "x": 23544,
+   "y": 7886,
    "w": 420
   },
   {
@@ -62544,6 +62544,84 @@
     "w": 841,
     "ar": 1.4157
    }
+  },
+  {
+   "id": "hp:mz8wand20:4_Entwurf/Perspektiven/kopie-mxe7h7wa0/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-08.png",
+   "kind": "image",
+   "title": "TIB Perspektive Aussen Ecke-Neubau 2026-12-08",
+   "ext": "png",
+   "size": 69623937,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-08.png&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-08.png&raw=1",
+   "thumb": "thumbs/bc648a0654627173.webp",
+   "ar": 1.7778,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23103.5,
+   "y": 8234,
+   "w": 420,
+   "upload": true
+  },
+  {
+   "id": "hp:mz8wand21:up:Luca/2026-12-08_0421/kopie-mxe7h7wa1/TIB_Perspektive_Convo-Pit_weiss_2560.jpg",
+   "kind": "image",
+   "title": "TIB Perspektive Convo-Pit weiss 2560",
+   "ext": "jpg",
+   "size": 661114,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/d5701629044f484687f0/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d5701629044f484687f0/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d5701629044f484687f0/",
+   "thumb": "thumbs/up/cd7b8dd3961d7e1c.webp",
+   "ar": 1.7787,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23543.5,
+   "y": 8234,
+   "w": 420,
+   "upload": true
+  },
+  {
+   "id": "hp:mz8wand22:4_Entwurf/Perspektiven/kopie-mxe7h7wa2/TIB_Perspektive_Innenhof_2026-12-08.png",
+   "kind": "image",
+   "title": "TIB Perspektive Innenhof 2026-12-08",
+   "ext": "png",
+   "size": 62898635,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-08.png&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-08.png&raw=1",
+   "thumb": "thumbs/2e8bca330ebfe3a9.webp",
+   "ar": 1.7778,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23103.5,
+   "y": 8490.000000000002,
+   "w": 420,
+   "upload": true
+  },
+  {
+   "id": "hp:mz8wand23:up:Luca/2026-12-08_0421/kopie-mxe7h7wa3/TIB_Perspektive_Atrium_weiss_2560.jpg",
+   "kind": "image",
+   "title": "TIB Perspektive Atrium weiss 2560",
+   "ext": "jpg",
+   "size": 455927,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/aeb7a4429e314361811c/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/aeb7a4429e314361811c/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/aeb7a4429e314361811c/",
+   "thumb": "thumbs/up/5136a3205868935f.webp",
+   "ar": 1.7787,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan",
+   "x": 23543.5,
+   "y": 8490.000000000002,
+   "w": 420,
+   "upload": true
   }
  ]
 }
