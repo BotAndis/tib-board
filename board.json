@@ -56109,14 +56109,21 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf&raw=1",
    "thumb": "thumbs/a53a30f8b1b618b5.webp",
-   "ar": 1.8676,
+   "ar": 1.4141,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0e6388814a0f40749db1/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21968,
-   "y": 7642,
-   "w": 374
+   "x": 21926,
+   "y": 7531,
+   "w": 420,
+   "crop": {
+    "x": 0,
+    "y": 36,
+    "w": 420,
+    "ar": 1.8676
+   },
+   "fmt": "A3"
   },
   {
    "id": "hp:mz8wand04:4_Entwurf/Schnitte/TIB_Schnitt-Staedtebau_A-A_M1-1000+1-500_v5.pdf",
@@ -56489,8 +56496,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21938,
-   "y": 8116,
+   "x": 21318,
+   "y": 8118,
    "w": 405
   },
   {
@@ -56508,8 +56515,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21230,
-   "y": 8118,
+   "x": 21926,
+   "y": 8165,
    "w": 420,
    "crop": {
     "x": 0,
@@ -56534,8 +56541,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21238,
-   "y": 7775,
+   "x": 21926,
+   "y": 7848,
    "w": 420,
    "crop": {
     "x": 0,
