@@ -65121,6 +65121,45 @@
    "y": 639,
    "w": 594,
    "upload": true
+  },
+  {
+   "id": "hp:1a231d5406e:4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-451x911_v8.pdf",
+   "kind": "pdf",
+   "title": "TIB 06 Axo-explodiert Sondermass-451x911 v8",
+   "ext": "pdf",
+   "size": 3665618,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-451x911_v8.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_Sondermass-451x911_v8.pdf&raw=1",
+   "thumb": "thumbs/2f20c6a584fe8499.webp",
+   "ar": 0.4955,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7f58aaecc0c64cf7918e/",
+   "x": 17585,
+   "y": 1216,
+   "w": 318,
+   "req": "d2",
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan"
+  },
+  {
+   "id": "hp:auswahl-ohne-beschriftung:4_Entwurf/Layout/TIB_06_Axo-explodiert_ohne-Beschriftung_Sondermass-451x911_v1.pdf",
+   "kind": "pdf",
+   "title": "TIB 06 Axo-explodiert ohne Beschriftung Sondermass-451x911 v1",
+   "ext": "pdf",
+   "size": 3631916,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_ohne-Beschriftung_Sondermass-451x911_v1.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_06_Axo-explodiert_ohne-Beschriftung_Sondermass-451x911_v1.pdf&raw=1",
+   "thumb": "thumbs/337a0bab3eca29fc.webp",
+   "ar": 0.4955,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/24cbe7cf4b594de8874f/",
+   "x": 18781,
+   "y": 1262,
+   "w": 318,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan"
   }
  ]
 }
