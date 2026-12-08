@@ -64683,32 +64683,6 @@
    "upload": true
   },
   {
-   "id": "hp:mz8wand24:4_Entwurf/Piktogramme/kopie-mxeayitn1/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf",
-   "kind": "pdf",
-   "title": "Piktogramm 1 Streifen-zu-Paneelen M1-500",
-   "ext": "pdf",
-   "size": 7557262,
-   "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&raw=1",
-   "thumb": "thumbs/66ee76c34f21fe20.webp",
-   "ar": 3.818,
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/61e436a9a8c0471485bf/",
-   "hp": true,
-   "moved": true,
-   "section": "Hängeplan",
-   "x": 25302,
-   "y": 405,
-   "w": 287,
-   "crop": {
-    "x": 0,
-    "y": -2,
-    "w": 287,
-    "ar": 3.9711
-   },
-   "upload": true
-  },
-  {
    "id": "hp:mz8wand25:4_Entwurf/Piktogramme/kopie-mxeayitn2/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf",
    "kind": "pdf",
    "title": "Piktogramm 2 Axo Vorhang-Streifen M1-500 Fassade",
@@ -64837,8 +64811,8 @@
    "thumb": "thumbs/6e148f064f446051.webp",
    "ar": 0.7063,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2a081ea3b79644bf822c/",
-   "x": 23843,
-   "y": 2450,
+   "x": 25048,
+   "y": 513,
    "w": 594,
    "hp": true,
    "moved": true,
@@ -64881,32 +64855,6 @@
    "moved": true,
    "hp": true,
    "section": "Hängeplan"
-  },
-  {
-   "id": "hp:1a25449c6d2:4_Entwurf/Details/kopie-mxebamdn0/TIB_Fassadenschnitt_Schnittaxo+Schnitt_M1-50_RotSchwarz_Sondermass-594x1261_v1.pdf",
-   "kind": "pdf",
-   "title": "TIB Fassadenschnitt Schnittaxo+Schnitt M1-50 RotSchwarz Sondermass-594x1261 v1",
-   "ext": "pdf",
-   "size": 2059645,
-   "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo%2BSchnitt_M1-50_RotSchwarz_Sondermass-594x1261_v1.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo%2BSchnitt_M1-50_RotSchwarz_Sondermass-594x1261_v1.pdf&raw=1",
-   "thumb": "thumbs/b76fc85341441888.webp",
-   "ar": 0.4849,
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fcd21659b74748e78815/",
-   "x": 25478,
-   "y": 1068,
-   "w": 594,
-   "hp": true,
-   "moved": true,
-   "section": "Hängeplan",
-   "crop": {
-    "x": 0,
-    "y": -36,
-    "w": 594,
-    "ar": 0.4711
-   },
-   "upload": true
   }
  ]
 }
