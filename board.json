@@ -64925,8 +64925,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22581.980351055954,
-   "y": 406.49364417845504,
+   "x": 22536,
+   "y": 419,
    "w": 287,
    "crop": {
     "x": 0,
@@ -64961,6 +64961,19 @@
     "ar": 1.8676
    },
    "upload": true
+  },
+  {
+   "id": "ph:mxeb7si8",
+   "kind": "ph",
+   "title": "Platzhalter",
+   "fmt": "A1",
+   "x": 23219,
+   "y": 183,
+   "w": 841,
+   "ar": 1.4158,
+   "moved": true,
+   "hp": true,
+   "section": "Hängeplan"
   }
  ]
 }
