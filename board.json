@@ -57144,7 +57144,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 22054,
-   "y": 7654,
+   "y": 7621,
    "w": 287,
    "crop": {
     "x": 0,
@@ -57533,13 +57533,13 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&raw=1",
    "thumb": "thumbs/66ee76c34f21fe20.webp",
-   "ar": 4.0379,
+   "ar": 3.224719101123589,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/61e436a9a8c0471485bf/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
    "x": 22054,
-   "y": 8150,
+   "y": 8147,
    "w": 287,
    "crop": {
     "x": 0,
@@ -57564,7 +57564,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 22054,
-   "y": 8259,
+   "y": 8256,
    "w": 287,
    "crop": {
     "x": 0,
@@ -57589,7 +57589,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 22054,
-   "y": 7903,
+   "y": 7844,
    "w": 287,
    "crop": {
     "x": 0,
@@ -58092,8 +58092,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23020,
-   "y": 8892.000000000002,
+   "x": 23456,
+   "y": 9013,
    "w": 420
   },
   {
@@ -58111,8 +58111,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23020,
-   "y": 8575.000000000002,
+   "x": 23456,
+   "y": 8696,
    "w": 420
   },
   {
@@ -58412,8 +58412,8 @@
    "ar": 1.4175,
    "hp": true,
    "moved": true,
-   "x": 23020,
-   "y": 8259,
+   "x": 23456,
+   "y": 8380,
    "w": 420,
    "crop": {
     "x": 0,
