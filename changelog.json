@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-08T06:51:33+01:00",
+   "time": "2026-12-08T06:51:33+01:00",
+   "who": "andis",
+   "msg": "Schnitte West+Mitte und Ost v95s aus Modell v130 (Möbel der aktuellen Grundrisse), Schnitt-Blätter im Layout neu. Vorplatz-Muster aus der Axo im EG (v34 / Rot-Schwarz v25, Bodenbeläge v8) und im Lageplan (Entwurf v16, Vorplatz v17, Dachaufsicht v5); TIB_07 v8, TIB_08 v6, TIB_11 v15 / v14",
+   "files": []
+  },
+  {
    "id": "andis:2026-12-08T06:02:08+01:00",
    "time": "2026-12-08T06:02:08+01:00",
    "who": "andis",
