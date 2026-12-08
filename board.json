@@ -57361,8 +57361,8 @@
    "section": "Hängeplan",
    "hp": true,
    "moved": true,
-   "x": 23294,
-   "y": 8305,
+   "x": 22368,
+   "y": 7431,
    "w": 594
   },
   {
@@ -57418,8 +57418,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23293,
-   "y": 9166,
+   "x": 22371,
+   "y": 8104,
    "w": 594,
    "crop": {
     "x": 0,
@@ -64259,9 +64259,9 @@
    "kind": "ph",
    "title": "Axo",
    "x": 20956,
-   "y": 7600,
-   "w": 1390,
-   "ar": 1.6513,
+   "y": 7597,
+   "w": 1078,
+   "ar": 1.2805,
    "moved": true,
    "hp": true,
    "section": "Hängeplan"
