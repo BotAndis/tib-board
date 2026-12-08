@@ -56491,14 +56491,20 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&raw=1",
    "thumb": "thumbs/66ee76c34f21fe20.webp",
-   "ar": 3.9711,
+   "ar": 4.0379,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/61e436a9a8c0471485bf/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21318,
-   "y": 8118,
-   "w": 405
+   "x": 21988,
+   "y": 8158,
+   "w": 297,
+   "crop": {
+    "x": 0,
+    "y": -2,
+    "w": 297,
+    "ar": 3.9711
+   }
   },
   {
    "id": "hp:mz8wand25:4_Entwurf/Piktogramme/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf",
@@ -56516,7 +56522,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 21988,
-   "y": 8209,
+   "y": 8252,
    "w": 297,
    "crop": {
     "x": 0,
@@ -56536,21 +56542,21 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf&raw=1",
    "thumb": "thumbs/cf99c276a11739a1.webp",
-   "ar": 1.4141,
+   "ar": 1.4143,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/394d64526f2f48449b1f/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 21926,
-   "y": 7848,
-   "w": 420,
+   "x": 21988.000000000004,
+   "y": 7936.442736699538,
+   "w": 297,
    "crop": {
     "x": 0,
-    "y": 36,
-    "w": 420,
+    "y": 25,
+    "w": 297,
     "ar": 1.8676
    },
-   "fmt": "A3"
+   "fmt": "A4"
   },
   {
    "id": "ph:mz8wand27",
