@@ -56294,14 +56294,20 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v12.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v12.pdf&raw=1",
    "thumb": "thumbs/86a10044eaae8047.webp",
-   "ar": 1.4157,
+   "ar": 0.9988,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e8946fdc3923432989ca/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
    "x": 20095,
    "y": 7600,
-   "w": 841
+   "w": 841,
+   "crop": {
+    "x": 0,
+    "y": 124,
+    "w": 841,
+    "ar": 1.4157
+   }
   },
   {
    "id": "hp:mz8wand12:4_Entwurf/Layout/TIB_13_Schnitt-West_RotSchwarz_M1-200_Sondermass-841x285_v11.pdf",
@@ -62619,15 +62625,21 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v12.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_A1_v12.pdf&raw=1",
    "thumb": "thumbs/86a10044eaae8047.webp",
-   "ar": 1.4157,
+   "ar": 0.9991,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e8946fdc3923432989ca/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
    "x": 20095,
-   "y": 8234,
+   "y": 8462,
    "w": 841,
-   "upload": true
+   "upload": true,
+   "crop": {
+    "x": 0,
+    "y": 124,
+    "w": 841,
+    "ar": 1.4157
+   }
   }
  ]
 }
