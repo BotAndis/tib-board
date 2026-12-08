@@ -57752,14 +57752,20 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v3.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v3.pdf&raw=1",
    "thumb": "thumbs/05340d1051360044.webp",
-   "ar": 0.7064,
+   "ar": 0.728,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8285fe33efe04e8dbb4c/",
    "section": "Hängeplan",
    "hp": true,
    "moved": true,
-   "x": 22368,
-   "y": 7431,
-   "w": 594
+   "x": 22370,
+   "y": 7595,
+   "w": 594,
+   "crop": {
+    "x": 0,
+    "y": -25,
+    "w": 594,
+    "ar": 0.7064
+   }
   },
   {
    "id": "hp:mz8wand68:4_Entwurf/Axonometrie/TIB_Entwurf_Axo-SW-Umgebung_841x474_v16.pdf",
@@ -57809,17 +57815,17 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Fassadenschnitt%2BOberlicht_594x1682_RotSchwarz_v8.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Fassadenschnitt%2BOberlicht_594x1682_RotSchwarz_v8.pdf&raw=1",
    "thumb": "thumbs/5653e38bf1d7bedf.webp",
-   "ar": 0.5657,
+   "ar": 0.7129,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6762ab20adb74c8da748/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 20956,
-   "y": 8242,
+   "x": 22368,
+   "y": 8431,
    "w": 594,
    "crop": {
     "x": 0,
-    "y": -630,
+    "y": -847,
     "w": 594,
     "ar": 0.3536
    }
