@@ -57361,8 +57361,8 @@
    "section": "Hängeplan",
    "hp": true,
    "moved": true,
-   "x": 22412,
-   "y": 8265,
+   "x": 22668,
+   "y": 8963,
    "w": 594
   },
   {
@@ -57413,17 +57413,17 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Fassadenschnitt%2BOberlicht_594x1682_RotSchwarz_v8.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Fassadenschnitt%2BOberlicht_594x1682_RotSchwarz_v8.pdf&raw=1",
    "thumb": "thumbs/5653e38bf1d7bedf.webp",
-   "ar": 0.3731,
+   "ar": 0.3521,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6762ab20adb74c8da748/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23639,
-   "y": 9558,
+   "x": 23286,
+   "y": 8979,
    "w": 594,
    "crop": {
     "x": 0,
-    "y": -88,
+    "y": 7,
     "w": 594,
     "ar": 0.3536
    }
@@ -58092,8 +58092,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23456,
-   "y": 9013,
+   "x": 23900,
+   "y": 8268,
    "w": 420
   },
   {
@@ -58111,8 +58111,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23456,
-   "y": 8696,
+   "x": 23900,
+   "y": 7951,
    "w": 420
   },
   {
@@ -58412,8 +58412,8 @@
    "ar": 1.4175,
    "hp": true,
    "moved": true,
-   "x": 23456,
-   "y": 8380,
+   "x": 23900,
+   "y": 7635,
    "w": 420,
    "crop": {
     "x": 0,
