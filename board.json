@@ -59461,7 +59461,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 22535,
-   "y": 191,
+   "y": 187,
    "w": 287,
    "crop": {
     "x": 0,
@@ -59506,16 +59506,17 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22842,
-   "y": 191,
-   "w": 287,
+   "x": 22837,
+   "y": 187,
+   "w": 297,
    "crop": {
     "x": 0,
-    "y": 24,
-    "w": 287,
+    "y": 25,
+    "w": 297,
     "ar": 1.8676
    },
-   "upload": true
+   "upload": true,
+   "fmt": "A4"
   },
   {
    "id": "hp:1a20e028fd5:4_Entwurf/Layout/kopie-mxeayu4q0/TIB_04_Bestand-Nutzung+Bedarf_A3_v2.pdf",
@@ -59693,13 +59694,20 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9a631276c6084b40ba3f/",
    "section": "Hängeplan",
    "thumb": "thumbs/up/10f579b5810ea898.webp",
-   "ar": 1.3783,
+   "ar": 1.4143,
    "hp": true,
    "moved": true,
    "upload": true,
-   "x": 22842,
-   "y": 446,
-   "w": 287
+   "x": 22837,
+   "y": 445,
+   "w": 297,
+   "crop": {
+    "x": 4,
+    "y": 0,
+    "w": 289,
+    "ar": 1.3783
+   },
+   "fmt": "A4"
   },
   {
    "id": "up:Luca/2026-12-08_0458-2/Piktogramm_5_Axo_Rot-Gelb_M1-500.pdf",
