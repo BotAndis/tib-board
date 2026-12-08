@@ -57832,18 +57832,6 @@
    "hp": true,
    "section": "Hängeplan",
    "upload": true
-  },
-  {
-   "id": "ph:mxe0hmnx",
-   "kind": "ph",
-   "title": "Platzhalter",
-   "x": 21597,
-   "y": 191,
-   "w": 841,
-   "ar": 0.48961125906897773,
-   "moved": true,
-   "hp": true,
-   "section": "Hängeplan"
   }
  ]
 }
