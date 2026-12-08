@@ -57413,17 +57413,17 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Fassadenschnitt%2BOberlicht_594x1682_RotSchwarz_v8.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_Fassadenschnitt%2BOberlicht_594x1682_RotSchwarz_v8.pdf&raw=1",
    "thumb": "thumbs/5653e38bf1d7bedf.webp",
-   "ar": 0.7201,
+   "ar": 0.3731,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6762ab20adb74c8da748/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 22412,
-   "y": 8908,
+   "x": 23639,
+   "y": 9558,
    "w": 594,
    "crop": {
     "x": 0,
-    "y": -855,
+    "y": -88,
     "w": 594,
     "ar": 0.3536
    }
