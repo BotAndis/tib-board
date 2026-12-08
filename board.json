@@ -259,6 +259,13 @@
    "x": 5600,
    "y": -3260,
    "inbox": true
+  },
+  {
+   "id": "label:Varianten Details – Jan entscheidet",
+   "text": "Varianten Details – Jan entscheidet",
+   "x": 22535,
+   "y": 2200,
+   "moved": true
   }
  ],
  "items": [
@@ -64839,6 +64846,63 @@
    "y": 1374,
    "fmt": "A2",
    "upload": true
+  },
+  {
+   "id": "hp:1a25449c6d1:4_Entwurf/Details/TIB_Details_Oberlicht+Schnittaxo+Fassadenschnitt_RotSchwarz_Sondermass-594x1103_v2.pdf",
+   "kind": "pdf",
+   "title": "TIB Details Oberlicht+Schnittaxo+Fassadenschnitt RotSchwarz Sondermass-594x1103 v2",
+   "ext": "pdf",
+   "size": 2727920,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Details_Oberlicht%2BSchnittaxo%2BFassadenschnitt_RotSchwarz_Sondermass-594x1103_v2.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Details_Oberlicht%2BSchnittaxo%2BFassadenschnitt_RotSchwarz_Sondermass-594x1103_v2.pdf&raw=1",
+   "thumb": "thumbs/dcd47d5a59c267ee.webp",
+   "ar": 0.5385,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a53537d0a4034a21b7c4/",
+   "x": 22535,
+   "y": 2450,
+   "w": 594,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan"
+  },
+  {
+   "id": "hp:1a25449c6d2:4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo+Schnitt_M1-50_RotSchwarz_Sondermass-594x1261_v1.pdf",
+   "kind": "pdf",
+   "title": "TIB Fassadenschnitt Schnittaxo+Schnitt M1-50 RotSchwarz Sondermass-594x1261 v1",
+   "ext": "pdf",
+   "size": 2059645,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo%2BSchnitt_M1-50_RotSchwarz_Sondermass-594x1261_v1.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo%2BSchnitt_M1-50_RotSchwarz_Sondermass-594x1261_v1.pdf&raw=1",
+   "thumb": "thumbs/b76fc85341441888.webp",
+   "ar": 0.4711,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/fcd21659b74748e78815/",
+   "x": 23189,
+   "y": 2450,
+   "w": 594,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan"
+  },
+  {
+   "id": "hp:1a25449c6d3:4_Entwurf/Details/TIB_Oberlicht_Tragwerk+Details_RotSchwarz_A1_v1.pdf",
+   "kind": "pdf",
+   "title": "TIB Oberlicht Tragwerk+Details RotSchwarz A1 v1",
+   "ext": "pdf",
+   "size": 114546,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Oberlicht_Tragwerk%2BDetails_RotSchwarz_A1_v1.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Oberlicht_Tragwerk%2BDetails_RotSchwarz_A1_v1.pdf&raw=1",
+   "thumb": "thumbs/6e148f064f446051.webp",
+   "ar": 0.7063,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2a081ea3b79644bf822c/",
+   "x": 23843,
+   "y": 2450,
+   "w": 594,
+   "hp": true,
+   "moved": true,
+   "section": "Hängeplan"
   }
  ]
 }
