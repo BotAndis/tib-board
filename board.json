@@ -57343,31 +57343,6 @@
    "req": "t1"
   },
   {
-   "id": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_weiss_v2.png",
-   "kind": "image",
-   "title": "TIB Pikto D1 Die-Mittelspur riso weiss v2",
-   "ext": "png",
-   "size": 1801075,
-   "dl": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_weiss_v2.png",
-   "raw": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_weiss_v2.png",
-   "url": "uploads/TIB_Pikto_D1_Die-Mittelspur_riso_weiss_v2.png",
-   "x": 18180,
-   "y": 639,
-   "w": 305,
-   "moved": true,
-   "upload": true,
-   "ar": 1.2658,
-   "thumb": "uploads/thumbs/TIB_Pikto_D1_Die-Mittelspur_riso_weiss_v2.png.webp",
-   "hp": true,
-   "section": "Hängeplan",
-   "crop": {
-    "x": -32,
-    "y": 0,
-    "w": 361,
-    "ar": 1.5
-   }
-  },
-  {
    "id": "hp:1a253e73927:4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_Sondermass-841x842_v14.pdf",
    "kind": "pdf",
    "title": "TIB 14 Ansichten RotSchwarz M1-200 Sondermass-841x842 v14",
@@ -64714,6 +64689,32 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
+  },
+  {
+   "id": "hp:mz9wand20:up:Luca/2026-12-08_0458-2/kopie-mxeagggf0/Piktogramm_5_Axo_Rot-Gelb_M1-500.pdf",
+   "kind": "pdf",
+   "title": "Piktogramm 5 Axo Rot-Gelb M1-500",
+   "ext": "pdf",
+   "size": 5803507,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/ce1a1ecc39e94729bc33/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ce1a1ecc39e94729bc33/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/ce1a1ecc39e94729bc33/",
+   "section": "Hängeplan",
+   "thumb": "thumbs/up/710c81bf2ef33436.webp",
+   "ar": 1.2903,
+   "hp": true,
+   "moved": true,
+   "x": 18181,
+   "y": 639,
+   "w": 304,
+   "upload": true,
+   "crop": {
+    "x": 0,
+    "y": 45,
+    "w": 304,
+    "ar": 1.8771
+   }
   }
  ]
 }
