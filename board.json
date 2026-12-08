@@ -57443,8 +57443,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23095,
-   "y": 7630,
+   "x": 23020,
+   "y": 7635,
    "w": 420,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/1feef253a718407c8d7c/"
   },
@@ -57462,8 +57462,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23535,
-   "y": 7630,
+   "x": 23460,
+   "y": 7635,
    "w": 420,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d52e07bfbeb94513be9a/"
   },
@@ -57481,8 +57481,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23095,
-   "y": 7912,
+   "x": 23020,
+   "y": 7917,
    "w": 420,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/7488d52870a640af9543/"
   },
@@ -57500,8 +57500,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23535,
-   "y": 7912,
+   "x": 23460,
+   "y": 7917,
    "w": 420,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0203927fa703453ab007/"
   },
@@ -58095,8 +58095,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23511,
-   "y": 9007,
+   "x": 23456,
+   "y": 9112,
    "w": 420
   },
   {
@@ -58114,8 +58114,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23071,
-   "y": 9007,
+   "x": 23019,
+   "y": 9112,
    "w": 420
   },
   {
@@ -58415,8 +58415,8 @@
    "ar": 1.4175,
    "hp": true,
    "moved": true,
-   "x": 23062,
-   "y": 8300,
+   "x": 23019,
+   "y": 8479,
    "w": 869,
    "crop": {
     "x": 0,
