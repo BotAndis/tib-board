@@ -64937,39 +64937,13 @@
    "upload": true
   },
   {
-   "id": "hp:mz8wand26:4_Entwurf/Piktogramme/kopie-mxeayitn3/kopie-mxeb6oze0/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf",
-   "kind": "pdf",
-   "title": "Piktogramm 3 Axo Freiflaechen M1-500",
-   "ext": "pdf",
-   "size": 510793,
-   "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf&raw=1",
-   "thumb": "thumbs/cf99c276a11739a1.webp",
-   "ar": 1.1643,
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/394d64526f2f48449b1f/",
-   "hp": true,
-   "moved": true,
-   "section": "Hängeplan",
-   "x": 22842,
-   "y": 414,
-   "w": 287,
-   "crop": {
-    "x": 0,
-    "y": 67,
-    "w": 287,
-    "ar": 1.8676
-   },
-   "upload": true
-  },
-  {
    "id": "ph:mxeb7si8",
    "kind": "ph",
    "title": "Platzhalter",
-   "x": 22841.80703330613,
-   "y": 420.0351137557741,
+   "x": 22841,
+   "y": 419,
    "w": 288,
-   "ar": 0.4848,
+   "ar": 1.1947,
    "moved": true,
    "hp": true,
    "section": "Hängeplan"
