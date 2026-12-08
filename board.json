@@ -4021,7 +4021,7 @@
    ],
    "ar": 2,
    "section": "Entwurf · Layout",
-   "x": 9540.0,
+   "x": 9540,
    "y": 2790,
    "w": 600
   },
@@ -11202,7 +11202,7 @@
     }
    ],
    "section": "Entwurf · Layout",
-   "x": 10180.0,
+   "x": 10180,
    "y": 2790,
    "w": 300
   },
@@ -11356,7 +11356,7 @@
      "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/7_Referenzen/Raumpilot/Raumpilot-Wohnen.pdf&dl=1",
      "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/7_Referenzen/Raumpilot/Raumpilot-Wohnen.pdf&raw=1",
      "thumb": "thumbs/9daa621a3f70c326.webp",
-     "ar": 1.0,
+     "ar": 1,
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/c2fc0e1fd1644c149115/"
     },
     {
@@ -11369,7 +11369,7 @@
      "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/7_Referenzen/Raumpilot/Raumpilot-Arbeiten.pdf&dl=1",
      "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/7_Referenzen/Raumpilot/Raumpilot-Arbeiten.pdf&raw=1",
      "thumb": "thumbs/b1c6287d9932b7bb.webp",
-     "ar": 1.0,
+     "ar": 1,
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e6a599e6bb1743b08516/"
     },
     {
@@ -11382,7 +11382,7 @@
      "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/7_Referenzen/Raumpilot/Raumpilot-Lernen.pdf&dl=1",
      "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/7_Referenzen/Raumpilot/Raumpilot-Lernen.pdf&raw=1",
      "thumb": "thumbs/d53cfe886663d62c.webp",
-     "ar": 1.0,
+     "ar": 1,
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/46ac9cd6664f49cd8faa/"
     },
     {
@@ -11395,7 +11395,7 @@
      "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/7_Referenzen/Raumpilot/Raumpilot-Grundlagen.pdf&dl=1",
      "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/7_Referenzen/Raumpilot/Raumpilot-Grundlagen.pdf&raw=1",
      "thumb": "thumbs/286588ca5c0a1d22.webp",
-     "ar": 1.0,
+     "ar": 1,
      "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0e546be7f10b4b089827/"
     }
    ],
@@ -12661,7 +12661,7 @@
    "thumb": "thumbs/106d00ae36f69a75.webp",
    "ar": 0.7069,
    "section": "Entwurf · Grundrisse",
-   "x": 9540.0,
+   "x": 9540,
    "y": 17340,
    "w": 212
   },
@@ -47427,7 +47427,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/2_Bestand_eigene-Pl%C3%A4ne/Detail_Dach-Innenhof/TIB_Detail2_M1-25_Schnitt%2BGrundriss_v3.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/2_Bestand_eigene-Pl%C3%A4ne/Detail_Dach-Innenhof/TIB_Detail2_M1-25_Schnitt%2BGrundriss_v3.pdf&raw=1",
    "thumb": "thumbs/28db6cba056d847c.webp",
-   "ar": 1.0,
+   "ar": 1,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/775f160cb7f84a848cd4/",
    "section": "Details",
    "x": 1056.63,
@@ -47502,7 +47502,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/2_Bestand_eigene-Pl%C3%A4ne/Detail_Dach-Innenhof/TIB_Detail2_M1-50_Schnitt%2BGrundriss_v6.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/2_Bestand_eigene-Pl%C3%A4ne/Detail_Dach-Innenhof/TIB_Detail2_M1-50_Schnitt%2BGrundriss_v6.pdf&raw=1",
    "thumb": "thumbs/58d9bf7a9f0c2fc1.webp",
-   "ar": 1.0,
+   "ar": 1,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5bb4f0224c9b482abfdd/",
    "section": "Details",
    "x": 2029.0900000000001,
@@ -47801,7 +47801,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_Archicad_v1.dxf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_Archicad_v1.dxf&raw=1",
    "section": "Entwurf · Details",
-   "x": 9540.0,
+   "x": 9540,
    "y": 33830,
    "w": 300
   },
@@ -47815,7 +47815,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.dxf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_v1.dxf&raw=1",
    "section": "Entwurf · Details",
-   "x": 9880.0,
+   "x": 9880,
    "y": 33830,
    "w": 300
   },
@@ -47844,7 +47844,7 @@
    ],
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/73e9a6a9f9ff4075896b/",
    "section": "Entwurf · Details",
-   "x": 10220.0,
+   "x": 10220,
    "y": 33830,
    "w": 848
   },
@@ -49604,7 +49604,7 @@
    ],
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f5d42ff6dcae416d8483/",
    "section": "Raumprogramm",
-   "x": 340.0,
+   "x": 340,
    "y": 44560,
    "w": 425
   },
@@ -49937,7 +49937,7 @@
      "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/3_Bestand_Fotos/Fassade/w7_11.jpg&dl=1",
      "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/3_Bestand_Fotos/Fassade/w7_11.jpg&raw=1",
      "thumb": "thumbs/c9e1d994cd8df1f6.webp",
-     "ar": 2.0
+     "ar": 2
     },
     {
      "id": "3_Bestand_Fotos/Fassade/g25_00.png",
@@ -51836,7 +51836,7 @@
     }
    ],
    "section": "Fotos",
-   "x": 640.0,
+   "x": 640,
    "y": 45490,
    "w": 600
   },
@@ -52087,7 +52087,7 @@
     }
    ],
    "section": "Fotos",
-   "x": 1280.0,
+   "x": 1280,
    "y": 45490,
    "w": 600
   },
@@ -52494,7 +52494,7 @@
     }
    ],
    "section": "Fotos",
-   "x": 1920.0,
+   "x": 1920,
    "y": 45490,
    "w": 600
   },
@@ -52613,7 +52613,7 @@
     }
    ],
    "section": "Fotos",
-   "x": 2560.0,
+   "x": 2560,
    "y": 45490,
    "w": 600
   },
@@ -52672,7 +52672,7 @@
     }
    ],
    "section": "Fotos",
-   "x": 3200.0,
+   "x": 3200,
    "y": 45490,
    "w": 600
   },
@@ -52743,7 +52743,7 @@
     }
    ],
    "section": "Fotos",
-   "x": 3840.0,
+   "x": 3840,
    "y": 45490,
    "w": 600
   },
@@ -53277,7 +53277,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX-NEA%20DXF.xml&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX-NEA%20DXF.xml&raw=1",
    "section": "Vorlagen · Archicad",
-   "x": 340.0,
+   "x": 340,
    "y": 47650,
    "w": 300
   },
@@ -53291,7 +53291,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX_NEA.tpl&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/8_Vorlagen/Archicad/CX_NEA.tpl&raw=1",
    "section": "Vorlagen · Archicad",
-   "x": 680.0,
+   "x": 680,
    "y": 47650,
    "w": 300
   },
@@ -53320,7 +53320,7 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/6_3D-Druck/Bestand_M1-500/druck%20bestand%20tib%20getrennt.stl&raw=1",
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/05b34aed64764d94b33a/",
    "section": "3D-Druck · Bestand",
-   "x": 340.0,
+   "x": 340,
    "y": 48580,
    "w": 300
   },
@@ -53335,7 +53335,7 @@
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/6_3D-Druck/Bestand_M1-500/TIB_Druck_1zu500_mm.stl&raw=1",
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/32be4ce2d8f9463c92dc/",
    "section": "3D-Druck · Bestand",
-   "x": 680.0,
+   "x": 680,
    "y": 48580,
    "w": 300
   },
@@ -56736,7 +56736,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/5_3D-Modelle/Entwurf_Detailmodell/%C3%84ltere%20Versionen/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v121.3dm&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/5_3D-Modelle/Entwurf_Detailmodell/%C3%84ltere%20Versionen/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v121.3dm&raw=1",
    "section": "Neu / unsortiert",
-   "x": 340.0,
+   "x": 340,
    "y": 49510,
    "w": 300
   },
@@ -58472,8 +58472,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23020,
-   "y": 8832,
+   "x": 23460,
+   "y": 8799,
    "w": 420
   },
   {
@@ -58492,7 +58492,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 23020,
-   "y": 8515,
+   "y": 8799,
    "w": 420
   },
   {
@@ -58789,12 +58789,12 @@
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4931a9191f754334849a/",
    "section": "Hängeplan",
    "thumb": "thumbs/up/e15e62974aab3160.webp",
-   "ar": 1.4175,
+   "ar": 2.9025,
    "hp": true,
    "moved": true,
    "x": 23020,
-   "y": 8199,
-   "w": 420,
+   "y": 8483,
+   "w": 860,
    "crop": {
     "x": 0,
     "y": 0,
@@ -60292,7 +60292,7 @@
      "inbox": "luca",
      "section": "Upload · Luca",
      "thumb": "thumbs/up/80868128e78f7eea.webp",
-     "ar": 1.0,
+     "ar": 1,
      "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu"
     },
     {
