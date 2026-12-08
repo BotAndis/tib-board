@@ -57596,8 +57596,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17987,
-   "y": 7917,
+   "x": 18362,
+   "y": 8049,
    "w": 420
   },
   {
@@ -64716,4 +64716,4 @@
    "section": "Changelog"
   }
  ]
-}
+}
