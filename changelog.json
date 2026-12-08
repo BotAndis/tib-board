@@ -1,6 +1,58 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-08T07:55:52+01:00",
+   "time": "2026-12-08T07:55:52+01:00",
+   "who": "andis",
+   "msg": "Pikto B2 v4 im Kachelformat des Fassaden-Piktos: Lautstärke-Leiste größer, Pfeil nach unten, Geschosse tiefer",
+   "files": [
+    {
+     "name": "TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v4.png",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0755/TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v4.png",
+     "size": 626932,
+     "kind": "image",
+     "key": "tib_pikto_b2_nach-oben-ruhiger_linie-ohne-treppen.png",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9a631276c6084b40ba3f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/9a631276c6084b40ba3f/?dl=1",
+     "thumb": "thumbs/up/10f579b5810ea898.webp",
+     "ar": 1.3783
+    },
+    {
+     "name": "TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v4.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0755/TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v4.pdf",
+     "size": 3078,
+     "kind": "pdf",
+     "key": "tib_pikto_b2_nach-oben-ruhiger_linie-ohne-treppen.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e1d647c0ee4849049b00/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e1d647c0ee4849049b00/?dl=1",
+     "thumb": "thumbs/up/84eb449200dc8d89.webp",
+     "ar": 1.3784
+    },
+    {
+     "name": "TIB_Pikto_B2_Nach-oben-ruhiger_linie_v4.png",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0755/TIB_Pikto_B2_Nach-oben-ruhiger_linie_v4.png",
+     "size": 661856,
+     "kind": "image",
+     "key": "tib_pikto_b2_nach-oben-ruhiger_linie.png",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8bda58f711ff46ba93a4/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/8bda58f711ff46ba93a4/?dl=1",
+     "thumb": "thumbs/up/605c7907bd00be9e.webp",
+     "ar": 1.3783
+    },
+    {
+     "name": "TIB_Pikto_B2_Nach-oben-ruhiger_linie_v4.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0755/TIB_Pikto_B2_Nach-oben-ruhiger_linie_v4.pdf",
+     "size": 3769,
+     "kind": "pdf",
+     "key": "tib_pikto_b2_nach-oben-ruhiger_linie.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bbc242aaaa4445a0834f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/bbc242aaaa4445a0834f/?dl=1",
+     "thumb": "thumbs/up/a10f9ae7e2a34610.webp",
+     "ar": 1.3784
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-08T07:50:11+01:00",
    "time": "2026-12-08T07:50:11+01:00",
    "who": "andis",
