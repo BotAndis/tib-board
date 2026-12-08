@@ -106,67 +106,6 @@
    ]
   },
   {
-   "id": "luca:2026-12-08T03:04:12+01:00",
-   "time": "2026-12-08T03:04:12+01:00",
-   "who": "luca",
-   "msg": "Piktogramme 1-4 in M 1:500: Vorhang Streifen->Paneele (vorher 1:300, Linienstaerken gleich), Axo Vorhang, Freiflaechen (60515C), Durchwegung EG-Boden (597D7C, gestrichelt)",
-   "files": [
-    {
-     "name": "Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf",
-     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-08_0304/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf",
-     "size": 7557262,
-     "kind": "pdf",
-     "key": "piktogramm_1_streifen-zu-paneelen_m1.pdf",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/618889647038438cb263/",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/618889647038438cb263/?dl=1",
-     "thumb": "thumbs/up/1942e0bea4560213.webp",
-     "ar": 3.9711
-    },
-    {
-     "name": "Piktogramm_1_Streifen-zu-Paneelen_M1-500.dxf",
-     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-08_0304/Piktogramm_1_Streifen-zu-Paneelen_M1-500.dxf",
-     "size": 14636220,
-     "kind": "file",
-     "key": "piktogramm_1_streifen-zu-paneelen_m1.dxf",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0175b1f962234637b7ef/",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/0175b1f962234637b7ef/?dl=1"
-    },
-    {
-     "name": "Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf",
-     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-08_0304/Piktogramm_2_Axo_Vorhang-Streifen_M1-500_Fassade.pdf",
-     "size": 4264946,
-     "kind": "pdf",
-     "key": "piktogramm_2_axo_vorhang-streifen_m1-500_fassade.pdf",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8f903705f43a4e838791/",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/8f903705f43a4e838791/?dl=1",
-     "thumb": "thumbs/up/310183e6c0c6df2e.webp",
-     "ar": 1.8364
-    },
-    {
-     "name": "Piktogramm_3_Axo_Freiflaechen_M1-500.pdf",
-     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-08_0304/Piktogramm_3_Axo_Freiflaechen_M1-500.pdf",
-     "size": 510793,
-     "kind": "pdf",
-     "key": "piktogramm_3_axo_freiflaechen_m1.pdf",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d917766c88ae47069365/",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/d917766c88ae47069365/?dl=1",
-     "thumb": "thumbs/up/5baa5ced75858718.webp",
-     "ar": 1.8676
-    },
-    {
-     "name": "Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf",
-     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-08_0304/Piktogramm_4_Axo_Verkehrsflaechen_M1-500.pdf",
-     "size": 511709,
-     "kind": "pdf",
-     "key": "piktogramm_4_axo_verkehrsflaechen_m1.pdf",
-     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0b3bbbcbcc0a4d86b50d/",
-     "dl": "https://seafile.cloud.uni-hannover.de/f/0b3bbbcbcc0a4d86b50d/?dl=1",
-     "thumb": "thumbs/up/370764d45371ddb9.webp",
-     "ar": 1.8676
-    }
-   ]
-  },
-  {
    "id": "luca:2026-12-08T03:00:13+01:00",
    "time": "2026-12-08T03:00:13+01:00",
    "who": "luca",
