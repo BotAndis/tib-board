@@ -57237,8 +57237,8 @@
    "thumb": "thumbs/722801e30beff8d3.webp",
    "ar": 0.9991,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/bd5128d5a3d749e28023/",
-   "x": 20338,
-   "y": 201,
+   "x": 20346,
+   "y": 199,
    "w": 841,
    "req": "p4",
    "hp": true,
@@ -57282,15 +57282,21 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_13_Schnitte_RotSchwarz_M1-200_Sondermass-841x842_v17.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_13_Schnitte_RotSchwarz_M1-200_Sondermass-841x842_v17.pdf&raw=1",
    "thumb": "thumbs/2a15d9e054689ad8.webp",
-   "ar": 0.9991,
+   "ar": 0.6816,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2800062eac3a458fafc7/",
    "x": 20338,
-   "y": 1063,
+   "y": 671,
    "w": 841,
    "req": "p3",
    "hp": true,
    "moved": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "crop": {
+    "x": 0,
+    "y": 392,
+    "w": 841,
+    "ar": 0.9991
+   }
   },
   {
    "id": "hp:mz8wand01:4_Entwurf/Layout/TIB_00_Projektbeschreibung_Platzhalter_v1.pdf",
