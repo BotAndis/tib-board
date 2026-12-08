@@ -56831,7 +56831,7 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23922,
+   "x": 23149,
    "y": 1485,
    "fmt": "A2"
   },
@@ -56851,7 +56851,7 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 24536,
+   "x": 23931,
    "y": 1485,
    "fmt": "A2"
   },
@@ -64726,15 +64726,22 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_10_Perspektiven-4er-Rand-gleich_Sondermass-869x531_v4.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_10_Perspektiven-4er-Rand-gleich_Sondermass-869x531_v4.pdf&raw=1",
    "thumb": "thumbs/ae8ba3f9821c6d99.webp",
-   "ar": 1.6365,
+   "ar": 1.4158,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/30e2090ed2ef4a9f9f65/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23149,
+   "x": 23311,
    "y": 191,
-   "w": 1376,
-   "upload": true
+   "w": 841,
+   "upload": true,
+   "crop": {
+    "x": 0,
+    "y": 40,
+    "w": 841,
+    "ar": 1.6365
+   },
+   "fmt": "A1"
   }
  ]
 }
