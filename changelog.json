@@ -1,6 +1,58 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-08T07:35:39+01:00",
+   "time": "2026-12-08T07:35:39+01:00",
+   "who": "andis",
+   "msg": "Pikto B2 Nach oben ruhiger im Linienstil von Lucas Piktos, mit Treppen (Ruheräume) und ohne Treppen",
+   "files": [
+    {
+     "name": "TIB_Pikto_B2_Nach-oben-ruhiger_linie_v2.png",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0735-2/TIB_Pikto_B2_Nach-oben-ruhiger_linie_v2.png",
+     "size": 836288,
+     "kind": "image",
+     "key": "tib_pikto_b2_nach-oben-ruhiger_linie.png",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b1ae68b0559b49038a61/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/b1ae68b0559b49038a61/?dl=1",
+     "thumb": "thumbs/up/a0501fbac7ebec5c.webp",
+     "ar": 1.2162
+    },
+    {
+     "name": "TIB_Pikto_B2_Nach-oben-ruhiger_linie_v2.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0735-2/TIB_Pikto_B2_Nach-oben-ruhiger_linie_v2.pdf",
+     "size": 3031,
+     "kind": "pdf",
+     "key": "tib_pikto_b2_nach-oben-ruhiger_linie.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/57e8b426415f476abb91/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/57e8b426415f476abb91/?dl=1",
+     "thumb": "thumbs/up/96e68738a3ae4458.webp",
+     "ar": 1.2155
+    },
+    {
+     "name": "TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v2.png",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0735-2/TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v2.png",
+     "size": 788805,
+     "kind": "image",
+     "key": "tib_pikto_b2_nach-oben-ruhiger_linie-ohne-treppen.png",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/00b3b6766e3f404e8b66/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/00b3b6766e3f404e8b66/?dl=1",
+     "thumb": "thumbs/up/85b7db9435e3404c.webp",
+     "ar": 1.2162
+    },
+    {
+     "name": "TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v2.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-08_0735-2/TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v2.pdf",
+     "size": 2334,
+     "kind": "pdf",
+     "key": "tib_pikto_b2_nach-oben-ruhiger_linie-ohne-treppen.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e12680a427d64a4b8043/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e12680a427d64a4b8043/?dl=1",
+     "thumb": "thumbs/up/812a1afb53425c2d.webp",
+     "ar": 1.2155
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-08T06:51:33+01:00",
    "time": "2026-12-08T06:51:33+01:00",
    "who": "andis",
