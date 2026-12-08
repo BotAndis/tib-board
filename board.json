@@ -56754,14 +56754,20 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_16_Schnitt-Staedtebau_A-A_M1-500_Sondermass-594x236_v1.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_16_Schnitt-Staedtebau_A-A_M1-500_Sondermass-594x236_v1.pdf&raw=1",
    "thumb": "thumbs/61d6b9919bdb49e0.webp",
-   "ar": 2.5169,
+   "ar": 1.2896,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8c666f174b4546ed870d/",
    "x": 18505,
-   "y": 639,
+   "y": 414,
    "w": 594,
    "hp": true,
    "moved": true,
-   "section": "Hängeplan"
+   "section": "Hängeplan",
+   "crop": {
+    "x": 0,
+    "y": 225,
+    "w": 594,
+    "ar": 2.5169
+   }
   },
   {
    "id": "hp:1a253e73928:4_Entwurf/Layout/TIB_13_Schnitte_RotSchwarz_M1-200_Sondermass-841x842_v16.pdf",
