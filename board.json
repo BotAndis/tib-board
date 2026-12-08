@@ -57144,7 +57144,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 22054,
-   "y": 7621,
+   "y": 7600,
    "w": 287,
    "crop": {
     "x": 0,
@@ -57533,13 +57533,13 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Piktogramme/Piktogramm_1_Streifen-zu-Paneelen_M1-500.pdf&raw=1",
    "thumb": "thumbs/66ee76c34f21fe20.webp",
-   "ar": 3.2247,
+   "ar": 3.818,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/61e436a9a8c0471485bf/",
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
    "x": 22054,
-   "y": 8150,
+   "y": 8122,
    "w": 287,
    "crop": {
     "x": 0,
@@ -57564,7 +57564,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 22054,
-   "y": 8259,
+   "y": 8239,
    "w": 287,
    "crop": {
     "x": 0,
@@ -57589,7 +57589,7 @@
    "moved": true,
    "section": "Hängeplan",
    "x": 22054,
-   "y": 7878,
+   "y": 7849.876766673511,
    "w": 287,
    "crop": {
     "x": 0,
@@ -58066,8 +58066,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23900,
-   "y": 8268,
+   "x": 23020,
+   "y": 8832,
    "w": 420
   },
   {
@@ -58085,8 +58085,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23900,
-   "y": 7951,
+   "x": 23020,
+   "y": 8515,
    "w": 420
   },
   {
@@ -58386,8 +58386,8 @@
    "ar": 1.4175,
    "hp": true,
    "moved": true,
-   "x": 23900,
-   "y": 7635,
+   "x": 23020,
+   "y": 8199,
    "w": 420,
    "crop": {
     "x": 0,
@@ -64257,11 +64257,11 @@
   {
    "id": "ph:mxe96twx",
    "kind": "ph",
-   "title": "Axo",
+   "title": "Perpsktivische schnitt",
    "x": 20956,
-   "y": 7597,
+   "y": 7600,
    "w": 1078,
-   "ar": 1.2805,
+   "ar": 1.2851,
    "moved": true,
    "hp": true,
    "section": "Hängeplan"
