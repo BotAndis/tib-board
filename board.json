@@ -64720,6 +64720,32 @@
    "y": 1248,
    "w": 1211,
    "upload": true
+  },
+  {
+   "id": "hp:mz9wand04:4_Entwurf/Details/kopie-mxeaxsyx0/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v3.pdf",
+   "kind": "pdf",
+   "title": "TIB Fassadenschnitt Schnittaxo M1-50 RotSchwarz v3",
+   "ext": "pdf",
+   "size": 205754,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v3.pdf&dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Details/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v3.pdf&raw=1",
+   "thumb": "thumbs/05340d1051360044.webp",
+   "ar": 0.728,
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/8285fe33efe04e8dbb4c/",
+   "section": "Hängeplan",
+   "hp": true,
+   "moved": true,
+   "x": 22149,
+   "y": 7930,
+   "w": 594,
+   "crop": {
+    "x": 0,
+    "y": -25,
+    "w": 594,
+    "ar": 0.7064
+   },
+   "upload": true
   }
  ]
 }
