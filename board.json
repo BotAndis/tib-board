@@ -56140,7 +56140,7 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 17867,
+   "x": 17987,
    "y": 7917,
    "w": 420
   },
@@ -56166,8 +56166,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 18307,
-   "y": 7917,
+   "x": 17377,
+   "y": 8337,
    "w": 420
   },
   {
@@ -57019,8 +57019,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23544,
-   "y": 9007,
+   "x": 22494,
+   "y": 9427,
    "w": 420
   },
   {
@@ -57038,8 +57038,8 @@
    "hp": true,
    "moved": true,
    "section": "Hängeplan",
-   "x": 23104,
-   "y": 9007,
+   "x": 22054,
+   "y": 9427,
    "w": 420
   },
   {
@@ -62536,84 +62536,6 @@
    "w": 841
   },
   {
-   "id": "hp:mz8wand20:4_Entwurf/Perspektiven/kopie-mxe7h7wa0/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-08.png",
-   "kind": "image",
-   "title": "TIB Perspektive Aussen Ecke-Neubau 2026-12-08",
-   "ext": "png",
-   "size": 69623937,
-   "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-08.png&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Aussen_Ecke-Neubau_2026-12-08.png&raw=1",
-   "thumb": "thumbs/bc648a0654627173.webp",
-   "ar": 1.7778,
-   "hp": true,
-   "moved": true,
-   "section": "Hängeplan",
-   "x": 23104,
-   "y": 8142,
-   "w": 420,
-   "upload": true
-  },
-  {
-   "id": "hp:mz8wand21:up:Luca/2026-12-08_0421/kopie-mxe7h7wa1/TIB_Perspektive_Convo-Pit_weiss_2560.jpg",
-   "kind": "image",
-   "title": "TIB Perspektive Convo-Pit weiss 2560",
-   "ext": "jpg",
-   "size": 661114,
-   "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/d5701629044f484687f0/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d5701629044f484687f0/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d5701629044f484687f0/",
-   "thumb": "thumbs/up/cd7b8dd3961d7e1c.webp",
-   "ar": 1.7787,
-   "hp": true,
-   "moved": true,
-   "section": "Hängeplan",
-   "x": 23544,
-   "y": 8142,
-   "w": 420,
-   "upload": true
-  },
-  {
-   "id": "hp:mz8wand22:4_Entwurf/Perspektiven/kopie-mxe7h7wa2/TIB_Perspektive_Innenhof_2026-12-08.png",
-   "kind": "image",
-   "title": "TIB Perspektive Innenhof 2026-12-08",
-   "ext": "png",
-   "size": 62898635,
-   "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-08.png&dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Perspektiven/TIB_Perspektive_Innenhof_2026-12-08.png&raw=1",
-   "thumb": "thumbs/2e8bca330ebfe3a9.webp",
-   "ar": 1.7778,
-   "hp": true,
-   "moved": true,
-   "section": "Hängeplan",
-   "x": 23104,
-   "y": 8398,
-   "w": 420,
-   "upload": true
-  },
-  {
-   "id": "hp:mz8wand23:up:Luca/2026-12-08_0421/kopie-mxe7h7wa3/TIB_Perspektive_Atrium_weiss_2560.jpg",
-   "kind": "image",
-   "title": "TIB Perspektive Atrium weiss 2560",
-   "ext": "jpg",
-   "size": 455927,
-   "date": "08.12.2026",
-   "dl": "https://seafile.cloud.uni-hannover.de/f/aeb7a4429e314361811c/?dl=1",
-   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/aeb7a4429e314361811c/",
-   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/aeb7a4429e314361811c/",
-   "thumb": "thumbs/up/5136a3205868935f.webp",
-   "ar": 1.7787,
-   "hp": true,
-   "moved": true,
-   "section": "Hängeplan",
-   "x": 23544,
-   "y": 8398,
-   "w": 420,
-   "upload": true
-  },
-  {
    "id": "hp:mz9wand10:uploads/TIB_Pikto_A5_Verbinden_riso_weiss_v3.png",
    "kind": "image",
    "title": "TIB Pikto A5 Verbinden riso weiss v3",
@@ -62761,8 +62683,8 @@
    "ar": 1.8771,
    "hp": true,
    "moved": true,
-   "x": 20956,
-   "y": 8212,
+   "x": 17566,
+   "y": 7960,
    "w": 304
   },
   {
@@ -62781,8 +62703,8 @@
    "hp": true,
    "moved": true,
    "x": 23104,
-   "y": 8654,
-   "w": 420
+   "y": 8156.272461939778,
+   "w": 870
   },
   {
    "id": "hp:mz9wand22:4_Entwurf/Layout/TIB_02_Umbau_RotGelbSchwarz+Schnitte_M1-200_Sondermass-919x343_v12.pdf",
