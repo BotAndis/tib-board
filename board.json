@@ -60395,7 +60395,7 @@
      "inbox": "luca",
      "section": "Upload · Luca",
      "thumb": "thumbs/up/80868128e78f7eea.webp",
-     "ar": 1.0,
+     "ar": 1,
      "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu"
     },
     {
@@ -64894,6 +64894,27 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
+  },
+  {
+   "id": "up:Andis/2026-12-08_0735-2/kopie-mxebuhr90/TIB_Pikto_B2_Nach-oben-ruhiger_linie-ohne-Treppen_v2.png",
+   "kind": "image",
+   "title": "TIB Pikto B2 Nach-oben-ruhiger linie-ohne-Treppen v2",
+   "ext": "png",
+   "size": 788805,
+   "date": "08.12.2026",
+   "dl": "https://seafile.cloud.uni-hannover.de/f/00b3b6766e3f404e8b66/?dl=1",
+   "raw": "https://seafile.cloud.uni-hannover.de/seafhttp/f/00b3b6766e3f404e8b66/",
+   "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/00b3b6766e3f404e8b66/",
+   "inbox": "andis",
+   "section": "Upload · Andis",
+   "thumb": "thumbs/up/85b7db9435e3404c.webp",
+   "ar": 1.2162,
+   "msg": "Pikto B2 Nach oben ruhiger im Linienstil von Lucas Piktos, mit Treppen (Ruheräume) und ohne Treppen",
+   "x": 17621,
+   "y": -1203,
+   "w": 1459,
+   "moved": true,
+   "upload": true
   }
  ]
 }
