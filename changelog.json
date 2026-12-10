@@ -1,6 +1,32 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-10T21:01:27+01:00",
+   "time": "2026-12-10T21:01:27+01:00",
+   "who": "luca",
+   "msg": "3D-Modell v132 ersetzt v131: Sued-Lisenen (1,375) wieder alle drin, Traggeruest sitzt mittig, nur die Fenster im Sueden im doppelten Raster. OG Nord/Ost/Hof doppeltes Raster ~2,80, EG wie Bestand + 16 Anschlusspfosten. @Andis: Zeichnungen bitte aus v132",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v132.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-10_2101/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v132.3dm",
+     "size": 2736312950,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/f4d3237148fa4e758b60/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/f4d3237148fa4e758b60/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v132.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-10_2101/Aenderungen_v132.md",
+     "size": 2493,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/02377f7b361b4c48b555/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/02377f7b361b4c48b555/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-10T20:44:42+01:00",
    "time": "2026-12-10T20:44:42+01:00",
    "who": "luca",
