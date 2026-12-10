@@ -1,6 +1,32 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-10T20:44:42+01:00",
+   "time": "2026-12-10T20:44:42+01:00",
+   "who": "luca",
+   "msg": "3D-Modell v131 (Basis v129): Anbau OG ueberall doppeltes Achsraster ~2,80 (Sued 44->22, Nord, Ost, Hof, Durchgang), EG bleibt im Bestandsraster; 16 Anschlusspfosten schliessen die Schlitze an Innenwaenden/Stuetzen im EG. @Andis: Ansichten, Schnitte, Grundrisse (Pfosten), Fassadenschnitt bitte aus v131 neu ziehen",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v131.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-10_2044/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v131.3dm",
+     "size": 2735586923,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/dfa04beefef346d493f8/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/dfa04beefef346d493f8/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v131.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-10_2044/Aenderungen_v131.md",
+     "size": 2209,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6a9ec8b4edde409cba52/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/6a9ec8b4edde409cba52/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-08T07:55:52+01:00",
    "time": "2026-12-08T07:55:52+01:00",
    "who": "andis",
