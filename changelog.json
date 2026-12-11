@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-11T15:48:23+01:00",
+   "time": "2026-12-11T15:48:23+01:00",
+   "who": "luca",
+   "msg": "3D-Modell v134 ersetzt v132: Vorhang-Ecken West+Ost mit Rueckpaneelen geschlossen, alle Vorhang-Arme konisch (Nabe 40 -> Knick 30, 486 Halter); Andis' Axo-Umgebung vom 08.12. eingebaut (Ebene 07_Umgebung Axo: Bodenmaterial, Rasenkanten, Zaeune, Moebel, Spielplatz), Vorplatz West nach Skizze 11.12., Baeume auf Axo-Boden. @Andis: Zeichnungen bitte aus v134",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v134.3dm",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_1548/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v134.3dm",
+     "size": 2830302274,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.3dm",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/07997e1a1adc44649388/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/07997e1a1adc44649388/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v133.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_1548/Aenderungen_v133.md",
+     "size": 5535,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/224834512c5843268a70/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/224834512c5843268a70/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v134.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_1548/Aenderungen_v134.md",
+     "size": 3984,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0905b50399b74d31a8c2/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0905b50399b74d31a8c2/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-11T01:03:55+01:00",
    "time": "2026-12-11T01:03:55+01:00",
    "who": "luca",
