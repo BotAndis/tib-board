@@ -1,6 +1,32 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-11T23:28:57+01:00",
+   "time": "2026-12-11T23:28:57+01:00",
+   "who": "luca",
+   "msg": "3D-Modell v136 (Basis v135, als ZIP: 3dm 3,2 GB ist dem Server zu gross) = aktuellster Stand: Lochblech Suedvorhang neu, Lochgroesse wie der Druck V14 je Flocke aus dem Abstand zur Flockenkante (aussen Loch 3,7 cm, nach innen bis 1,7 cm, kein Weichzeichner, Flocken bleiben einzeln), Rundloch versetzt, Teilung 4 cm, 437.790 Loecher, 57 % offen. Ersetzt die Ebene Rundloch 4 cm weich aus v135. Teppich Atrium + Goodland-Lounge wie v135. Details in Aenderungen_v136.md",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v136.zip",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_2328/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v136.zip",
+     "size": 680253746,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.zip",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/e733a289f0fe4013a8a9/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/e733a289f0fe4013a8a9/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v136.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_2328/Aenderungen_v136.md",
+     "size": 781,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/86bc581b553c43d28c26/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/86bc581b553c43d28c26/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-11T23:11:44+01:00",
    "time": "2026-12-11T23:11:44+01:00",
    "who": "andis",
