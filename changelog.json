@@ -1,6 +1,65 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-11T01:03:55+01:00",
+   "time": "2026-12-11T01:03:55+01:00",
+   "who": "luca",
+   "msg": "Pikto 5 Rot-Gelb Axo + Schnittaxo M1:50 v3 aus Modell v132 (Anbau-OG doppeltes Raster, Sued-Lisenen bleiben)",
+   "files": [
+    {
+     "name": "Piktogramm_5_Axo_Rot-Gelb_M1-500_v132.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_0103/Piktogramm_5_Axo_Rot-Gelb_M1-500_v132.pdf",
+     "size": 5764826,
+     "kind": "pdf",
+     "key": "piktogramm_5_axo_rot-gelb_m1-500.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d642045a4e3e4e9f9ba8/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/d642045a4e3e4e9f9ba8/?dl=1",
+     "thumb": "thumbs/up/5f41ac540a420971.webp",
+     "ar": 1.8771
+    },
+    {
+     "name": "Piktogramm_5_Axo_Rot-Gelb_M1-500_v132.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_0103/Piktogramm_5_Axo_Rot-Gelb_M1-500_v132.dxf",
+     "size": 48581978,
+     "kind": "file",
+     "key": "piktogramm_5_axo_rot-gelb_m1-500.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2284a118db2f47c0884b/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/2284a118db2f47c0884b/?dl=1"
+    },
+    {
+     "name": "TIB_Fassadenschnitt_Schnittaxo_M1-50_v3.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_0103/TIB_Fassadenschnitt_Schnittaxo_M1-50_v3.pdf",
+     "size": 183336,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_schnittaxo_m1-50.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4854f21edd594cdd9f0f/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/4854f21edd594cdd9f0f/?dl=1",
+     "thumb": "thumbs/up/76b28baf1f60747a.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v3.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_0103/TIB_Fassadenschnitt_Schnittaxo_M1-50_RotSchwarz_v3.pdf",
+     "size": 184010,
+     "kind": "pdf",
+     "key": "tib_fassadenschnitt_schnittaxo_m1-50_rotschwarz.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/69dc3fec3d184d7b82c1/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/69dc3fec3d184d7b82c1/?dl=1",
+     "thumb": "thumbs/up/31dca03b70a475ee.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_Fassadenschnitt_Schnittaxo_M1-50_v3.dxf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_0103/TIB_Fassadenschnitt_Schnittaxo_M1-50_v3.dxf",
+     "size": 1181293,
+     "kind": "file",
+     "key": "tib_fassadenschnitt_schnittaxo_m1-50.dxf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a9055ade4d884e84bf40/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a9055ade4d884e84bf40/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-10T21:01:27+01:00",
    "time": "2026-12-10T21:01:27+01:00",
    "who": "luca",
