@@ -1,6 +1,47 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-11T19:07:19+01:00",
+   "time": "2026-12-11T19:07:19+01:00",
+   "who": "andis",
+   "msg": "EG: Jans Korrekturen 1-13 (Regal, Personen, Pforte am Tresen, Empfang + Pflanzen weg, Nordstraße nach Axo v19, Übergang + Inseln weg, Nachbarn als Dachaufsicht, SW-Ecke, Innenhof-Pflaster bis Fassade / Master v120)",
+   "files": [
+    {
+     "name": "TIB_EG_Staffage_M1-200_v35.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-11_1907/TIB_EG_Staffage_M1-200_v35.pdf",
+     "size": 5774371,
+     "kind": "pdf",
+     "key": "tib_eg_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/2f5e20cf44804b31ab35/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/2f5e20cf44804b31ab35/?dl=1",
+     "thumb": "thumbs/up/fe0c4c50ac7ec100.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_EG_Staffage-RotSchwarz_M1-200_v26.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-11_1907/TIB_EG_Staffage-RotSchwarz_M1-200_v26.pdf",
+     "size": 5502813,
+     "kind": "pdf",
+     "key": "tib_eg_staffage-rotschwarz_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/994d45901a914d6fae8c/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/994d45901a914d6fae8c/?dl=1",
+     "thumb": "thumbs/up/267e50c3f24453c1.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v9.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-11_1907/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v9.pdf",
+     "size": 5502814,
+     "kind": "pdf",
+     "key": "tib_eg_bodenbelaege_mit_schraffur_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b95110331d63489a9535/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/b95110331d63489a9535/?dl=1",
+     "thumb": "thumbs/up/0fbe02cd62fc6d62.webp",
+     "ar": 0.7064
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-11T15:48:23+01:00",
    "time": "2026-12-11T15:48:23+01:00",
    "who": "luca",
