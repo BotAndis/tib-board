@@ -1,6 +1,56 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-11T19:27:56+01:00",
+   "time": "2026-12-11T19:27:56+01:00",
+   "who": "luca",
+   "msg": "Prüfung Grundrisse v117–v119 (Brandschutz, WCs, Barrierefreiheit): Befundliste als MD + 3 Bilder, für Andis zum Abarbeiten",
+   "files": [
+    {
+     "name": "TIB_Pruefung_Brandschutz-WC-Regeln_Grundrisse_v117-v119_2026-12-11.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_1927/TIB_Pruefung_Brandschutz-WC-Regeln_Grundrisse_v117-v119_2026-12-11.md",
+     "size": 19793,
+     "kind": "file",
+     "key": "tib_pruefung_brandschutz-wc-regeln_grundrisse_v117-v119_2026-12.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b3c9a13da16046e9a6e2/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/b3c9a13da16046e9a6e2/?dl=1"
+    },
+    {
+     "name": "Brandschutz_1OG_Rettungswege.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_1927/Brandschutz_1OG_Rettungswege.jpg",
+     "size": 697267,
+     "kind": "image",
+     "key": "brandschutz_1og_rettungswege.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/d91852ae488144e69273/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/d91852ae488144e69273/?dl=1",
+     "thumb": "thumbs/up/7ab02647e7000143.webp",
+     "ar": 0.6022
+    },
+    {
+     "name": "Brandschutz_EG_Ausgaenge.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_1927/Brandschutz_EG_Ausgaenge.jpg",
+     "size": 689659,
+     "kind": "image",
+     "key": "brandschutz_eg_ausgaenge.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/b3a72f40150f40ec96f5/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/b3a72f40150f40ec96f5/?dl=1",
+     "thumb": "thumbs/up/dea1031e91316043.webp",
+     "ar": 0.6133
+    },
+    {
+     "name": "Brandschutz_3OG_Rettungswege.jpg",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_1927/Brandschutz_3OG_Rettungswege.jpg",
+     "size": 884975,
+     "kind": "image",
+     "key": "brandschutz_3og_rettungswege.jpg",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/9192fd15e9f24d45b133/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/9192fd15e9f24d45b133/?dl=1",
+     "thumb": "thumbs/up/5bc267580a9061be.webp",
+     "ar": 0.6133
+    }
+   ]
+  },
+  {
    "id": "andis:2026-12-11T19:07:19+01:00",
    "time": "2026-12-11T19:07:19+01:00",
    "who": "andis",
