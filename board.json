@@ -57423,7 +57423,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_Sondermass-841x841_v18.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_14_Ansichten_RotSchwarz_M1-200_Sondermass-841x841_v18.pdf&raw=1",
    "thumb": "thumbs/16a8afdc83399e0d.webp",
-   "ar": 1.0,
+   "ar": 1,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/40ea60b64c424dccb2e8/",
    "x": 20338,
    "y": 202,
@@ -57469,7 +57469,7 @@
    "dl": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_13_Schnitte_RotSchwarz_M1-200_Sondermass-841x841_v19.pdf&dl=1",
    "raw": "https://seafile.cloud.uni-hannover.de/d/f0c8b2c7fd8b43f4bbd5/files/?p=/4_Entwurf/Layout/TIB_13_Schnitte_RotSchwarz_M1-200_Sondermass-841x841_v19.pdf&raw=1",
    "thumb": "thumbs/d2c284b867a43c19.webp",
-   "ar": 1.0,
+   "ar": 1,
    "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/6c66820e9660483084c3/",
    "x": 20338,
    "y": 1063,
@@ -59315,7 +59315,7 @@
    "upload": true,
    "crop": {
     "x": 0,
-    "y": 44.0,
+    "y": 44,
     "w": 297,
     "ar": 1.8771
    }
@@ -60664,7 +60664,7 @@
      "inbox": "luca",
      "section": "Upload · Luca",
      "thumb": "thumbs/up/80868128e78f7eea.webp",
-     "ar": 1.0,
+     "ar": 1,
      "msg": "Blender-Renderdatei tib_aussen_v07 (Stand v98): Bäume = BlenderKit Silberahorn (Acer saccharinum), Bordstein als Volumen von allen Rasenflächen abgezogen + Gras bis an die Kante, Glas spiegelt weniger, Eingang Bestand-EG-Material (Sichtbeton/Bronze), Vorhang-Arme + Druckmuster aus v98; Testrenders dazu"
     },
     {
@@ -65467,6 +65467,23 @@
    "w": 3200,
    "inbox": "log",
    "section": "Changelog"
+  },
+  {
+   "id": "uploads/lluis-alexandre-casanovas-jose-hevia-alcala-31-s-extreme-makeover-an-architecture-for-sculptor-juan-munoz.jpg",
+   "kind": "image",
+   "title": "lluis-alexandre-casanovas-jose-hevia-alcala-31-s-extreme-makeover-an-architecture-for-sculptor-juan-munoz",
+   "ext": "jpg",
+   "size": 1657965,
+   "dl": "uploads/lluis-alexandre-casanovas-jose-hevia-alcala-31-s-extreme-makeover-an-architecture-for-sculptor-juan-munoz.jpg",
+   "raw": "uploads/lluis-alexandre-casanovas-jose-hevia-alcala-31-s-extreme-makeover-an-architecture-for-sculptor-juan-munoz.jpg",
+   "url": "uploads/lluis-alexandre-casanovas-jose-hevia-alcala-31-s-extreme-makeover-an-architecture-for-sculptor-juan-munoz.jpg",
+   "x": 7355,
+   "y": 6483,
+   "w": 212,
+   "moved": true,
+   "upload": true,
+   "ar": 0.7069,
+   "thumb": "uploads/thumbs/lluis-alexandre-casanovas-jose-hevia-alcala-31-s-extreme-makeover-an-architecture-for-sculptor-juan-munoz.jpg.webp"
   }
  ]
 }
