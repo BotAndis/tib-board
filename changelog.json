@@ -1,6 +1,47 @@
 {
  "entries": [
   {
+   "id": "andis:2026-12-11T23:35:52+01:00",
+   "time": "2026-12-11T23:35:52+01:00",
+   "who": "andis",
+   "msg": "EG: Wand nördlich Innenhof (Doppeltür) jetzt Glaswand / Master v127",
+   "files": [
+    {
+     "name": "TIB_EG_Staffage_M1-200_v37.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-11_2335/TIB_EG_Staffage_M1-200_v37.pdf",
+     "size": 5779160,
+     "kind": "pdf",
+     "key": "tib_eg_staffage_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/4a85615fa21f44de99c7/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/4a85615fa21f44de99c7/?dl=1",
+     "thumb": "thumbs/up/0a372d535e1c8841.webp",
+     "ar": 0.7782
+    },
+    {
+     "name": "TIB_EG_Staffage-RotSchwarz_M1-200_v28.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-11_2335/TIB_EG_Staffage-RotSchwarz_M1-200_v28.pdf",
+     "size": 5502333,
+     "kind": "pdf",
+     "key": "tib_eg_staffage-rotschwarz_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/a6ee158f4188418fbb23/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/a6ee158f4188418fbb23/?dl=1",
+     "thumb": "thumbs/up/7360c215da06dd10.webp",
+     "ar": 0.7064
+    },
+    {
+     "name": "TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v11.pdf",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Andis/2026-12-11_2335/TIB_EG_Bodenbelaege_mit_Schraffur_M1-200_v11.pdf",
+     "size": 5502334,
+     "kind": "pdf",
+     "key": "tib_eg_bodenbelaege_mit_schraffur_m1-200.pdf",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/5f9f06ec07c74f0890ec/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/5f9f06ec07c74f0890ec/?dl=1",
+     "thumb": "thumbs/up/d7800281fed8782b.webp",
+     "ar": 0.7064
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-11T23:28:57+01:00",
    "time": "2026-12-11T23:28:57+01:00",
    "who": "luca",
