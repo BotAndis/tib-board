@@ -1,6 +1,32 @@
 {
  "entries": [
   {
+   "id": "luca:2026-12-11T21:41:10+01:00",
+   "time": "2026-12-11T21:41:10+01:00",
+   "who": "luca",
+   "msg": "3D-Modell v135 (Basis v134, als ZIP: 3dm 3,2 GB war dem Server zu gross): Suedvorhang als Lochblech-Test (eigene Ebene, Glas nur ausgeblendet): Rundloch versetzt, Teilung 4 cm, Loecher 1,8-3,7 cm weich nach invertiertem V14, Flocken an den Oeffnungen beendet. Atrium EG: Teppich (Boden + Treppe) und 6 Goodland-Loungegruppen (Sofa + 2 Sessel). Details in Aenderungen_v135.md",
+   "files": [
+    {
+     "name": "TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v135.zip",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_2141/TIB_Entwurf_Detailmodell_Anbau-Aufstockung-Fassade-v40_v135.zip",
+     "size": 676600364,
+     "kind": "file",
+     "key": "tib_entwurf_detailmodell_anbau-aufstockung-fassade-v40.zip",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/0f30447d8d7345d6bf48/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/0f30447d8d7345d6bf48/?dl=1"
+    },
+    {
+     "name": "Aenderungen_v135.md",
+     "path": "/Bachelor Kempe/TIB-Board Uploads/Luca/2026-12-11_2141/Aenderungen_v135.md",
+     "size": 1409,
+     "kind": "file",
+     "key": "aenderungen.md",
+     "url": "https://seafile.cloud.uni-hannover.de/seafhttp/f/98842d1ad4c04a16bc32/",
+     "dl": "https://seafile.cloud.uni-hannover.de/f/98842d1ad4c04a16bc32/?dl=1"
+    }
+   ]
+  },
+  {
    "id": "luca:2026-12-11T19:27:56+01:00",
    "time": "2026-12-11T19:27:56+01:00",
    "who": "luca",
